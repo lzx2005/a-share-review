@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 32,
-    "limitUpSuccessRate": 52,
-    "limitDownCount": 17
+    "limitUpCount": 31,
+    "limitUpSuccessRate": 51,
+    "limitDownCount": 20
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,141 +43,18 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 21
+        "stockCount": 20
       }
     ],
     "hotTheme": {
-      "name": "DeepSeek概念",
-      "stockCount": 12
+      "name": "军工",
+      "stockCount": 11
     },
-    "poolFirstBoardCount": 21,
+    "poolFirstBoardCount": 20,
     "poolContinuousBoardCount": 11,
-    "poolBrokenBoardCount": 29
+    "poolBrokenBoardCount": 30
   },
   "themes": [
-    {
-      "id": "886100.TI",
-      "name": "DeepSeek概念",
-      "stockCount": 12,
-      "highestBoardCount": 3,
-      "limitUpCount": 12,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603232",
-              "name": "格尔软件",
-              "changePercent": 9.99,
-              "badge": "抗量子密码+AI安全+商用密码",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000555",
-              "name": "神州信息",
-              "changePercent": 9.97,
-              "badge": "量子科技+定增过会+银行核心系统+AI应用",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "605289",
-              "name": "罗曼股份",
-              "changePercent": 10.01,
-              "badge": "AI算力+算力设备+液冷",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 9,
-          "stocks": [
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 10.02,
-              "badge": "国产CPU+自主智算+太空算力+服务器电源",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000521",
-              "name": "长虹美菱",
-              "changePercent": 10.09,
-              "badge": "量子科技+洗衣机新品+国企改革",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002042",
-              "name": "华孚时尚",
-              "changePercent": 9.97,
-              "badge": "算力租赁+色纺纱+回购注销",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002889",
-              "name": "东方嘉盛",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "300366",
-              "name": "创意信息",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600410",
-              "name": "华胜天成",
-              "changePercent": 10.0,
-              "badge": "华为算力+算力服务+AI应用",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "600571",
-              "name": "信雅达",
-              "changePercent": 9.98,
-              "badge": "量子安全+AI金融+金融科技",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "600839",
-              "name": "四川长虹",
-              "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
-              "sortOrder": 8,
-              "isDragon": false
-            },
-            {
-              "id": "688081",
-              "name": "兴图新科",
-              "changePercent": 19.98,
-              "badge": "量子科技+国防视频指挥+华为昇腾",
-              "sortOrder": 9,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "885700.TI",
       "name": "军工",
@@ -253,7 +130,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 4,
               "isDragon": false
             },
@@ -269,7 +146,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 6,
               "isDragon": false
             },
@@ -286,6 +163,121 @@
               "name": "成都华微",
               "changePercent": 20.02,
               "badge": "量子科技+特种集成电路+央企",
+              "sortOrder": 8,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 11,
+      "highestBoardCount": 3,
+      "limitUpCount": 11,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603232",
+              "name": "格尔软件",
+              "changePercent": 9.99,
+              "badge": "抗量子密码+AI安全+商用密码",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000555",
+              "name": "神州信息",
+              "changePercent": 9.97,
+              "badge": "量子科技+定增过会+银行核心系统+AI应用",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "605289",
+              "name": "罗曼股份",
+              "changePercent": 10.01,
+              "badge": "AI算力+算力设备+液冷",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 8,
+          "stocks": [
+            {
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 10.02,
+              "badge": "国产CPU+自主智算+太空算力+服务器电源",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000521",
+              "name": "长虹美菱",
+              "changePercent": 10.09,
+              "badge": "量子科技+洗衣机新品+国企改革",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002042",
+              "name": "华孚时尚",
+              "changePercent": 9.97,
+              "badge": "算力租赁+色纺纱+回购注销",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "300366",
+              "name": "创意信息",
+              "changePercent": 20.0,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600410",
+              "name": "华胜天成",
+              "changePercent": 10.0,
+              "badge": "华为算力+算力服务+AI应用",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 9.98,
+              "badge": "量子安全+AI金融+金融科技",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.97,
+              "badge": "华为概念+具身智能+国企改革",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "688081",
+              "name": "兴图新科",
+              "changePercent": 19.98,
+              "badge": "量子科技+国防视频指挥+华为昇腾",
               "sortOrder": 8,
               "isDragon": false
             }
@@ -384,7 +376,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 5,
               "isDragon": false
             },
@@ -483,7 +475,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 5,
               "isDragon": false
             },
@@ -574,7 +566,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -598,7 +590,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 6,
               "isDragon": false
             }
@@ -699,99 +691,6 @@
               "changePercent": 20.02,
               "badge": "量子科技+特种集成电路+央企",
               "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885976.TI",
-      "name": "数字经济",
-      "stockCount": 9,
-      "highestBoardCount": 2,
-      "limitUpCount": 9,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000555",
-              "name": "神州信息",
-              "changePercent": 9.97,
-              "badge": "量子科技+定增过会+银行核心系统+AI应用",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "002268",
-              "name": "电科网安",
-              "changePercent": 10.02,
-              "badge": "后量子密码+量子数据专线+央企背景",
-              "sortOrder": 2,
-              "isDragon": true
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 10.04,
-              "badge": "核聚变+核氢储+乙烯塔交付+甘肃国资",
-              "sortOrder": 3,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 10.02,
-              "badge": "国产CPU+自主智算+太空算力+服务器电源",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002298",
-              "name": "中电鑫龙",
-              "changePercent": 10.0,
-              "badge": "算力基础设施+并购重组+智能输配电",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002889",
-              "name": "东方嘉盛",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "300366",
-              "name": "创意信息",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "600571",
-              "name": "信雅达",
-              "changePercent": 9.98,
-              "badge": "量子安全+AI金融+金融科技",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600839",
-              "name": "四川长虹",
-              "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
-              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -956,7 +855,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -972,7 +871,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 5,
               "isDragon": false
             }
@@ -1055,7 +954,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1146,7 +1045,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1231,7 +1130,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 5,
               "isDragon": false
             },
@@ -1241,6 +1140,91 @@
               "changePercent": 10.03,
               "badge": "人形机器人+行星滚柱丝杠+紧固件+汽车零部件",
               "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000555",
+              "name": "神州信息",
+              "changePercent": 9.97,
+              "badge": "量子科技+定增过会+银行核心系统+AI应用",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002268",
+              "name": "电科网安",
+              "changePercent": 10.02,
+              "badge": "后量子密码+量子数据专线+央企背景",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 10.04,
+              "badge": "核聚变+核氢储+乙烯塔交付+甘肃国资",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 10.02,
+              "badge": "国产CPU+自主智算+太空算力+服务器电源",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002298",
+              "name": "中电鑫龙",
+              "changePercent": 10.0,
+              "badge": "算力基础设施+并购重组+智能输配电",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300366",
+              "name": "创意信息",
+              "changePercent": 20.0,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 9.98,
+              "badge": "量子安全+AI金融+金融科技",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.97,
+              "badge": "华为概念+具身智能+国企改革",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -1314,7 +1298,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1397,7 +1381,7 @@
               "id": "300366",
               "name": "创意信息",
               "changePercent": 20.0,
-              "badge": null,
+              "badge": "华为昇腾+卫星互联网+撤销风险警示",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1472,7 +1456,7 @@
               "id": "600839",
               "name": "四川长虹",
               "changePercent": 9.97,
-              "badge": "具身智能+华为概念+国企改革",
+              "badge": "华为概念+具身智能+国企改革",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1710,5 +1694,5 @@
       "breakMarginPct": 13.1
     }
   ],
-  "updatedAt": "2026-12-04 13:20:36"
+  "updatedAt": "2026-12-04 13:30:53"
 }
