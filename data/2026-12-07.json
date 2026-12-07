@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 44,
+    "limitUpCount": 46,
     "limitUpSuccessRate": 69,
-    "limitDownCount": 30
+    "limitDownCount": 36
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,24 +43,24 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 34
+        "stockCount": 36
       }
     ],
     "hotTheme": {
       "name": "DeepSeek概念",
-      "stockCount": 10
+      "stockCount": 11
     },
-    "poolFirstBoardCount": 34,
+    "poolFirstBoardCount": 36,
     "poolContinuousBoardCount": 10,
-    "poolBrokenBoardCount": 20
+    "poolBrokenBoardCount": 21
   },
   "themes": [
     {
       "id": "886100.TI",
       "name": "DeepSeek概念",
-      "stockCount": 10,
+      "stockCount": 11,
       "highestBoardCount": 4,
-      "limitUpCount": 10,
+      "limitUpCount": 11,
       "ladders": [
         {
           "boardCount": 4,
@@ -106,14 +106,22 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 7,
+          "totalCount": 8,
           "stocks": [
+            {
+              "id": "002173",
+              "name": "创新医疗",
+              "changePercent": 10.01,
+              "badge": "脑机接口+医疗服务+康复训练",
+              "sortOrder": 1,
+              "isDragon": false
+            },
             {
               "id": "002195",
               "name": "岩山科技",
               "changePercent": 10.04,
               "badge": "脑机接口+脑电大模型+睡眠仪",
-              "sortOrder": 1,
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -121,7 +129,7 @@
               "name": "盛视科技",
               "changePercent": 9.99,
               "badge": "机器人+NAO新品+智算业务",
-              "sortOrder": 2,
+              "sortOrder": 3,
               "isDragon": false
             },
             {
@@ -129,7 +137,7 @@
               "name": "竞业达",
               "changePercent": 10.0,
               "badge": "人形机器人实验系统+AI教育+智慧招考",
-              "sortOrder": 3,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -137,7 +145,7 @@
               "name": "若羽臣",
               "changePercent": 10.02,
               "badge": "自有品牌+三季报增长+H股备案",
-              "sortOrder": 4,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -145,7 +153,7 @@
               "name": "世纪鼎利",
               "changePercent": 19.96,
               "badge": "华为海思+5G网络优化+职业教育",
-              "sortOrder": 5,
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -153,7 +161,7 @@
               "name": "华翔股份",
               "changePercent": 10.03,
               "badge": "液冷+机器人零部件+压缩机零部件",
-              "sortOrder": 6,
+              "sortOrder": 7,
               "isDragon": false
             },
             {
@@ -161,7 +169,7 @@
               "name": "丸美生物",
               "changePercent": 9.99,
               "badge": "重组胶原蛋白+眼部护理+美容护理",
-              "sortOrder": 7,
+              "sortOrder": 8,
               "isDragon": false
             }
           ]
@@ -836,7 +844,7 @@
               "id": "002789",
               "name": "*ST建艺",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "项目中标+庭外重组+建筑装饰",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1416,5 +1424,5 @@
       "breakMarginPct": 13.4
     }
   ],
-  "updatedAt": "2026-12-07 13:40:33"
+  "updatedAt": "2026-12-07 13:50:50"
 }
