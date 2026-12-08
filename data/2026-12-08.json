@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 4,
-    "limitUpSuccessRate": 100,
-    "limitDownCount": 6
+    "limitUpCount": 21,
+    "limitUpSuccessRate": 81,
+    "limitDownCount": 18
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,35 +25,614 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "四通股份",
+      "stockName": "长虹美菱",
       "boardCount": 3
     },
     "poolLadderSummary": [
       {
         "boardCount": 3,
-        "stockCount": 1
+        "stockCount": 2
       },
       {
         "boardCount": 2,
-        "stockCount": 1
+        "stockCount": 4
       },
       {
         "boardCount": 1,
-        "stockCount": 2
+        "stockCount": 15
       }
     ],
     "hotTheme": {
-      "name": "ST板块",
-      "stockCount": 2
+      "name": "光伏概念",
+      "stockCount": 5
     },
-    "poolFirstBoardCount": 2,
-    "poolContinuousBoardCount": 2,
-    "poolBrokenBoardCount": 0
+    "poolFirstBoardCount": 15,
+    "poolContinuousBoardCount": 6,
+    "poolBrokenBoardCount": 5
   },
   "themes": [
     {
-      "id": "885699.TI",
-      "name": "ST板块",
+      "id": "885531.TI",
+      "name": "光伏概念",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002868",
+              "name": "绿康生化",
+              "changePercent": 9.98,
+              "badge": "出售绿安生物+土地收储+兽药+合成生物",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002692",
+              "name": "远程股份",
+              "changePercent": 10.15,
+              "badge": "拟收购中复碳芯+电线电缆+无锡国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 10.0,
+              "badge": "商业航天+服务器电源+锯切龙头",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600505",
+              "name": "西昌电力",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603098",
+              "name": "森特股份",
+              "changePercent": 9.98,
+              "badge": "BIPV+光储充+高管增持",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886110.TI",
+      "name": "2026中报预增",
+      "stockCount": 4,
+      "highestBoardCount": 3,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603038",
+              "name": "华立股份",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000716",
+              "name": "黑芝麻",
+              "changePercent": 10.04,
+              "badge": "黑色食养+健康食品+广西国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600255",
+              "name": "鑫科材料",
+              "changePercent": 10.08,
+              "badge": "高速铜连接+高端铜合金+国企改革",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600505",
+              "name": "西昌电力",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000716",
+              "name": "黑芝麻",
+              "changePercent": 10.04,
+              "badge": "黑色食养+健康食品+广西国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002692",
+              "name": "远程股份",
+              "changePercent": 10.15,
+              "badge": "拟收购中复碳芯+电线电缆+无锡国资",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 10.0,
+              "badge": "商业航天+服务器电源+锯切龙头",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603098",
+              "name": "森特股份",
+              "changePercent": 9.98,
+              "badge": "BIPV+光储充+高管增持",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885461.TI",
+      "name": "充电桩",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002692",
+              "name": "远程股份",
+              "changePercent": 10.15,
+              "badge": "拟收购中复碳芯+电线电缆+无锡国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 10.0,
+              "badge": "商业航天+服务器电源+锯切龙头",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600505",
+              "name": "西昌电力",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603098",
+              "name": "森特股份",
+              "changePercent": 9.98,
+              "badge": "BIPV+光储充+高管增持",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885800.TI",
+      "name": "消费电子概念",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002786",
+              "name": "银宝山新",
+              "changePercent": 9.97,
+              "badge": "其它",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 10.0,
+              "badge": "商业航天+服务器电源+锯切龙头",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600255",
+              "name": "鑫科材料",
+              "changePercent": 10.08,
+              "badge": "高速铜连接+高端铜合金+国企改革",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603316",
+              "name": "诚邦股份",
+              "changePercent": 10.04,
+              "badge": "半导体存储+企业级SSD+嵌入式存储扩产",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885785.TI",
+      "name": "小米概念",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000521",
+              "name": "长虹美菱",
+              "changePercent": 9.96,
+              "badge": "洗衣机新品+京东合作+增持",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.02,
+              "badge": "海缆+AI反钓鱼+股东户数五连降",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002786",
+              "name": "银宝山新",
+              "changePercent": 9.97,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885923.TI",
+      "name": "鸿蒙概念",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000521",
+              "name": "长虹美菱",
+              "changePercent": 9.96,
+              "badge": "洗衣机新品+京东合作+增持",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "603038",
+              "name": "华立股份",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.02,
+              "badge": "海缆+AI反钓鱼+股东户数五连降",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885705.TI",
+      "name": "乡村振兴",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000525",
+              "name": "红太阳",
+              "changePercent": 10.1,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000716",
+              "name": "黑芝麻",
+              "changePercent": 10.04,
+              "badge": "黑色食养+健康食品+广西国资",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605179",
+              "name": "一鸣食品",
+              "changePercent": 10.01,
+              "badge": "其它",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885876.TI",
+      "name": "网红经济",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000716",
+              "name": "黑芝麻",
+              "changePercent": 10.04,
+              "badge": "黑色食养+健康食品+广西国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.02,
+              "badge": "海缆+AI反钓鱼+股东户数五连降",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300892",
+              "name": "品渥食品",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+控股泰山啤酒+大消费",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885887.TI",
+      "name": "数据中心(AIDC)",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.02,
+              "badge": "海缆+AI反钓鱼+股东户数五连降",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 10.0,
+              "badge": "商业航天+服务器电源+锯切龙头",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603316",
+              "name": "诚邦股份",
+              "changePercent": 10.04,
+              "badge": "半导体存储+企业级SSD+嵌入式存储扩产",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885756.TI",
+      "name": "芯片概念",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002692",
+              "name": "远程股份",
+              "changePercent": 10.15,
+              "badge": "拟收购中复碳芯+电线电缆+无锡国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002786",
+              "name": "银宝山新",
+              "changePercent": 9.97,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603316",
+              "name": "诚邦股份",
+              "changePercent": 10.04,
+              "badge": "半导体存储+企业级SSD+嵌入式存储扩产",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885540.TI",
+      "name": "三胎概念",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "300892",
+              "name": "品渥食品",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+控股泰山啤酒+大消费",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "605179",
+              "name": "一鸣食品",
+              "changePercent": 10.01,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605388",
+              "name": "均瑶健康",
+              "changePercent": 9.92,
+              "badge": "益生菌+大消费+菌株研发",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885462.TI",
+      "name": "乳业",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "300892",
+              "name": "品渥食品",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+控股泰山啤酒+大消费",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "605179",
+              "name": "一鸣食品",
+              "changePercent": 10.01,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605388",
+              "name": "均瑶健康",
+              "changePercent": 9.92,
+              "badge": "益生菌+大消费+菌株研发",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885502.TI",
+      "name": "冷链物流",
       "stockCount": 2,
       "highestBoardCount": 3,
       "limitUpCount": 2,
@@ -63,10 +642,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603838",
-              "name": "四通股份",
-              "changePercent": 10.04,
-              "badge": null,
+              "id": "000521",
+              "name": "长虹美菱",
+              "changePercent": 9.96,
+              "badge": "洗衣机新品+京东合作+增持",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -77,10 +656,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
+              "id": "605179",
+              "name": "一鸣食品",
+              "changePercent": 10.01,
+              "badge": "其它",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -89,297 +668,35 @@
       ]
     },
     {
-      "id": "885552.TI",
-      "name": "小金属概念",
-      "stockCount": 1,
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 2,
       "highestBoardCount": 3,
-      "limitUpCount": 1,
+      "limitUpCount": 2,
       "ladders": [
         {
           "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603838",
-              "name": "四通股份",
-              "changePercent": 10.04,
-              "badge": null,
+              "id": "000521",
+              "name": "长虹美菱",
+              "changePercent": 9.96,
+              "badge": "洗衣机新品+京东合作+增持",
               "sortOrder": 1,
               "isDragon": true
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885478.TI",
-      "name": "智能家居",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603838",
-              "name": "四通股份",
-              "changePercent": 10.04,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885586.TI",
-      "name": "职业教育",
-      "stockCount": 1,
-      "highestBoardCount": 2,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000721",
-              "name": "西安饮食",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885951.TI",
-      "name": "预制菜",
-      "stockCount": 1,
-      "highestBoardCount": 2,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000721",
-              "name": "西安饮食",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885845.TI",
-      "name": "生物疫苗",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
+        },
         {
           "boardCount": 1,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886015.TI",
-      "name": "创新药",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885927.TI",
-      "name": "CRO概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885955.TI",
-      "name": "重组蛋白",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885989.TI",
-      "name": "肝炎概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002581",
-              "name": "*ST未名",
-              "changePercent": 10.1,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885973.TI",
-      "name": "金属铜",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600255",
-              "name": "鑫科材料",
-              "changePercent": 10.08,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885800.TI",
-      "name": "消费电子概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600255",
-              "name": "鑫科材料",
-              "changePercent": 10.08,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886073.TI",
-      "name": "铜缆高速连接",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600255",
-              "name": "鑫科材料",
-              "changePercent": 10.08,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886110.TI",
-      "name": "2026中报预增",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600255",
-              "name": "鑫科材料",
-              "changePercent": 10.08,
-              "badge": null,
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.02,
+              "badge": "海缆+AI反钓鱼+股东户数五连降",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -491,5 +808,5 @@
       "breakMarginPct": 1.9
     }
   ],
-  "updatedAt": "2026-12-08 09:30:27"
+  "updatedAt": "2026-12-08 09:40:44"
 }
