@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 52,
-    "limitUpSuccessRate": 68,
-    "limitDownCount": 42
+    "limitUpCount": 53,
+    "limitUpSuccessRate": 70,
+    "limitDownCount": 44
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,16 +43,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 42
+        "stockCount": 43
       }
     ],
     "hotTheme": {
       "name": "DeepSeek概念",
       "stockCount": 13
     },
-    "poolFirstBoardCount": 42,
+    "poolFirstBoardCount": 43,
     "poolContinuousBoardCount": 10,
-    "poolBrokenBoardCount": 24
+    "poolBrokenBoardCount": 23
   },
   "themes": [
     {
@@ -917,6 +917,77 @@
       ]
     },
     {
+      "id": "885413.TI",
+      "name": "创投",
+      "stockCount": 7,
+      "highestBoardCount": 1,
+      "limitUpCount": 7,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "000062",
+              "name": "深圳华强",
+              "changePercent": 10.01,
+              "badge": "华为昇腾+存储芯片+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002076",
+              "name": "星光股份",
+              "changePercent": 9.86,
+              "badge": "量子科技+信息安全+光伏组件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002161",
+              "name": "远 望 谷",
+              "changePercent": 10.0,
+              "badge": "拟收购光泰通信+AI+RFID+消费物联网",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002195",
+              "name": "岩山科技",
+              "changePercent": 10.04,
+              "badge": "脑机接口+脑电大模型+睡眠仪",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002789",
+              "name": "*ST建艺",
+              "changePercent": 10.01,
+              "badge": "项目中标+庭外重组+建筑装饰",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600053",
+              "name": "*ST九鼎",
+              "changePercent": 10.09,
+              "badge": "六维力传感器+人形机器人+关节模组",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "600235",
+              "name": "民丰特纸",
+              "changePercent": 10.1,
+              "badge": "卷烟纸+特种纸+国企改革",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885939.TI",
       "name": "海峡两岸",
       "stockCount": 6,
@@ -1266,69 +1337,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "885413.TI",
-      "name": "创投",
-      "stockCount": 6,
-      "highestBoardCount": 1,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000062",
-              "name": "深圳华强",
-              "changePercent": 10.01,
-              "badge": "华为昇腾+存储芯片+AI算力",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002076",
-              "name": "星光股份",
-              "changePercent": 9.86,
-              "badge": "量子科技+信息安全+光伏组件",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002161",
-              "name": "远 望 谷",
-              "changePercent": 10.0,
-              "badge": "拟收购光泰通信+AI+RFID+消费物联网",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002195",
-              "name": "岩山科技",
-              "changePercent": 10.04,
-              "badge": "脑机接口+脑电大模型+睡眠仪",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002789",
-              "name": "*ST建艺",
-              "changePercent": 10.01,
-              "badge": "项目中标+庭外重组+建筑装饰",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600053",
-              "name": "*ST九鼎",
-              "changePercent": 10.09,
-              "badge": "六维力传感器+人形机器人+关节模组",
-              "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
     }
   ],
   "laggardCandidates": [
@@ -1600,5 +1608,5 @@
       "breakMarginPct": 13.4
     }
   ],
-  "updatedAt": "2026-12-07 14:53:04"
+  "updatedAt": "2026-12-07 14:59:18"
 }
