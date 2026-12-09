@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 28,
-    "limitUpSuccessRate": 53,
+    "limitUpCount": 29,
+    "limitUpSuccessRate": 55,
     "limitDownCount": 4
   },
   "sentiment": {
@@ -39,16 +39,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 19
+        "stockCount": 20
       }
     ],
     "hotTheme": {
       "name": "芯片概念",
       "stockCount": 10
     },
-    "poolFirstBoardCount": 19,
+    "poolFirstBoardCount": 20,
     "poolContinuousBoardCount": 9,
-    "poolBrokenBoardCount": 25
+    "poolBrokenBoardCount": 24
   },
   "themes": [
     {
@@ -236,68 +236,62 @@
       ]
     },
     {
-      "id": "886069.TI",
-      "name": "人形机器人",
+      "id": "885976.TI",
+      "name": "数字经济",
       "stockCount": 6,
-      "highestBoardCount": 2,
+      "highestBoardCount": 1,
       "limitUpCount": 6,
       "ladders": [
         {
-          "boardCount": 2,
-          "totalCount": 2,
+          "boardCount": 1,
+          "totalCount": 6,
           "stocks": [
             {
-              "id": "002164",
-              "name": "宁波东力",
-              "changePercent": 10.01,
-              "badge": "精密减速器+人形机器人+尼得科合作",
+              "id": "000826",
+              "name": "*ST启环",
+              "changePercent": 10.17,
+              "badge": "面值退市风险+数字环卫+无人驾驶环卫",
               "sortOrder": 1,
-              "isDragon": true
+              "isDragon": false
             },
             {
-              "id": "002456",
-              "name": "欧菲光",
-              "changePercent": 10.03,
-              "badge": "机器视觉+人形机器人+3D视觉",
+              "id": "002339",
+              "name": "积成电子",
+              "changePercent": 10.05,
+              "badge": "中标青岛港+智能电网+变电站图模贯通",
               "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
+              "isDragon": false
+            },
+            {
+              "id": "002657",
+              "name": "中科金财",
+              "changePercent": 10.0,
+              "badge": "算力租赁+银行AI+AI应用",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002889",
+              "name": "东方嘉盛",
+              "changePercent": 9.98,
+              "badge": "光刻机保税维修+半导体供应链+智慧仓+跨境供应链",
+              "sortOrder": 4,
+              "isDragon": false
+            },
             {
               "id": "003033",
               "name": "征和工业",
               "changePercent": 10.0,
               "badge": "灵巧手+人形机器人+拟收购酷尔芯",
-              "sortOrder": 1,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
-              "id": "301252",
-              "name": "同星科技",
-              "changePercent": 20.0,
-              "badge": "人形机器人+液冷服务器+可转债受理",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603370",
-              "name": "华新精科",
-              "changePercent": 10.0,
-              "badge": "人形机器人+关节电机铁芯+精密冲压铁芯",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "688698",
-              "name": "伟创电气",
-              "changePercent": 20.0,
-              "badge": "人形机器人+具身智能+工业自动化",
-              "sortOrder": 4,
+              "id": "603025",
+              "name": "大豪科技",
+              "changePercent": 10.01,
+              "badge": "网络安全+机器人+缝制电控龙头",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -333,7 +327,7 @@
               "id": "000826",
               "name": "*ST启环",
               "changePercent": 10.17,
-              "badge": null,
+              "badge": "面值退市风险+数字环卫+无人驾驶环卫",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -427,6 +421,67 @@
       ]
     },
     {
+      "id": "886069.TI",
+      "name": "人形机器人",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002164",
+              "name": "宁波东力",
+              "changePercent": 10.01,
+              "badge": "精密减速器+人形机器人+尼得科合作",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002456",
+              "name": "欧菲光",
+              "changePercent": 10.03,
+              "badge": "机器视觉+人形机器人+3D视觉",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "003033",
+              "name": "征和工业",
+              "changePercent": 10.0,
+              "badge": "灵巧手+人形机器人+拟收购酷尔芯",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "301252",
+              "name": "同星科技",
+              "changePercent": 20.0,
+              "badge": "人形机器人+液冷服务器+可转债受理",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603370",
+              "name": "华新精科",
+              "changePercent": 10.0,
+              "badge": "人形机器人+关节电机铁芯+精密冲压铁芯",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885800.TI",
       "name": "消费电子概念",
       "stockCount": 5,
@@ -481,61 +536,6 @@
               "changePercent": 10.01,
               "badge": "光模块检测+先进封装+精密焊接",
               "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885976.TI",
-      "name": "数字经济",
-      "stockCount": 5,
-      "highestBoardCount": 1,
-      "limitUpCount": 5,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "000826",
-              "name": "*ST启环",
-              "changePercent": 10.17,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002339",
-              "name": "积成电子",
-              "changePercent": 10.05,
-              "badge": "中标青岛港+智能电网+变电站图模贯通",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002657",
-              "name": "中科金财",
-              "changePercent": 10.0,
-              "badge": "算力租赁+银行AI+AI应用",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "003033",
-              "name": "征和工业",
-              "changePercent": 10.0,
-              "badge": "灵巧手+人形机器人+拟收购酷尔芯",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603025",
-              "name": "大豪科技",
-              "changePercent": 10.01,
-              "badge": "网络安全+机器人+缝制电控龙头",
-              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -763,59 +763,6 @@
       ]
     },
     {
-      "id": "886002.TI",
-      "name": "机器视觉",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002338",
-              "name": "奥普光电",
-              "changePercent": 10.01,
-              "badge": "高端装备智能制造园区+长春光机所背景+光栅传感器+机器人",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "002456",
-              "name": "欧菲光",
-              "changePercent": 10.03,
-              "badge": "机器视觉+人形机器人+3D视觉",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "603203",
-              "name": "快克智能",
-              "changePercent": 10.01,
-              "badge": "光模块检测+先进封装+精密焊接",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "688698",
-              "name": "伟创电气",
-              "changePercent": 20.0,
-              "badge": "人形机器人+具身智能+工业自动化",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885709.TI",
       "name": "虚拟现实",
       "stockCount": 4,
@@ -869,6 +816,106 @@
       ]
     },
     {
+      "id": "886110.TI",
+      "name": "2026中报预增",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002164",
+              "name": "宁波东力",
+              "changePercent": 10.01,
+              "badge": "精密减速器+人形机器人+尼得科合作",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002338",
+              "name": "奥普光电",
+              "changePercent": 10.01,
+              "badge": "高端装备智能制造园区+长春光机所背景+光栅传感器+机器人",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "600255",
+              "name": "鑫科材料",
+              "changePercent": 9.86,
+              "badge": "高速铜连接+高端铜合金+国企改革",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002889",
+              "name": "东方嘉盛",
+              "changePercent": 9.98,
+              "badge": "光刻机保税维修+半导体供应链+智慧仓+跨境供应链",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885936.TI",
+      "name": "绿色电力",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000826",
+              "name": "*ST启环",
+              "changePercent": 10.17,
+              "badge": "面值退市风险+数字环卫+无人驾驶环卫",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000905",
+              "name": "厦门港务",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002076",
+              "name": "星光股份",
+              "changePercent": 9.82,
+              "badge": "量子科技+信息安全+光伏组件",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002339",
+              "name": "积成电子",
+              "changePercent": 10.05,
+              "badge": "中标青岛港+智能电网+变电站图模贯通",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885571.TI",
       "name": "核电",
       "stockCount": 4,
@@ -908,53 +955,6 @@
               "name": "大唐电信",
               "changePercent": 9.99,
               "badge": "量子科技+安全芯片+特种通信+央企",
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885531.TI",
-      "name": "光伏概念",
-      "stockCount": 4,
-      "highestBoardCount": 1,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "001255",
-              "name": "博菲电气",
-              "changePercent": 10.0,
-              "badge": "绝缘材料+核电+股份回购",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002076",
-              "name": "星光股份",
-              "changePercent": 9.82,
-              "badge": "量子科技+信息安全+光伏组件",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002339",
-              "name": "积成电子",
-              "changePercent": 10.05,
-              "badge": "中标青岛港+智能电网+变电站图模贯通",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "688698",
-              "name": "伟创电气",
-              "changePercent": 20.0,
-              "badge": "人形机器人+具身智能+工业自动化",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -1026,5 +1026,5 @@
       "breakMarginPct": 7.5
     }
   ],
-  "updatedAt": "2026-12-09 11:04:17"
+  "updatedAt": "2026-12-09 11:15:03"
 }
