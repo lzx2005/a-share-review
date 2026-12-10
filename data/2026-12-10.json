@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 57,
+    "limitUpCount": 58,
     "limitUpSuccessRate": 74,
-    "limitDownCount": 2
+    "limitDownCount": 6
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,7 +39,7 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 8
+        "stockCount": 9
       },
       {
         "boardCount": 1,
@@ -51,7 +51,7 @@
       "stockCount": 20
     },
     "poolFirstBoardCount": 44,
-    "poolContinuousBoardCount": 13,
+    "poolContinuousBoardCount": 14,
     "poolBrokenBoardCount": 20
   },
   "themes": [
@@ -487,7 +487,7 @@
               "id": "603357",
               "name": "设计总院",
               "changePercent": 10.07,
-              "badge": null,
+              "badge": "低空经济+车路云+AI算力",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -800,7 +800,7 @@
               "id": "603357",
               "name": "设计总院",
               "changePercent": 10.07,
-              "badge": null,
+              "badge": "低空经济+车路云+AI算力",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -848,6 +848,97 @@
               "changePercent": 19.98,
               "badge": "AI安全网关+网络安全+卫星互联网安全",
               "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 8,
+      "highestBoardCount": 3,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.06,
+              "badge": "海缆+数据中心+网络安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000826",
+              "name": "*ST启环",
+              "changePercent": 10.77,
+              "badge": "面值退市风险+数字环卫+无人驾驶环卫",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 10.05,
+              "badge": "冰雪工程+数据中心液冷+船舶制冷",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002579",
+              "name": "中京电子",
+              "changePercent": 10.01,
+              "badge": "高阶HDI+存储芯片+光模块PCB",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "华为昇腾+存储设备集采+算力服务+网络安全",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002811",
+              "name": "郑中设计",
+              "changePercent": 10.0,
+              "badge": "AI设计+参股半导体+室内设计",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": "光器件模块+量子科技+数据通信拓展",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.97,
+              "badge": "算力租赁+华为昇腾+智算转型+AI应用",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -1128,83 +1219,6 @@
       ]
     },
     {
-      "id": "885976.TI",
-      "name": "数字经济",
-      "stockCount": 7,
-      "highestBoardCount": 3,
-      "limitUpCount": 7,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002467",
-              "name": "二六三",
-              "changePercent": 10.06,
-              "badge": "海缆+数据中心+网络安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000530",
-              "name": "冰山冷热",
-              "changePercent": 10.05,
-              "badge": "冰雪工程+数据中心液冷+船舶制冷",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002579",
-              "name": "中京电子",
-              "changePercent": 10.01,
-              "badge": "高阶HDI+存储芯片+光模块PCB",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002642",
-              "name": "荣联科技",
-              "changePercent": 9.97,
-              "badge": "华为昇腾+存储设备集采+算力服务+网络安全",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002811",
-              "name": "郑中设计",
-              "changePercent": 10.0,
-              "badge": "AI设计+参股半导体+室内设计",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "003004",
-              "name": "声迅股份",
-              "changePercent": 10.0,
-              "badge": "光器件模块+量子科技+数据通信拓展",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.97,
-              "badge": "算力租赁+华为昇腾+智算转型+AI应用",
-              "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885362.TI",
       "name": "云计算",
       "stockCount": 7,
@@ -1233,7 +1247,7 @@
               "id": "603357",
               "name": "设计总院",
               "changePercent": 10.07,
-              "badge": null,
+              "badge": "低空经济+车路云+AI算力",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -1484,7 +1498,7 @@
               "id": "002406",
               "name": "远东传动",
               "changePercent": 10.06,
-              "badge": "机器人+华为昇腾+传动轴",
+              "badge": "人形机器人+华为昇腾+传动轴",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -1628,5 +1642,5 @@
       "breakMarginPct": 2.8
     }
   ],
-  "updatedAt": "2026-12-10 11:25:53"
+  "updatedAt": "2026-12-10 11:36:14"
 }
