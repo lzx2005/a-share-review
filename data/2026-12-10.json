@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 53,
-    "limitUpSuccessRate": 61,
-    "limitDownCount": 2
+    "limitUpCount": 54,
+    "limitUpSuccessRate": 62,
+    "limitDownCount": 7
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,24 +43,24 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 41
+        "stockCount": 42
       }
     ],
     "hotTheme": {
       "name": "芯片概念",
-      "stockCount": 11
+      "stockCount": 12
     },
-    "poolFirstBoardCount": 41,
+    "poolFirstBoardCount": 42,
     "poolContinuousBoardCount": 12,
-    "poolBrokenBoardCount": 34
+    "poolBrokenBoardCount": 33
   },
   "themes": [
     {
       "id": "885756.TI",
       "name": "芯片概念",
-      "stockCount": 11,
+      "stockCount": 12,
       "highestBoardCount": 3,
-      "limitUpCount": 11,
+      "limitUpCount": 12,
       "ladders": [
         {
           "boardCount": 3,
@@ -100,7 +100,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 8,
+          "totalCount": 9,
           "stocks": [
             {
               "id": "002104",
@@ -119,11 +119,19 @@
               "isDragon": false
             },
             {
+              "id": "002248",
+              "name": "华东数控",
+              "changePercent": 10.03,
+              "badge": "半导体订单+圆台磨床+工业母机",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
               "id": "002579",
               "name": "中京电子",
               "changePercent": 10.01,
               "badge": "高阶HDI+存储芯片+光模块PCB",
-              "sortOrder": 3,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -131,7 +139,7 @@
               "name": "华东重机",
               "changePercent": 10.0,
               "badge": "GPU芯片+港机订单+定增注册",
-              "sortOrder": 4,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -139,7 +147,7 @@
               "name": "郑中设计",
               "changePercent": 10.0,
               "badge": "AI设计+参股半导体+室内设计",
-              "sortOrder": 5,
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -147,7 +155,7 @@
               "name": "电子城",
               "changePercent": 9.97,
               "badge": "量子科技+城市更新+AI数智化+北京国资",
-              "sortOrder": 6,
+              "sortOrder": 7,
               "isDragon": false
             },
             {
@@ -155,7 +163,7 @@
               "name": "浙大网新",
               "changePercent": 9.97,
               "badge": "算力租赁+华为昇腾+智算转型+AI应用",
-              "sortOrder": 7,
+              "sortOrder": 8,
               "isDragon": false
             },
             {
@@ -163,7 +171,7 @@
               "name": "盛剑科技",
               "changePercent": 10.01,
               "badge": "光刻胶配套+电子化学品+半导体附属装备",
-              "sortOrder": 8,
+              "sortOrder": 9,
               "isDragon": false
             }
           ]
@@ -1604,5 +1612,5 @@
       "breakMarginPct": 2.8
     }
   ],
-  "updatedAt": "2026-12-10 14:33:07"
+  "updatedAt": "2026-12-10 14:43:25"
 }
