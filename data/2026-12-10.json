@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 4,
-    "limitUpSuccessRate": 100,
-    "limitDownCount": 5
+    "limitUpCount": 24,
+    "limitUpSuccessRate": 89,
+    "limitDownCount": 0
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,48 +25,52 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "银宝山新",
-      "boardCount": 3
+      "stockName": "西安饮食",
+      "boardCount": 4
     },
     "poolLadderSummary": [
+      {
+        "boardCount": 4,
+        "stockCount": 1
+      },
       {
         "boardCount": 3,
         "stockCount": 1
       },
       {
         "boardCount": 2,
-        "stockCount": 1
+        "stockCount": 6
       },
       {
         "boardCount": 1,
-        "stockCount": 2
+        "stockCount": 16
       }
     ],
     "hotTheme": {
-      "name": "高端装备",
-      "stockCount": 3
+      "name": "信创",
+      "stockCount": 8
     },
-    "poolFirstBoardCount": 2,
-    "poolContinuousBoardCount": 2,
-    "poolBrokenBoardCount": 0
+    "poolFirstBoardCount": 16,
+    "poolContinuousBoardCount": 8,
+    "poolBrokenBoardCount": 3
   },
   "themes": [
     {
-      "id": "885427.TI",
-      "name": "高端装备",
-      "stockCount": 3,
-      "highestBoardCount": 3,
-      "limitUpCount": 3,
+      "id": "886013.TI",
+      "name": "信创",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
       "ladders": [
         {
-          "boardCount": 3,
+          "boardCount": 2,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -74,22 +78,147 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 7,
           "stocks": [
             {
-              "id": "002248",
-              "name": "华东数控",
-              "changePercent": 10.03,
-              "badge": null,
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 3,
               "isDragon": false
             },
             {
               "id": "002685",
               "name": "华东重机",
               "changePercent": 10.0,
+              "badge": "GPU芯片+港机订单+定增注册",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "688651",
+              "name": "盛邦安全",
+              "changePercent": 19.98,
+              "badge": "AI安全网关+卫星互联网安全+网络安全",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885783.TI",
+      "name": "工业互联网",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "603203",
+              "name": "快克智能",
+              "changePercent": 10.0,
+              "badge": "先进封装+光模块检测+精密焊接",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "002406",
+              "name": "远东传动",
+              "changePercent": 10.06,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
               "badge": null,
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002631",
+              "name": "德尔未来",
+              "changePercent": 10.03,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603191",
+              "name": "望变电气",
+              "changePercent": 8.37,
+              "badge": null,
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -99,9 +228,9 @@
     {
       "id": "885756.TI",
       "name": "芯片概念",
-      "stockCount": 3,
+      "stockCount": 7,
       "highestBoardCount": 3,
-      "limitUpCount": 3,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 3,
@@ -111,30 +240,68 @@
               "id": "002786",
               "name": "银宝山新",
               "changePercent": 9.94,
-              "badge": null,
+              "badge": "半导体装备+华为+精密模具+中央汇金",
               "sortOrder": 1,
               "isDragon": true
             }
           ]
         },
         {
-          "boardCount": 1,
-          "totalCount": 2,
+          "boardCount": 2,
+          "totalCount": 1,
           "stocks": [
+            {
+              "id": "603203",
+              "name": "快克智能",
+              "changePercent": 10.0,
+              "badge": "先进封装+光模块检测+精密焊接",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
+              "sortOrder": 1,
+              "isDragon": false
+            },
             {
               "id": "002248",
               "name": "华东数控",
               "changePercent": 10.03,
-              "badge": null,
-              "sortOrder": 1,
+              "badge": "半导体订单+圆台磨床+工业母机",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "002685",
               "name": "华东重机",
               "changePercent": 10.0,
+              "badge": "GPU芯片+港机订单+定增注册",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
               "badge": null,
-              "sortOrder": 2,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603662",
+              "name": "柯力传感",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -142,11 +309,159 @@
       ]
     },
     {
-      "id": "886057.TI",
-      "name": "新型工业化",
-      "stockCount": 3,
+      "id": "885312.TI",
+      "name": "物联网",
+      "stockCount": 7,
+      "highestBoardCount": 2,
+      "limitUpCount": 7,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603662",
+              "name": "柯力传感",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885887.TI",
+      "name": "数据中心(AIDC)",
+      "stockCount": 7,
+      "highestBoardCount": 1,
+      "limitUpCount": 7,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603191",
+              "name": "望变电气",
+              "changePercent": 8.37,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603662",
+              "name": "柯力传感",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "603890",
+              "name": "春秋电子",
+              "changePercent": 10.05,
+              "badge": "其它",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885556.TI",
+      "name": "5G",
+      "stockCount": 6,
       "highestBoardCount": 3,
-      "limitUpCount": 3,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 3,
@@ -156,30 +471,60 @@
               "id": "002786",
               "name": "银宝山新",
               "changePercent": 9.94,
-              "badge": null,
+              "badge": "半导体装备+华为+精密模具+中央汇金",
               "sortOrder": 1,
               "isDragon": true
             }
           ]
         },
         {
-          "boardCount": 1,
-          "totalCount": 2,
+          "boardCount": 2,
+          "totalCount": 1,
           "stocks": [
             {
-              "id": "002248",
-              "name": "华东数控",
+              "id": "002017",
+              "name": "东信和平",
               "changePercent": 10.03,
-              "badge": null,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002685",
-              "name": "华东重机",
-              "changePercent": 10.0,
-              "badge": null,
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603890",
+              "name": "春秋电子",
+              "changePercent": 10.05,
+              "badge": "其它",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -189,9 +534,9 @@
     {
       "id": "885997.TI",
       "name": "比亚迪概念",
-      "stockCount": 2,
+      "stockCount": 6,
       "highestBoardCount": 3,
-      "limitUpCount": 2,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 3,
@@ -201,7 +546,7 @@
               "id": "002786",
               "name": "银宝山新",
               "changePercent": 9.94,
-              "badge": null,
+              "badge": "半导体装备+华为+精密模具+中央汇金",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -209,14 +554,52 @@
         },
         {
           "boardCount": 2,
-          "totalCount": 1,
+          "totalCount": 2,
           "stocks": [
             {
-              "id": "600654",
-              "name": "中安科",
-              "changePercent": 10.17,
-              "badge": null,
+              "id": "603203",
+              "name": "快克智能",
+              "changePercent": 10.0,
+              "badge": "先进封装+光模块检测+精密焊接",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603370",
+              "name": "华新精科",
+              "changePercent": 10.01,
+              "badge": "人形机器人+关节电机铁芯+董事长提议回购",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603890",
+              "name": "春秋电子",
+              "changePercent": 10.05,
+              "badge": "其它",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -224,36 +607,68 @@
       ]
     },
     {
-      "id": "885946.TI",
-      "name": "传感器",
-      "stockCount": 2,
+      "id": "886067.TI",
+      "name": "低空经济",
+      "stockCount": 6,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 2,
-          "totalCount": 1,
+          "totalCount": 2,
           "stocks": [
             {
-              "id": "600654",
-              "name": "中安科",
-              "changePercent": 10.17,
-              "badge": null,
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 9.98,
+              "badge": "冰雪旅游+乐山机场通航+文旅产业",
               "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 2,
               "isDragon": true
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
             {
-              "id": "002685",
-              "name": "华东重机",
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
               "changePercent": 10.0,
               "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "688651",
+              "name": "盛邦安全",
+              "changePercent": 19.98,
+              "badge": "AI安全网关+卫星互联网安全+网络安全",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -261,198 +676,130 @@
       ]
     },
     {
-      "id": "886013.TI",
-      "name": "信创",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 6,
+      "highestBoardCount": 1,
+      "limitUpCount": 6,
       "ladders": [
         {
-          "boardCount": 2,
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002685",
+              "name": "华东重机",
+              "changePercent": 10.0,
+              "badge": "GPU芯片+港机订单+定增注册",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "688651",
+              "name": "盛邦安全",
+              "changePercent": 19.98,
+              "badge": "AI安全网关+卫星互联网安全+网络安全",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886057.TI",
+      "name": "新型工业化",
+      "stockCount": 5,
+      "highestBoardCount": 3,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "600654",
-              "name": "中安科",
-              "changePercent": 10.17,
-              "badge": null,
+              "id": "002786",
+              "name": "银宝山新",
+              "changePercent": 9.94,
+              "badge": "半导体装备+华为+精密模具+中央汇金",
               "sortOrder": 1,
               "isDragon": true
             }
           ]
         },
         {
-          "boardCount": 1,
+          "boardCount": 2,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002685",
-              "name": "华东重机",
+              "id": "603203",
+              "name": "快克智能",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "先进封装+光模块检测+精密焊接",
               "sortOrder": 1,
               "isDragon": false
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885566.TI",
-      "name": "大飞机",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
+        },
         {
-          "boardCount": 3,
-          "totalCount": 1,
+          "boardCount": 1,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
+              "id": "002248",
+              "name": "华东数控",
+              "changePercent": 10.03,
+              "badge": "半导体订单+圆台磨床+工业母机",
               "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885537.TI",
-      "name": "3D打印",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
+              "isDragon": false
+            },
             {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885556.TI",
-      "name": "5G",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 2,
+              "isDragon": false
+            },
             {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885785.TI",
-      "name": "小米概念",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885709.TI",
-      "name": "虚拟现实",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885740.TI",
-      "name": "化债概念(AMC概念)",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885789.TI",
-      "name": "宁德时代概念",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
+              "id": "002685",
+              "name": "华东重机",
+              "changePercent": 10.0,
+              "badge": "GPU芯片+港机订单+定增注册",
+              "sortOrder": 3,
+              "isDragon": false
             }
           ]
         }
@@ -461,9 +808,9 @@
     {
       "id": "885800.TI",
       "name": "消费电子概念",
-      "stockCount": 1,
+      "stockCount": 5,
       "highestBoardCount": 3,
-      "limitUpCount": 1,
+      "limitUpCount": 5,
       "ladders": [
         {
           "boardCount": 3,
@@ -473,32 +820,291 @@
               "id": "002786",
               "name": "银宝山新",
               "changePercent": 9.94,
-              "badge": null,
+              "badge": "半导体装备+华为+精密模具+中央汇金",
               "sortOrder": 1,
               "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603203",
+              "name": "快克智能",
+              "changePercent": 10.0,
+              "badge": "先进封装+光模块检测+精密焊接",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603890",
+              "name": "春秋电子",
+              "changePercent": 10.05,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
             }
           ]
         }
       ]
     },
     {
-      "id": "885834.TI",
-      "name": "华为汽车",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
       "ladders": [
         {
-          "boardCount": 3,
+          "boardCount": 2,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002786",
-              "name": "银宝山新",
-              "changePercent": 9.94,
-              "badge": null,
+              "id": "000826",
+              "name": "*ST启环",
+              "changePercent": 10.77,
+              "badge": "面值退市风险+预重整不确定性+数字环卫",
               "sortOrder": 1,
               "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885564.TI",
+      "name": "无人机",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885662.TI",
+      "name": "车联网(车路协同)",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000826",
+              "name": "*ST启环",
+              "changePercent": 10.77,
+              "badge": "面值退市风险+预重整不确定性+数字环卫",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.03,
+              "badge": "量子密码迁移+数字人民币+eSIM+央企",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002148",
+              "name": "北纬科技",
+              "changePercent": 10.05,
+              "badge": "机器人+物联网+天宇经纬",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885402.TI",
+      "name": "智能医疗",
+      "stockCount": 5,
+      "highestBoardCount": 1,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.01,
+              "badge": "重载无人机+云通信+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002421",
+              "name": "达实智能",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 9.97,
+              "badge": "存储设备集采+算力服务+华为算力",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600839",
+              "name": "四川长虹",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
             }
           ]
         }
@@ -608,5 +1214,5 @@
       "breakMarginPct": 2.8
     }
   ],
-  "updatedAt": "2026-12-10 09:30:47"
+  "updatedAt": "2026-12-10 09:41:32"
 }
