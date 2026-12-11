@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 37,
-    "limitUpSuccessRate": 73,
-    "limitDownCount": 12
+    "limitUpCount": 39,
+    "limitUpSuccessRate": 74,
+    "limitDownCount": 11
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,18 +43,103 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 26
+        "stockCount": 28
       }
     ],
     "hotTheme": {
-      "name": "乡村振兴",
+      "name": "DeepSeek概念",
       "stockCount": 8
     },
-    "poolFirstBoardCount": 26,
+    "poolFirstBoardCount": 28,
     "poolContinuousBoardCount": 11,
     "poolBrokenBoardCount": 14
   },
   "themes": [
+    {
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 10.01,
+              "badge": "DeepSeek拟IPO+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 10.0,
+              "badge": "华为昇腾+AI应用+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
+              "badge": "DeepSeek拟IPO+算力服务+超擎数智",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "001230",
+              "name": "劲旅环境",
+              "changePercent": 10.0,
+              "badge": "环卫装备中标+无人环卫+智慧运营",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "301287",
+              "name": "康力源",
+              "changePercent": 20.01,
+              "badge": "冰雪运动+健身器材+外销",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600126",
+              "name": "杭钢股份",
+              "changePercent": 10.04,
+              "badge": "DeepSeek拟IPO+杭钢云算力+浙江国资",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 10.05,
+              "badge": "后量子密码+AI金融+金融科技",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "603112",
+              "name": "华翔股份",
+              "changePercent": 9.99,
+              "badge": "液冷+机器人零部件+压缩机零部件",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "885705.TI",
       "name": "乡村振兴",
@@ -141,60 +226,30 @@
       ]
     },
     {
-      "id": "886100.TI",
-      "name": "DeepSeek概念",
+      "id": "885936.TI",
+      "name": "绿色电力",
       "stockCount": 7,
-      "highestBoardCount": 2,
+      "highestBoardCount": 1,
       "limitUpCount": 7,
       "ladders": [
         {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 10.01,
-              "badge": "DeepSeek拟IPO+智算云服务+华为昇腾",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
           "boardCount": 1,
-          "totalCount": 6,
+          "totalCount": 7,
           "stocks": [
             {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 10.0,
-              "badge": "华为昇腾+AI应用+智能矿山",
+              "id": "002623",
+              "name": "亚玛顿",
+              "changePercent": 10.01,
+              "badge": "控制权变更+骑形网络+光伏玻璃",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 10.02,
-              "badge": "DeepSeek拟IPO+算力服务+超擎数智",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "001230",
-              "name": "劲旅环境",
+              "id": "003039",
+              "name": "顺控发展",
               "changePercent": 10.0,
-              "badge": "环卫装备中标+无人环卫+智慧运营",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "301287",
-              "name": "康力源",
-              "changePercent": 20.01,
-              "badge": "冰雪运动+健身器材+外销",
-              "sortOrder": 4,
+              "badge": "水务+固废处理+佛山国资",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -202,15 +257,39 @@
               "name": "杭钢股份",
               "changePercent": 10.04,
               "badge": "DeepSeek拟IPO+杭钢云算力+浙江国资",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 10.04,
+              "badge": "电力+央企",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600537",
+              "name": "*ST亿晶",
+              "changePercent": 9.88,
+              "badge": "预重整推进+中润光能拟入主+光伏组件",
               "sortOrder": 5,
               "isDragon": false
             },
             {
-              "id": "600571",
-              "name": "信雅达",
-              "changePercent": 10.05,
-              "badge": "后量子密码+AI金融+金融科技",
+              "id": "603112",
+              "name": "华翔股份",
+              "changePercent": 9.99,
+              "badge": "液冷+机器人零部件+压缩机零部件",
               "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "605011",
+              "name": "杭州热电",
+              "changePercent": 9.99,
+              "badge": "热电联产+集中供热+国企改革",
+              "sortOrder": 7,
               "isDragon": false
             }
           ]
@@ -575,69 +654,6 @@
       ]
     },
     {
-      "id": "885936.TI",
-      "name": "绿色电力",
-      "stockCount": 6,
-      "highestBoardCount": 1,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "002623",
-              "name": "亚玛顿",
-              "changePercent": 10.01,
-              "badge": "控制权变更+骑形网络+光伏玻璃",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "003039",
-              "name": "顺控发展",
-              "changePercent": 10.0,
-              "badge": "水务+固废处理+佛山国资",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 10.04,
-              "badge": "DeepSeek拟IPO+杭钢云算力+浙江国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 10.04,
-              "badge": "电力+央企",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "600537",
-              "name": "*ST亿晶",
-              "changePercent": 9.88,
-              "badge": "预重整推进+中润光能拟入主+光伏组件",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "605011",
-              "name": "杭州热电",
-              "changePercent": 9.99,
-              "badge": "热电联产+集中供热+国企改革",
-              "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885586.TI",
       "name": "职业教育",
       "stockCount": 5,
@@ -766,6 +782,67 @@
       ]
     },
     {
+      "id": "885924.TI",
+      "name": "共同富裕示范区",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 10.01,
+              "badge": "DeepSeek拟IPO+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "605179",
+              "name": "一鸣食品",
+              "changePercent": 10.02,
+              "badge": "大消费+乳业+再融资扩产",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 10.05,
+              "badge": "后量子密码+AI金融+金融科技",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603103",
+              "name": "横店影视",
+              "changePercent": 10.02,
+              "badge": "AI短剧+贺岁档+影视院线",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605378",
+              "name": "野马电池",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885951.TI",
       "name": "预制菜",
       "stockCount": 4,
@@ -878,6 +955,59 @@
       ]
     },
     {
+      "id": "885783.TI",
+      "name": "工业互联网",
+      "stockCount": 4,
+      "highestBoardCount": 3,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.0,
+              "badge": "后量子密码+数字身份安全+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 10.0,
+              "badge": "华为昇腾+AI应用+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603112",
+              "name": "华翔股份",
+              "changePercent": 9.99,
+              "badge": "液冷+机器人零部件+压缩机零部件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605378",
+              "name": "野马电池",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885997.TI",
       "name": "比亚迪概念",
       "stockCount": 4,
@@ -930,112 +1060,6 @@
               "changePercent": 10.04,
               "badge": "DeepSeek拟IPO+杭钢云算力+浙江国资",
               "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885823.TI",
-      "name": "氢能源",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000530",
-              "name": "冰山冷热",
-              "changePercent": 9.98,
-              "badge": "冰雪工程+数据中心液冷+船舶制冷",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 10.02,
-              "badge": "DeepSeek拟IPO+算力服务+超擎数智",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "003039",
-              "name": "顺控发展",
-              "changePercent": 10.0,
-              "badge": "水务+固废处理+佛山国资",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 10.04,
-              "badge": "电力+央企",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885915.TI",
-      "name": "物业管理",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000812",
-              "name": "陕西金叶",
-              "changePercent": 10.0,
-              "badge": "烟草配套+高等教育+信托概念",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002162",
-              "name": "悦心健康",
-              "changePercent": 10.12,
-              "badge": "康养机器人+养老服务+长护险",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600149",
-              "name": "廊坊发展",
-              "changePercent": 9.95,
-              "badge": "供热+国企+京津冀",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600682",
-              "name": "南京新百",
-              "changePercent": 10.06,
-              "badge": "百货零售+健康养老+资产出售",
-              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -1166,5 +1190,5 @@
       "breakMarginPct": 10.2
     }
   ],
-  "updatedAt": "2026-12-11 11:13:59"
+  "updatedAt": "2026-12-11 11:24:18"
 }
