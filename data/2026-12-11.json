@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 3,
-    "limitUpSuccessRate": 100,
-    "limitDownCount": 8
+    "limitUpCount": 16,
+    "limitUpSuccessRate": 76,
+    "limitDownCount": 6
   },
   "sentiment": {
     "promotion1To2": {
@@ -38,25 +38,129 @@
         "stockCount": 1
       },
       {
+        "boardCount": 2,
+        "stockCount": 4
+      },
+      {
         "boardCount": 1,
-        "stockCount": 1
+        "stockCount": 10
       }
     ],
     "hotTheme": {
-      "name": "职业教育",
-      "stockCount": 2
+      "name": "2026中报预增",
+      "stockCount": 4
     },
-    "poolFirstBoardCount": 1,
-    "poolContinuousBoardCount": 2,
-    "poolBrokenBoardCount": 0
+    "poolFirstBoardCount": 10,
+    "poolContinuousBoardCount": 6,
+    "poolBrokenBoardCount": 5
   },
   "themes": [
     {
+      "id": "886110.TI",
+      "name": "2026中报预增",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002685",
+              "name": "华东重机",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002162",
+              "name": "悦心健康",
+              "changePercent": 10.12,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002432",
+              "name": "九安医疗",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885413.TI",
+      "name": "创投",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002162",
+              "name": "悦心健康",
+              "changePercent": 10.12,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002432",
+              "name": "九安医疗",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885586.TI",
       "name": "职业教育",
-      "stockCount": 2,
+      "stockCount": 3,
       "highestBoardCount": 5,
-      "limitUpCount": 2,
+      "limitUpCount": 3,
       "ladders": [
         {
           "boardCount": 5,
@@ -74,12 +178,155 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 2,
           "stocks": [
+            {
+              "id": "002162",
+              "name": "悦心健康",
+              "changePercent": 10.12,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
             {
               "id": "003032",
               "name": "传智教育",
               "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885823.TI",
+      "name": "氢能源",
+      "stockCount": 3,
+      "highestBoardCount": 2,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003039",
+              "name": "顺控发展",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 3,
+      "highestBoardCount": 2,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002685",
+              "name": "华东重机",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600571",
+              "name": "信雅达",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 3,
+      "highestBoardCount": 2,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000030",
+              "name": "富奥股份",
+              "changePercent": 9.97,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "003039",
+              "name": "顺控发展",
+              "changePercent": 10.0,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -89,23 +336,39 @@
       ]
     },
     {
-      "id": "885951.TI",
-      "name": "预制菜",
-      "stockCount": 1,
-      "highestBoardCount": 5,
-      "limitUpCount": 1,
+      "id": "885915.TI",
+      "name": "物业管理",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
       "ladders": [
         {
-          "boardCount": 5,
-          "totalCount": 1,
+          "boardCount": 1,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "000721",
-              "name": "西安饮食",
-              "changePercent": 9.99,
+              "id": "002162",
+              "name": "悦心健康",
+              "changePercent": 10.12,
               "badge": null,
               "sortOrder": 1,
-              "isDragon": true
+              "isDragon": false
+            },
+            {
+              "id": "600149",
+              "name": "廊坊发展",
+              "changePercent": 9.95,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600682",
+              "name": "南京新百",
+              "changePercent": 10.06,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
             }
           ]
         }
@@ -114,9 +377,9 @@
     {
       "id": "885497.TI",
       "name": "旅游概念",
-      "stockCount": 1,
+      "stockCount": 2,
       "highestBoardCount": 3,
-      "limitUpCount": 1,
+      "limitUpCount": 2,
       "ladders": [
         {
           "boardCount": 3,
@@ -131,142 +394,18 @@
               "isDragon": true
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885780.TI",
-      "name": "啤酒概念",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
+        },
         {
-          "boardCount": 3,
+          "boardCount": 1,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
+              "id": "003039",
+              "name": "顺控发展",
+              "changePercent": 10.0,
               "badge": null,
               "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885615.TI",
-      "name": "体育产业",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885825.TI",
-      "name": "冰雪产业",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885956.TI",
-      "name": "智慧政务",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885933.TI",
-      "name": "NFT概念",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886067.TI",
-      "name": "低空经济",
-      "stockCount": 1,
-      "highestBoardCount": 3,
-      "limitUpCount": 1,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
+              "isDragon": false
             }
           ]
         }
@@ -275,9 +414,9 @@
     {
       "id": "886095.TI",
       "name": "IP经济(谷子经济)",
-      "stockCount": 1,
+      "stockCount": 2,
       "highestBoardCount": 3,
-      "limitUpCount": 1,
+      "limitUpCount": 2,
       "ladders": [
         {
           "boardCount": 3,
@@ -292,24 +431,15 @@
               "isDragon": true
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885480.TI",
-      "name": "在线教育",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
-      "ladders": [
+        },
         {
           "boardCount": 1,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.01,
+              "id": "600682",
+              "name": "南京新百",
+              "changePercent": 10.06,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -319,20 +449,34 @@
       ]
     },
     {
-      "id": "885742.TI",
-      "name": "摘帽",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
+      "id": "885615.TI",
+      "name": "体育产业",
+      "stockCount": 2,
+      "highestBoardCount": 3,
+      "limitUpCount": 2,
       "ladders": [
         {
-          "boardCount": 1,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.01,
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 9.98,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -342,20 +486,34 @@
       ]
     },
     {
-      "id": "885611.TI",
-      "name": "阿里巴巴概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
+      "id": "885825.TI",
+      "name": "冰雪产业",
+      "stockCount": 2,
+      "highestBoardCount": 3,
+      "limitUpCount": 2,
       "ladders": [
         {
-          "boardCount": 1,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.01,
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 9.98,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -365,20 +523,34 @@
       ]
     },
     {
-      "id": "885923.TI",
-      "name": "鸿蒙概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
+      "id": "886067.TI",
+      "name": "低空经济",
+      "stockCount": 2,
+      "highestBoardCount": 3,
+      "limitUpCount": 2,
       "ladders": [
         {
-          "boardCount": 1,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.01,
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000030",
+              "name": "富奥股份",
+              "changePercent": 9.97,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -388,20 +560,108 @@
       ]
     },
     {
-      "id": "886031.TI",
-      "name": "ChatGPT概念",
-      "stockCount": 1,
-      "highestBoardCount": 1,
-      "limitUpCount": 1,
+      "id": "885623.TI",
+      "name": "参股保险",
+      "stockCount": 2,
+      "highestBoardCount": 2,
+      "limitUpCount": 2,
       "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000030",
+              "name": "富奥股份",
+              "changePercent": 9.97,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
         {
           "boardCount": 1,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.01,
+              "id": "002162",
+              "name": "悦心健康",
+              "changePercent": 10.12,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885785.TI",
+      "name": "小米概念",
+      "stockCount": 2,
+      "highestBoardCount": 2,
+      "limitUpCount": 2,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000030",
+              "name": "富奥股份",
+              "changePercent": 9.97,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002432",
+              "name": "九安医疗",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885743.TI",
+      "name": "军民融合",
+      "stockCount": 2,
+      "highestBoardCount": 2,
+      "limitUpCount": 2,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000530",
+              "name": "冰山冷热",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.02,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -534,5 +794,5 @@
       "breakMarginPct": 10.2
     }
   ],
-  "updatedAt": "2026-12-11 09:30:14"
+  "updatedAt": "2026-12-11 09:40:32"
 }
