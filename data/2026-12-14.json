@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 34,
-    "limitUpSuccessRate": 51,
-    "limitDownCount": 11
+    "limitUpCount": 39,
+    "limitUpSuccessRate": 57,
+    "limitDownCount": 10
   },
   "sentiment": {
     "promotion1To2": {
@@ -47,18 +47,242 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 19
+        "stockCount": 24
       }
     ],
     "hotTheme": {
-      "name": "储能",
-      "stockCount": 10
+      "name": "数据中心(AIDC)",
+      "stockCount": 11
     },
-    "poolFirstBoardCount": 19,
+    "poolFirstBoardCount": 24,
     "poolContinuousBoardCount": 15,
-    "poolBrokenBoardCount": 33
+    "poolBrokenBoardCount": 30
   },
   "themes": [
+    {
+      "id": "885887.TI",
+      "name": "数据中心(AIDC)",
+      "stockCount": 11,
+      "highestBoardCount": 3,
+      "limitUpCount": 11,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "603191",
+              "name": "望变电气",
+              "changePercent": 10.0,
+              "badge": "重卡超充+数据中心变压器+取向硅钢",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "001230",
+              "name": "劲旅环境",
+              "changePercent": 9.97,
+              "badge": "无人环卫+环卫装备+机器人",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600126",
+              "name": "杭钢股份",
+              "changePercent": 9.97,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002364",
+              "name": "中恒电气",
+              "changePercent": 10.0,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": "收购升达康+AI PCB+华为客户",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "301120",
+              "name": "新特电气",
+              "changePercent": 19.98,
+              "badge": "固态变压器+数据中心+电网设备",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600475",
+              "name": "华光环能",
+              "changePercent": 10.01,
+              "badge": "算力+氢能+微电网+无锡国资",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
+              "badge": "固态变压器+算力+电网设备",
+              "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885936.TI",
+      "name": "绿色电力",
+      "stockCount": 11,
+      "highestBoardCount": 2,
+      "limitUpCount": 11,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "600126",
+              "name": "杭钢股份",
+              "changePercent": 9.97,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.99,
+              "badge": "电力+央企改革+绿电",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "605011",
+              "name": "杭州热电",
+              "changePercent": 10.03,
+              "badge": "热电联产+集中供热+国企改革",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 8,
+          "stocks": [
+            {
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 9.93,
+              "badge": "汽车整车+氢能汽车+海南自贸港",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "001201",
+              "name": "东瑞股份",
+              "changePercent": 10.02,
+              "badge": "生猪养殖+供港配额+降本增效",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "001896",
+              "name": "豫能控股",
+              "changePercent": 9.98,
+              "badge": "电力+算力+抽水蓄能",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "301120",
+              "name": "新特电气",
+              "changePercent": 19.98,
+              "badge": "固态变压器+数据中心+电网设备",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600475",
+              "name": "华光环能",
+              "changePercent": 10.01,
+              "badge": "算力+氢能+微电网+无锡国资",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "600726",
+              "name": "华电能源",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "600821",
+              "name": "金开新能",
+              "changePercent": 9.98,
+              "badge": "算力租赁+回购注销+天津国资",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
+              "badge": "固态变压器+算力+电网设备",
+              "sortOrder": 8,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "885921.TI",
       "name": "储能",
@@ -132,7 +356,7 @@
               "id": "301120",
               "name": "新特电气",
               "changePercent": 19.98,
-              "badge": null,
+              "badge": "固态变压器+数据中心+电网设备",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -173,15 +397,122 @@
       ]
     },
     {
-      "id": "885887.TI",
-      "name": "数据中心(AIDC)",
+      "id": "885641.TI",
+      "name": "风电",
       "stockCount": 10,
       "highestBoardCount": 3,
       "limitUpCount": 10,
       "ladders": [
         {
           "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603191",
+              "name": "望变电气",
+              "changePercent": 10.0,
+              "badge": "重卡超充+数据中心变压器+取向硅钢",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
           "totalCount": 2,
+          "stocks": [
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.99,
+              "badge": "电力+央企改革+绿电",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600818",
+              "name": "ST中路",
+              "changePercent": 10.01,
+              "badge": "永久自行车+高空风能+资金占用整改",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "001896",
+              "name": "豫能控股",
+              "changePercent": 9.98,
+              "badge": "电力+算力+抽水蓄能",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002364",
+              "name": "中恒电气",
+              "changePercent": 10.0,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "301120",
+              "name": "新特电气",
+              "changePercent": 19.98,
+              "badge": "固态变压器+数据中心+电网设备",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600726",
+              "name": "华电能源",
+              "changePercent": 10.05,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600821",
+              "name": "金开新能",
+              "changePercent": 9.98,
+              "badge": "算力租赁+回购注销+天津国资",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
+              "badge": "固态变压器+算力+电网设备",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "603667",
+              "name": "五洲新春",
+              "changePercent": 10.0,
+              "badge": "人形机器人+丝杠+机器人专用轴承",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 9,
+      "highestBoardCount": 3,
+      "limitUpCount": 9,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
           "stocks": [
             {
               "id": "600797",
@@ -190,20 +521,12 @@
               "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
-            },
-            {
-              "id": "603191",
-              "name": "望变电气",
-              "changePercent": 10.0,
-              "badge": "重卡超充+数据中心变压器+取向硅钢",
-              "sortOrder": 2,
-              "isDragon": true
             }
           ]
         },
         {
           "boardCount": 2,
-          "totalCount": 4,
+          "totalCount": 3,
           "stocks": [
             {
               "id": "000409",
@@ -214,19 +537,11 @@
               "isDragon": false
             },
             {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 9.98,
-              "badge": "DeepSeek概念+算力服务+超擎数智",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
               "id": "001230",
               "name": "劲旅环境",
               "changePercent": 9.97,
               "badge": "无人环卫+环卫装备+机器人",
-              "sortOrder": 3,
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -234,28 +549,28 @@
               "name": "杭钢股份",
               "changePercent": 9.97,
               "badge": "算力租赁+杭钢云算力+浙江国资",
-              "sortOrder": 4,
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 5,
           "stocks": [
             {
-              "id": "002364",
-              "name": "中恒电气",
+              "id": "002920",
+              "name": "德赛西威",
               "changePercent": 10.0,
-              "badge": "深证成指调入+数据中心电源+800V直流",
+              "badge": "智能驾驶+机器人域控+舱驾一体",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "301120",
-              "name": "新特电气",
-              "changePercent": 19.98,
-              "badge": null,
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": "收购升达康+AI PCB+华为客户",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -268,11 +583,19 @@
               "isDragon": false
             },
             {
-              "id": "601126",
-              "name": "四方股份",
-              "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
+              "id": "600821",
+              "name": "金开新能",
+              "changePercent": 9.98,
+              "badge": "算力租赁+回购注销+天津国资",
               "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.96,
+              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -345,7 +668,7 @@
             {
               "id": "002010",
               "name": "传化智联",
-              "changePercent": 9.53,
+              "changePercent": 10.0,
               "badge": "物流+AI+机器人",
               "sortOrder": 1,
               "isDragon": false
@@ -371,281 +694,6 @@
               "name": "长城汽车",
               "changePercent": 9.98,
               "badge": "海外补贴+回购注销+新能源车",
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885936.TI",
-      "name": "绿色电力",
-      "stockCount": 9,
-      "highestBoardCount": 2,
-      "limitUpCount": 9,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
-              "badge": "算力租赁+杭钢云算力+浙江国资",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 9.99,
-              "badge": "电力+央企改革+绿电",
-              "sortOrder": 2,
-              "isDragon": true
-            },
-            {
-              "id": "605011",
-              "name": "杭州热电",
-              "changePercent": 10.03,
-              "badge": "热电联产+集中供热+国企改革",
-              "sortOrder": 3,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "001201",
-              "name": "东瑞股份",
-              "changePercent": 10.02,
-              "badge": "生猪养殖+供港配额+降本增效",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "001896",
-              "name": "豫能控股",
-              "changePercent": 9.98,
-              "badge": "电力+算力+抽水蓄能",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301120",
-              "name": "新特电气",
-              "changePercent": 19.98,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600475",
-              "name": "华光环能",
-              "changePercent": 10.01,
-              "badge": "算力+氢能+微电网+无锡国资",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "600821",
-              "name": "金开新能",
-              "changePercent": 9.98,
-              "badge": "算力租赁+回购注销+天津国资",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "601126",
-              "name": "四方股份",
-              "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
-              "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885641.TI",
-      "name": "风电",
-      "stockCount": 8,
-      "highestBoardCount": 3,
-      "limitUpCount": 8,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603191",
-              "name": "望变电气",
-              "changePercent": 10.0,
-              "badge": "重卡超充+数据中心变压器+取向硅钢",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 9.99,
-              "badge": "电力+央企改革+绿电",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600818",
-              "name": "ST中路",
-              "changePercent": 10.01,
-              "badge": "永久自行车+高空风能+资金占用整改",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "001896",
-              "name": "豫能控股",
-              "changePercent": 9.98,
-              "badge": "电力+算力+抽水蓄能",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002364",
-              "name": "中恒电气",
-              "changePercent": 10.0,
-              "badge": "深证成指调入+数据中心电源+800V直流",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301120",
-              "name": "新特电气",
-              "changePercent": 19.98,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600821",
-              "name": "金开新能",
-              "changePercent": 9.98,
-              "badge": "算力租赁+回购注销+天津国资",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "601126",
-              "name": "四方股份",
-              "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
-              "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885976.TI",
-      "name": "数字经济",
-      "stockCount": 8,
-      "highestBoardCount": 3,
-      "limitUpCount": 8,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": "DeepSeek概念+智算云服务+华为昇腾",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": "DeepSeek概念+华为昇腾+智能矿山",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "001230",
-              "name": "劲旅环境",
-              "changePercent": 9.97,
-              "badge": "无人环卫+环卫装备+机器人",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
-              "badge": "算力租赁+杭钢云算力+浙江国资",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "002920",
-              "name": "德赛西威",
-              "changePercent": 10.0,
-              "badge": "智能驾驶+机器人域控+舱驾一体",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600475",
-              "name": "华光环能",
-              "changePercent": 10.01,
-              "badge": "算力+氢能+微电网+无锡国资",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600821",
-              "name": "金开新能",
-              "changePercent": 9.98,
-              "badge": "算力租赁+回购注销+天津国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.96,
-              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -745,6 +793,176 @@
       ]
     },
     {
+      "id": "885823.TI",
+      "name": "氢能源",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.99,
+              "badge": "电力+央企改革+绿电",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 9.93,
+              "badge": "汽车整车+氢能汽车+海南自贸港",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002364",
+              "name": "中恒电气",
+              "changePercent": 10.0,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600475",
+              "name": "华光环能",
+              "changePercent": 10.01,
+              "badge": "算力+氢能+微电网+无锡国资",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
+              "badge": "固态变压器+算力+电网设备",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "601633",
+              "name": "长城汽车",
+              "changePercent": 9.98,
+              "badge": "海外补贴+回购注销+新能源车",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.96,
+              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885919.TI",
+      "name": "碳中和",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.99,
+              "badge": "电力+央企改革+绿电",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "605011",
+              "name": "杭州热电",
+              "changePercent": 10.03,
+              "badge": "热电联产+集中供热+国企改革",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 9.93,
+              "badge": "汽车整车+氢能汽车+海南自贸港",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "001896",
+              "name": "豫能控股",
+              "changePercent": 9.98,
+              "badge": "电力+算力+抽水蓄能",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002364",
+              "name": "中恒电气",
+              "changePercent": 10.0,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": "收购升达康+AI PCB+华为客户",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600475",
+              "name": "华光环能",
+              "changePercent": 10.01,
+              "badge": "算力+氢能+微电网+无锡国资",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.96,
+              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885531.TI",
       "name": "光伏概念",
       "stockCount": 7,
@@ -787,7 +1005,7 @@
               "id": "301120",
               "name": "新特电气",
               "changePercent": 19.98,
-              "badge": null,
+              "badge": "固态变压器+数据中心+电网设备",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -828,15 +1046,104 @@
       ]
     },
     {
-      "id": "885823.TI",
-      "name": "氢能源",
-      "stockCount": 7,
-      "highestBoardCount": 2,
-      "limitUpCount": 7,
+      "id": "886069.TI",
+      "name": "人形机器人",
+      "stockCount": 6,
+      "highestBoardCount": 4,
+      "limitUpCount": 6,
       "ladders": [
         {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603370",
+              "name": "华新精科",
+              "changePercent": 9.99,
+              "badge": "人形机器人+关节电机铁芯+董事长提议回购",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
           "boardCount": 2,
-          "totalCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "003032",
+              "name": "传智教育",
+              "changePercent": 10.03,
+              "badge": "AI具身智能+AI职业培训+人形机器人",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "001232",
+              "name": "嘉立创",
+              "changePercent": 10.0,
+              "badge": "PCB+高多层板+人形机器人+次新股",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002010",
+              "name": "传化智联",
+              "changePercent": 10.0,
+              "badge": "物流+AI+机器人",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603667",
+              "name": "五洲新春",
+              "changePercent": 10.0,
+              "badge": "人形机器人+丝杠+机器人专用轴承",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603915",
+              "name": "国茂股份",
+              "changePercent": 10.0,
+              "badge": "人形机器人+谐波减速器+精密减速器",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885756.TI",
+      "name": "芯片概念",
+      "stockCount": 6,
+      "highestBoardCount": 3,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
           "stocks": [
             {
               "id": "000818",
@@ -844,60 +1151,44 @@
               "changePercent": 9.98,
               "badge": "DeepSeek概念+算力服务+超擎数智",
               "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 9.99,
-              "badge": "电力+央企改革+绿电",
-              "sortOrder": 2,
-              "isDragon": true
+              "isDragon": false
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 5,
+          "totalCount": 4,
           "stocks": [
             {
-              "id": "002364",
-              "name": "中恒电气",
+              "id": "001232",
+              "name": "嘉立创",
               "changePercent": 10.0,
-              "badge": "深证成指调入+数据中心电源+800V直流",
+              "badge": "PCB+高多层板+人形机器人+次新股",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "600475",
-              "name": "华光环能",
-              "changePercent": 10.01,
-              "badge": "算力+氢能+微电网+无锡国资",
+              "id": "002248",
+              "name": "华东数控",
+              "changePercent": 9.97,
+              "badge": null,
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "601126",
-              "name": "四方股份",
-              "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": "收购升达康+AI PCB+华为客户",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "601633",
-              "name": "长城汽车",
-              "changePercent": 9.98,
-              "badge": "海外补贴+回购注销+新能源车",
+              "id": "603773",
+              "name": "沃格光电",
+              "changePercent": 10.0,
+              "badge": "玻璃基板+CPO+先进封装",
               "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.96,
-              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
-              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -954,7 +1245,7 @@
             {
               "id": "002010",
               "name": "传化智联",
-              "changePercent": 9.53,
+              "changePercent": 10.0,
               "badge": "物流+AI+机器人",
               "sortOrder": 2,
               "isDragon": false
@@ -1038,7 +1329,7 @@
               "id": "301120",
               "name": "新特电气",
               "changePercent": 19.98,
-              "badge": null,
+              "badge": "固态变压器+数据中心+电网设备",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1055,77 +1346,8 @@
       ]
     },
     {
-      "id": "885919.TI",
-      "name": "碳中和",
-      "stockCount": 6,
-      "highestBoardCount": 2,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 9.99,
-              "badge": "电力+央企改革+绿电",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "605011",
-              "name": "杭州热电",
-              "changePercent": 10.03,
-              "badge": "热电联产+集中供热+国企改革",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "001896",
-              "name": "豫能控股",
-              "changePercent": 9.98,
-              "badge": "电力+算力+抽水蓄能",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002364",
-              "name": "中恒电气",
-              "changePercent": 10.0,
-              "badge": "深证成指调入+数据中心电源+800V直流",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600475",
-              "name": "华光环能",
-              "changePercent": 10.01,
-              "badge": "算力+氢能+微电网+无锡国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.96,
-              "badge": "核能装备+核氢储装备+机器人+甘肃国资",
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885611.TI",
-      "name": "阿里巴巴概念",
+      "id": "885572.TI",
+      "name": "水利",
       "stockCount": 5,
       "highestBoardCount": 3,
       "limitUpCount": 5,
@@ -1135,77 +1357,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": "DeepSeek概念+智算云服务+华为昇腾",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.03,
-              "badge": "AI具身智能+AI职业培训+人形机器人",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
-              "badge": "算力租赁+杭钢云算力+浙江国资",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002364",
-              "name": "中恒电气",
+              "id": "603191",
+              "name": "望变电气",
               "changePercent": 10.0,
-              "badge": "深证成指调入+数据中心电源+800V直流",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "601126",
-              "name": "四方股份",
-              "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885820.TI",
-      "name": "数字孪生",
-      "stockCount": 5,
-      "highestBoardCount": 2,
-      "limitUpCount": 5,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": "DeepSeek概念+华为昇腾+智能矿山",
+              "badge": "重卡超充+数据中心变压器+取向硅钢",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -1216,94 +1371,35 @@
           "totalCount": 4,
           "stocks": [
             {
-              "id": "001232",
-              "name": "嘉立创",
-              "changePercent": 10.0,
-              "badge": "PCB+高多层板+人形机器人+次新股",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
               "id": "002364",
               "name": "中恒电气",
               "changePercent": 10.0,
               "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": "收购升达康+AI PCB+华为客户",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600475",
-              "name": "华光环能",
-              "changePercent": 10.01,
-              "badge": "算力+氢能+微电网+无锡国资",
+              "id": "301120",
+              "name": "新特电气",
+              "changePercent": 19.98,
+              "badge": "固态变压器+数据中心+电网设备",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "601126",
-              "name": "四方股份",
+              "id": "603915",
+              "name": "国茂股份",
               "changePercent": 10.0,
-              "badge": "固态变压器+算力+电网设备",
+              "badge": "人形机器人+谐波减速器+精密减速器",
               "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885997.TI",
-      "name": "比亚迪概念",
-      "stockCount": 4,
-      "highestBoardCount": 4,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603370",
-              "name": "华新精科",
-              "changePercent": 9.99,
-              "badge": "人形机器人+关节电机铁芯+董事长提议回购",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
-              "badge": "算力租赁+杭钢云算力+浙江国资",
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "001232",
-              "name": "嘉立创",
-              "changePercent": 10.0,
-              "badge": "PCB+高多层板+人形机器人+次新股",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002920",
-              "name": "德赛西威",
-              "changePercent": 10.0,
-              "badge": "智能驾驶+机器人域控+舱驾一体",
-              "sortOrder": 2,
               "isDragon": false
             }
           ]
@@ -1454,5 +1550,5 @@
       "breakMarginPct": 4.4
     }
   ],
-  "updatedAt": "2026-12-14 10:11:52"
+  "updatedAt": "2026-12-14 10:22:16"
 }
