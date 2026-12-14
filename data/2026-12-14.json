@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 39,
-    "limitUpSuccessRate": 87,
-    "limitDownCount": 7
+    "limitUpCount": 37,
+    "limitUpSuccessRate": 69,
+    "limitDownCount": 11
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,157 +39,26 @@
       },
       {
         "boardCount": 3,
-        "stockCount": 1
+        "stockCount": 2
       },
       {
         "boardCount": 2,
-        "stockCount": 9
+        "stockCount": 10
       },
       {
         "boardCount": 1,
-        "stockCount": 27
+        "stockCount": 23
       }
     ],
     "hotTheme": {
-      "name": "AI应用",
+      "name": "DeepSeek概念",
       "stockCount": 13
     },
-    "poolFirstBoardCount": 27,
-    "poolContinuousBoardCount": 12,
-    "poolBrokenBoardCount": 6
+    "poolFirstBoardCount": 23,
+    "poolContinuousBoardCount": 14,
+    "poolBrokenBoardCount": 17
   },
   "themes": [
-    {
-      "id": "886108.TI",
-      "name": "AI应用",
-      "stockCount": 13,
-      "highestBoardCount": 3,
-      "limitUpCount": 13,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002432",
-              "name": "九安医疗",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002599",
-              "name": "盛通股份",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603103",
-              "name": "横店影视",
-              "changePercent": 10.03,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 8,
-          "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002123",
-              "name": "梦网科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002425",
-              "name": "凯撒文化",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "003005",
-              "name": "竞业达",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "600637",
-              "name": "东方明珠",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 8,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "886100.TI",
       "name": "DeepSeek概念",
@@ -205,7 +74,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -213,13 +82,13 @@
         },
         {
           "boardCount": 2,
-          "totalCount": 5,
+          "totalCount": 6,
           "stocks": [
             {
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -227,7 +96,7 @@
               "id": "000818",
               "name": "航锦科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -235,7 +104,7 @@
               "id": "001230",
               "name": "劲旅环境",
               "changePercent": 9.97,
-              "badge": null,
+              "badge": "无人环卫+环卫装备+机器人",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -248,22 +117,30 @@
               "isDragon": false
             },
             {
+              "id": "301287",
+              "name": "康力源",
+              "changePercent": 20.0,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
               "id": "600126",
               "name": "杭钢股份",
               "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 5,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 7,
+          "totalCount": 6,
           "stocks": [
             {
-              "id": "000034",
-              "name": "神州数码",
+              "id": "002010",
+              "name": "传化智联",
               "changePercent": 10.0,
               "badge": null,
               "sortOrder": 1,
@@ -273,32 +150,24 @@
               "id": "002123",
               "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
               "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "003005",
-              "name": "竞业达",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 4,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
               "badge": null,
-              "sortOrder": 5,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -306,15 +175,15 @@
               "name": "长城汽车",
               "changePercent": 9.98,
               "badge": null,
-              "sortOrder": 6,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
               "id": "603496",
               "name": "恒为科技",
               "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 7,
+              "badge": "其它",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -336,7 +205,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -350,7 +219,7 @@
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -358,7 +227,7 @@
               "id": "000818",
               "name": "航锦科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -366,7 +235,7 @@
               "id": "001230",
               "name": "劲旅环境",
               "changePercent": 9.97,
-              "badge": null,
+              "badge": "无人环卫+环卫装备+机器人",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -374,7 +243,7 @@
               "id": "600126",
               "name": "杭钢股份",
               "changePercent": 9.97,
-              "badge": null,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -385,49 +254,49 @@
           "totalCount": 7,
           "stocks": [
             {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
               "id": "002123",
               "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
               "isDragon": false
             },
             {
               "id": "002364",
               "name": "中恒电气",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 3,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "002843",
               "name": "泰嘉股份",
               "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 4,
+              "badge": "华为昇腾+锯切龙头+服务器电源",
+              "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
               "badge": null,
-              "sortOrder": 5,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
               "badge": null,
               "sortOrder": 6,
               "isDragon": false
@@ -436,8 +305,115 @@
               "id": "603496",
               "name": "恒为科技",
               "changePercent": 10.02,
-              "badge": null,
+              "badge": "其它",
               "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886108.TI",
+      "name": "AI应用",
+      "stockCount": 10,
+      "highestBoardCount": 3,
+      "limitUpCount": 10,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002432",
+              "name": "九安医疗",
+              "changePercent": 10.0,
+              "badge": "DeepSeek拟IPO+大模型投资+AI医疗",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002599",
+              "name": "盛通股份",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.0,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002425",
+              "name": "凯撒文化",
+              "changePercent": 10.0,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600633",
+              "name": "浙数文化",
+              "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600637",
+              "name": "东方明珠",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.02,
+              "badge": "其它",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -447,9 +423,9 @@
     {
       "id": "885413.TI",
       "name": "创投",
-      "stockCount": 10,
+      "stockCount": 9,
       "highestBoardCount": 3,
-      "limitUpCount": 10,
+      "limitUpCount": 9,
       "ladders": [
         {
           "boardCount": 3,
@@ -459,7 +435,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -473,7 +449,7 @@
               "id": "000818",
               "name": "航锦科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -481,7 +457,7 @@
               "id": "002432",
               "name": "九安医疗",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "DeepSeek拟IPO+大模型投资+AI医疗",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -489,30 +465,22 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 7,
+          "totalCount": 6,
           "stocks": [
             {
               "id": "002425",
               "name": "凯撒文化",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "其它",
               "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "300533",
-              "name": "冰川网络",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 3,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -520,138 +488,31 @@
               "name": "东方明珠",
               "changePercent": 9.99,
               "badge": null,
-              "sortOrder": 4,
+              "sortOrder": 3,
               "isDragon": false
             },
             {
               "id": "600892",
               "name": "大晟文化",
               "changePercent": 9.91,
-              "badge": null,
-              "sortOrder": 5,
+              "badge": "AI漫剧+游戏+控股股东变更+业绩补偿",
+              "sortOrder": 4,
               "isDragon": false
             },
             {
               "id": "603258",
               "name": "电魂网络",
               "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 6,
+              "badge": "游戏+IP衍生品+《修仙时代》",
+              "sortOrder": 5,
               "isDragon": false
             },
             {
               "id": "603496",
               "name": "恒为科技",
               "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 7,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885779.TI",
-      "name": "腾讯概念",
-      "stockCount": 10,
-      "highestBoardCount": 3,
-      "limitUpCount": 10,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002599",
-              "name": "盛通股份",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 7,
-          "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002123",
-              "name": "梦网科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002364",
-              "name": "中恒电气",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002425",
-              "name": "凯撒文化",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
+              "badge": "其它",
               "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "600637",
-              "name": "东方明珠",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 7,
               "isDragon": false
             }
           ]
@@ -661,9 +522,9 @@
     {
       "id": "885957.TI",
       "name": "东数西算(算力)",
-      "stockCount": 10,
+      "stockCount": 9,
       "highestBoardCount": 3,
-      "limitUpCount": 10,
+      "limitUpCount": 9,
       "ladders": [
         {
           "boardCount": 3,
@@ -673,7 +534,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -687,7 +548,7 @@
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -695,7 +556,7 @@
               "id": "000818",
               "name": "航锦科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -703,7 +564,7 @@
               "id": "600126",
               "name": "杭钢股份",
               "changePercent": 9.97,
-              "badge": null,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -711,54 +572,46 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 6,
+          "totalCount": 5,
           "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
             {
               "id": "002123",
               "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
               "isDragon": false
             },
             {
               "id": "002364",
               "name": "中恒电气",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "003005",
-              "name": "竞业达",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 4,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
               "badge": null,
-              "sortOrder": 5,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
               "id": "603496",
               "name": "恒为科技",
               "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 6,
+              "badge": "其它",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -768,9 +621,9 @@
     {
       "id": "885611.TI",
       "name": "阿里巴巴概念",
-      "stockCount": 9,
+      "stockCount": 8,
       "highestBoardCount": 3,
-      "limitUpCount": 9,
+      "limitUpCount": 8,
       "ladders": [
         {
           "boardCount": 3,
@@ -780,7 +633,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -802,7 +655,7 @@
               "id": "600126",
               "name": "杭钢股份",
               "changePercent": 9.97,
-              "badge": null,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -810,54 +663,46 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 6,
+          "totalCount": 5,
           "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
             {
               "id": "002123",
               "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
               "isDragon": false
             },
             {
               "id": "002364",
               "name": "中恒电气",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 3,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "002425",
               "name": "凯撒文化",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "300533",
-              "name": "冰川网络",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 5,
+              "badge": "其它",
+              "sortOrder": 3,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
               "badge": null,
-              "sortOrder": 6,
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -865,11 +710,11 @@
       ]
     },
     {
-      "id": "885312.TI",
-      "name": "物联网",
-      "stockCount": 9,
+      "id": "885779.TI",
+      "name": "腾讯概念",
+      "stockCount": 8,
       "highestBoardCount": 3,
-      "limitUpCount": 9,
+      "limitUpCount": 8,
       "ladders": [
         {
           "boardCount": 3,
@@ -879,7 +724,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -887,22 +732,14 @@
         },
         {
           "boardCount": 2,
-          "totalCount": 3,
+          "totalCount": 2,
           "stocks": [
             {
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "001230",
-              "name": "劲旅环境",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -910,7 +747,7 @@
               "name": "盛通股份",
               "changePercent": 9.96,
               "badge": null,
-              "sortOrder": 3,
+              "sortOrder": 2,
               "isDragon": false
             }
           ]
@@ -920,140 +757,41 @@
           "totalCount": 5,
           "stocks": [
             {
-              "id": "000034",
-              "name": "神州数码",
+              "id": "002123",
+              "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002123",
-              "name": "梦网科技",
+              "id": "002364",
+              "name": "中恒电气",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "深证成指调入+数据中心电源+800V直流",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "003005",
-              "name": "竞业达",
+              "id": "002425",
+              "name": "凯撒文化",
+              "changePercent": 10.0,
+              "badge": "其它",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600633",
+              "name": "浙数文化",
+              "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "600637",
+              "name": "东方明珠",
               "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885923.TI",
-      "name": "鸿蒙概念",
-      "stockCount": 9,
-      "highestBoardCount": 3,
-      "limitUpCount": 9,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002599",
-              "name": "盛通股份",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "003032",
-              "name": "传智教育",
-              "changePercent": 10.03,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002123",
-              "name": "梦网科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.02,
               "badge": null,
               "sortOrder": 5,
               "isDragon": false
@@ -1065,9 +803,9 @@
     {
       "id": "886069.TI",
       "name": "人形机器人",
-      "stockCount": 8,
+      "stockCount": 7,
       "highestBoardCount": 4,
-      "limitUpCount": 8,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 4,
@@ -1077,7 +815,7 @@
               "id": "603370",
               "name": "华新精科",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "人形机器人+关节电机铁芯+董事长提议回购",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -1107,149 +845,50 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 5,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "001232",
               "name": "嘉立创",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "PCB+高多层板+人形机器人",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "003033",
-              "name": "征和工业",
-              "changePercent": 10.01,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603051",
-              "name": "鹿山新材",
+              "id": "002010",
+              "name": "传化智联",
               "changePercent": 10.0,
               "badge": null,
-              "sortOrder": 3,
+              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "603667",
               "name": "五洲新春",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 4,
+              "badge": "人形机器人+丝杠+机器人专用轴承",
+              "sortOrder": 3,
               "isDragon": false
             },
             {
               "id": "603915",
               "name": "国茂股份",
               "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886099.TI",
-      "name": "AI智能体",
-      "stockCount": 8,
-      "highestBoardCount": 3,
-      "limitUpCount": 8,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000409",
-              "name": "云鼎科技",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "003005",
-              "name": "竞业达",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
+              "badge": "人形机器人+谐波减速器+精密减速器",
               "sortOrder": 4,
               "isDragon": false
-            },
-            {
-              "id": "600637",
-              "name": "东方明珠",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "603258",
-              "name": "电魂网络",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 6,
-              "isDragon": false
             }
           ]
         }
       ]
     },
     {
-      "id": "886050.TI",
-      "name": "算力租赁",
-      "stockCount": 8,
+      "id": "885923.TI",
+      "name": "鸿蒙概念",
+      "stockCount": 7,
       "highestBoardCount": 3,
-      "limitUpCount": 8,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 3,
@@ -1259,98 +898,7 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002123",
-              "name": "梦网科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885976.TI",
-      "name": "数字经济",
-      "stockCount": 8,
-      "highestBoardCount": 3,
-      "limitUpCount": 8,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600797",
-              "name": "浙大网新",
-              "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -1364,22 +912,22 @@
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "001230",
-              "name": "劲旅环境",
-              "changePercent": 9.97,
+              "id": "002599",
+              "name": "盛通股份",
+              "changePercent": 9.96,
               "badge": null,
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600126",
-              "name": "杭钢股份",
-              "changePercent": 9.97,
+              "id": "003032",
+              "name": "传智教育",
+              "changePercent": 10.03,
               "badge": null,
               "sortOrder": 3,
               "isDragon": false
@@ -1388,38 +936,30 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "003033",
-              "name": "征和工业",
-              "changePercent": 10.01,
-              "badge": null,
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.0,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
               "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 2,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 3,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.79,
-              "badge": null,
-              "sortOrder": 4,
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.02,
+              "badge": "其它",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -1427,8 +967,8 @@
       ]
     },
     {
-      "id": "886041.TI",
-      "name": "数据要素",
+      "id": "885976.TI",
+      "name": "数字经济",
       "stockCount": 7,
       "highestBoardCount": 3,
       "limitUpCount": 7,
@@ -1441,7 +981,248 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "001230",
+              "name": "劲旅环境",
+              "changePercent": 9.97,
+              "badge": "无人环卫+环卫装备+机器人",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600126",
+              "name": "杭钢股份",
+              "changePercent": 9.97,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
               "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600633",
+              "name": "浙数文化",
+              "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885312.TI",
+      "name": "物联网",
+      "stockCount": 7,
+      "highestBoardCount": 3,
+      "limitUpCount": 7,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000409",
+              "name": "云鼎科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "001230",
+              "name": "劲旅环境",
+              "changePercent": 9.97,
+              "badge": "无人环卫+环卫装备+机器人",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002599",
+              "name": "盛通股份",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "301287",
+              "name": "康力源",
+              "changePercent": 20.0,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.0,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.02,
+              "badge": "其它",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 6,
+      "highestBoardCount": 4,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603370",
+              "name": "华新精科",
+              "changePercent": 9.99,
+              "badge": "人形机器人+关节电机铁芯+董事长提议回购",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002364",
+              "name": "中恒电气",
+              "changePercent": 10.0,
+              "badge": "深证成指调入+数据中心电源+800V直流",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002843",
+              "name": "泰嘉股份",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+锯切龙头+服务器电源",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "601126",
+              "name": "四方股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886041.TI",
+      "name": "数据要素",
+      "stockCount": 6,
+      "highestBoardCount": 3,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -1455,7 +1236,7 @@
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -1463,13 +1244,13 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 5,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "002123",
               "name": "梦网科技",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -1477,32 +1258,24 @@
               "id": "002364",
               "name": "中恒电气",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "深证成指调入+数据中心电源+800V直流",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "003005",
-              "name": "竞业达",
-              "changePercent": 9.99,
+              "id": "300977",
+              "name": "深圳瑞捷",
+              "changePercent": 20.02,
               "badge": null,
               "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "301172",
-              "name": "君逸数码",
-              "changePercent": 19.99,
-              "badge": null,
-              "sortOrder": 4,
               "isDragon": false
             },
             {
               "id": "600633",
               "name": "浙数文化",
               "changePercent": 9.96,
-              "badge": null,
-              "sortOrder": 5,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -1510,11 +1283,11 @@
       ]
     },
     {
-      "id": "885362.TI",
-      "name": "云计算",
-      "stockCount": 7,
+      "id": "886050.TI",
+      "name": "算力租赁",
+      "stockCount": 6,
       "highestBoardCount": 3,
-      "limitUpCount": 7,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 3,
@@ -1524,7 +1297,82 @@
               "id": "600797",
               "name": "浙大网新",
               "changePercent": 9.96,
-              "badge": null,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 9.98,
+              "badge": "DeepSeek概念+算力服务+超擎数智",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600126",
+              "name": "杭钢股份",
+              "changePercent": 9.97,
+              "badge": "算力租赁+杭钢云算力+浙江国资",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002123",
+              "name": "梦网科技",
+              "changePercent": 10.0,
+              "badge": "算力租赁+云通信+重载无人机+战略合作",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600633",
+              "name": "浙数文化",
+              "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.02,
+              "badge": "其它",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886099.TI",
+      "name": "AI智能体",
+      "stockCount": 6,
+      "highestBoardCount": 3,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600797",
+              "name": "浙大网新",
+              "changePercent": 9.96,
+              "badge": "DeepSeek概念+智算云服务+华为昇腾",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -1538,14 +1386,14 @@
               "id": "000409",
               "name": "云鼎科技",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "DeepSeek概念+华为昇腾+智能矿山",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 9.98,
+              "id": "301287",
+              "name": "康力源",
+              "changePercent": 20.0,
               "badge": null,
               "sortOrder": 2,
               "isDragon": false
@@ -1554,38 +1402,30 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "000034",
-              "name": "神州数码",
-              "changePercent": 10.0,
-              "badge": null,
+              "id": "600633",
+              "name": "浙数文化",
+              "changePercent": 9.96,
+              "badge": "数据中心+AI短剧+游戏+AI应用",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002123",
-              "name": "梦网科技",
-              "changePercent": 10.0,
+              "id": "600637",
+              "name": "东方明珠",
+              "changePercent": 9.99,
               "badge": null,
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600633",
-              "name": "浙数文化",
-              "changePercent": 9.96,
-              "badge": null,
+              "id": "603258",
+              "name": "电魂网络",
+              "changePercent": 9.99,
+              "badge": "游戏+IP衍生品+《修仙时代》",
               "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -1736,5 +1576,5 @@
       "breakMarginPct": 4.4
     }
   ],
-  "updatedAt": "2026-12-14 09:40:41"
+  "updatedAt": "2026-12-14 09:50:59"
 }
