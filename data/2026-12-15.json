@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 27,
-    "limitUpSuccessRate": 57,
-    "limitDownCount": 25
+    "limitUpCount": 26,
+    "limitUpSuccessRate": 53,
+    "limitDownCount": 26
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,87 +39,18 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 21
+        "stockCount": 20
       }
     ],
     "hotTheme": {
-      "name": "锂电池概念",
-      "stockCount": 6
+      "name": "氢能源",
+      "stockCount": 5
     },
-    "poolFirstBoardCount": 21,
+    "poolFirstBoardCount": 20,
     "poolContinuousBoardCount": 6,
-    "poolBrokenBoardCount": 20
+    "poolBrokenBoardCount": 23
   },
   "themes": [
-    {
-      "id": "885710.TI",
-      "name": "锂电池概念",
-      "stockCount": 6,
-      "highestBoardCount": 2,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002992",
-              "name": "宝明科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "002058",
-              "name": "紫竹高科",
-              "changePercent": 10.03,
-              "badge": "固态电池+铝塑膜+汽车检具",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "301513",
-              "name": "尚水智能",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600171",
-              "name": "上海贝岭",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603200",
-              "name": "上海洗霸",
-              "changePercent": 10.01,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603400",
-              "name": "华之杰",
-              "changePercent": 10.0,
-              "badge": "机器人+芯片+液冷+并购重组",
-              "sortOrder": 5,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "885823.TI",
       "name": "氢能源",
@@ -149,7 +80,7 @@
               "id": "000593",
               "name": "德龙汇能",
               "changePercent": 10.02,
-              "badge": null,
+              "badge": "燃气+氢能+参股半导体",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -175,6 +106,122 @@
               "changePercent": 10.02,
               "badge": "石化工程+化工新材料",
               "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885756.TI",
+      "name": "芯片概念",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "001212",
+              "name": "中旗新材",
+              "changePercent": 10.0,
+              "badge": "半导体材料+高纯石英砂+先进封装",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "600171",
+              "name": "上海贝岭",
+              "changePercent": 9.99,
+              "badge": "光模块AFE+模拟芯片+汽车电子",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600658",
+              "name": "电子城",
+              "changePercent": 10.03,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600877",
+              "name": "电科芯片",
+              "changePercent": 10.01,
+              "badge": "卫星通信+北斗导航+硅基模拟芯片",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603400",
+              "name": "华之杰",
+              "changePercent": 10.0,
+              "badge": "机器人+芯片+液冷+并购重组",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885710.TI",
+      "name": "锂电池概念",
+      "stockCount": 5,
+      "highestBoardCount": 1,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002058",
+              "name": "紫竹高科",
+              "changePercent": 10.03,
+              "badge": "固态电池+铝塑膜+汽车检具",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "301513",
+              "name": "尚水智能",
+              "changePercent": 20.0,
+              "badge": "锂电制浆+固态电池设备+碳酸锂涨价",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600171",
+              "name": "上海贝岭",
+              "changePercent": 9.99,
+              "badge": "光模块AFE+模拟芯片+汽车电子",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603200",
+              "name": "上海洗霸",
+              "changePercent": 10.01,
+              "badge": "固态电池+数据中心液冷+水处理",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603400",
+              "name": "华之杰",
+              "changePercent": 10.0,
+              "badge": "机器人+芯片+液冷+并购重组",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -218,7 +265,7 @@
               "id": "600171",
               "name": "上海贝岭",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "光模块AFE+模拟芯片+汽车电子",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -228,159 +275,6 @@
               "changePercent": 10.0,
               "badge": "机器人+芯片+液冷+并购重组",
               "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886032.TI",
-      "name": "固态电池",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002992",
-              "name": "宝明科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002058",
-              "name": "紫竹高科",
-              "changePercent": 10.03,
-              "badge": "固态电池+铝塑膜+汽车检具",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "301513",
-              "name": "尚水智能",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603200",
-              "name": "上海洗霸",
-              "changePercent": 10.01,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885997.TI",
-      "name": "比亚迪概念",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002992",
-              "name": "宝明科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "003021",
-              "name": "兆威机电",
-              "changePercent": 10.0,
-              "badge": "灵巧手+人形机器人+微型传动",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "300278",
-              "name": "华昌达",
-              "changePercent": 20.06,
-              "badge": "具身智能+机器人+特斯拉",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301513",
-              "name": "尚水智能",
-              "changePercent": 20.0,
-              "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885430.TI",
-      "name": "天然气",
-      "stockCount": 4,
-      "highestBoardCount": 1,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "000407",
-              "name": "胜利股份",
-              "changePercent": 10.03,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000593",
-              "name": "德龙汇能",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600903",
-              "name": "贵州燃气",
-              "changePercent": 10.02,
-              "badge": "城市燃气+页岩气并购+高纯氦气+贵州国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603637",
-              "name": "镇海股份",
-              "changePercent": 10.02,
-              "badge": "石化工程+化工新材料",
-              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -402,7 +296,7 @@
               "id": "000593",
               "name": "德龙汇能",
               "changePercent": 10.02,
-              "badge": null,
+              "badge": "燃气+氢能+参股半导体",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -504,7 +398,7 @@
               "id": "600171",
               "name": "上海贝岭",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "光模块AFE+模拟芯片+汽车电子",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -602,7 +496,7 @@
               "id": "000593",
               "name": "德龙汇能",
               "changePercent": 10.02,
-              "badge": null,
+              "badge": "燃气+氢能+参股半导体",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -655,7 +549,7 @@
               "id": "603200",
               "name": "上海洗霸",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "固态电池+数据中心液冷+水处理",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -692,7 +586,7 @@
               "id": "600171",
               "name": "上海贝岭",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "光模块AFE+模拟芯片+汽车电子",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -700,7 +594,7 @@
               "id": "603200",
               "name": "上海洗霸",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "固态电池+数据中心液冷+水处理",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -709,44 +603,38 @@
       ]
     },
     {
-      "id": "885800.TI",
-      "name": "消费电子概念",
+      "id": "885430.TI",
+      "name": "天然气",
       "stockCount": 3,
-      "highestBoardCount": 2,
+      "highestBoardCount": 1,
       "limitUpCount": 3,
       "ladders": [
         {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002992",
-              "name": "宝明科技",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "600877",
-              "name": "电科芯片",
-              "changePercent": 10.01,
-              "badge": "卫星通信+北斗导航+硅基模拟芯片",
+              "id": "000593",
+              "name": "德龙汇能",
+              "changePercent": 10.02,
+              "badge": "燃气+氢能+参股半导体",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603400",
-              "name": "华之杰",
-              "changePercent": 10.0,
-              "badge": "机器人+芯片+液冷+并购重组",
+              "id": "600903",
+              "name": "贵州燃气",
+              "changePercent": 10.02,
+              "badge": "城市燃气+页岩气并购+高纯氦气+贵州国资",
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603637",
+              "name": "镇海股份",
+              "changePercent": 10.02,
+              "badge": "石化工程+化工新材料",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -754,44 +642,116 @@
       ]
     },
     {
-      "id": "885915.TI",
-      "name": "物业管理",
+      "id": "885427.TI",
+      "name": "高端装备",
       "stockCount": 3,
-      "highestBoardCount": 2,
+      "highestBoardCount": 1,
       "limitUpCount": 3,
       "ladders": [
         {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600376",
-              "name": "首开股份",
-              "changePercent": 9.92,
-              "badge": "公司债融资+房地产开发+间接持股宇树+北京国资",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "600828",
-              "name": "茂业商业",
-              "changePercent": 10.13,
-              "badge": "百货零售+全渠道运营+自有物业",
+              "id": "002031",
+              "name": "巨轮智能",
+              "changePercent": 9.91,
+              "badge": "人形机器人+减速器+轮胎装备",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "600854",
-              "name": "春兰股份",
-              "changePercent": 9.9,
-              "badge": "空调+房地产+国资",
+              "id": "300278",
+              "name": "华昌达",
+              "changePercent": 20.06,
+              "badge": "具身智能+机器人+特斯拉",
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "301513",
+              "name": "尚水智能",
+              "changePercent": 20.0,
+              "badge": "锂电制浆+固态电池设备+碳酸锂涨价",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886008.TI",
+      "name": "减速器",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002031",
+              "name": "巨轮智能",
+              "changePercent": 9.91,
+              "badge": "人形机器人+减速器+轮胎装备",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003021",
+              "name": "兆威机电",
+              "changePercent": 10.0,
+              "badge": "灵巧手+人形机器人+微型传动",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603119",
+              "name": "浙江荣泰",
+              "changePercent": 9.99,
+              "badge": "股份转让+人形机器人+精密结构件",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885467.TI",
+      "name": "特斯拉概念",
+      "stockCount": 3,
+      "highestBoardCount": 1,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002058",
+              "name": "紫竹高科",
+              "changePercent": 10.03,
+              "badge": "固态电池+铝塑膜+汽车检具",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300278",
+              "name": "华昌达",
+              "changePercent": 20.06,
+              "badge": "具身智能+机器人+特斯拉",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603119",
+              "name": "浙江荣泰",
+              "changePercent": 9.99,
+              "badge": "股份转让+人形机器人+精密结构件",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -942,5 +902,5 @@
       "breakMarginPct": 14.9
     }
   ],
-  "updatedAt": "2026-12-15 10:12:08"
+  "updatedAt": "2026-12-15 10:22:29"
 }
