@@ -8,8 +8,8 @@
   "marketSummary": {
     "indexChangePercent": null,
     "limitUpCount": 17,
-    "limitUpSuccessRate": 57,
-    "limitDownCount": 26
+    "limitUpSuccessRate": 53,
+    "limitDownCount": 23
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,38 +43,38 @@
       }
     ],
     "hotTheme": {
-      "name": "5G",
-      "stockCount": 6
+      "name": "储能",
+      "stockCount": 7
     },
     "poolFirstBoardCount": 12,
     "poolContinuousBoardCount": 5,
-    "poolBrokenBoardCount": 13
+    "poolBrokenBoardCount": 15
   },
   "themes": [
     {
-      "id": "885556.TI",
-      "name": "5G",
-      "stockCount": 6,
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 7,
       "highestBoardCount": 2,
-      "limitUpCount": 6,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 2,
           "totalCount": 2,
           "stocks": [
             {
-              "id": "003021",
-              "name": "兆威机电",
-              "changePercent": 10.0,
-              "badge": "灵巧手+人形机器人+微型传动",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
               "id": "600877",
               "name": "电科芯片",
               "changePercent": 9.98,
               "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "603400",
+              "name": "华之杰",
+              "changePercent": 10.0,
+              "badge": "机器人+芯片+液冷+并购重组",
               "sortOrder": 2,
               "isDragon": true
             }
@@ -82,13 +82,13 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 5,
           "stocks": [
             {
-              "id": "000818",
-              "name": "航锦科技",
-              "changePercent": 10.0,
-              "badge": "算力服务+英伟达合作+国企",
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.98,
+              "badge": "AI眼镜+声学模组+股权激励",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -101,19 +101,27 @@
               "isDragon": false
             },
             {
-              "id": "300608",
-              "name": "思特奇",
-              "changePercent": 19.98,
-              "badge": "算力调度+AI大模型+运营商AI",
+              "id": "002692",
+              "name": "远程股份",
+              "changePercent": 10.03,
+              "badge": "电线电缆+收购中复碳芯+无锡国资",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "603728",
-              "name": "鸣志电器",
-              "changePercent": 10.01,
-              "badge": "人形机器人+空心杯电机+运动控制",
+              "id": "603399",
+              "name": "永杉锂业",
+              "changePercent": 10.04,
+              "badge": "锂盐+固态电池+定增过会",
               "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603933",
+              "name": "睿能科技",
+              "changePercent": 9.98,
+              "badge": "人形机器人+并购重组+工业自动化",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -181,76 +189,7 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885921.TI",
-      "name": "储能",
-      "stockCount": 6,
-      "highestBoardCount": 2,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "600877",
-              "name": "电科芯片",
-              "changePercent": 9.98,
-              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "603400",
-              "name": "华之杰",
-              "changePercent": 10.0,
-              "badge": "机器人+芯片+液冷+并购重组",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.98,
-              "badge": "AI眼镜+声学模组+股权激励",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 9.94,
-              "badge": "AI安全+超融合中标+华为昇腾",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002692",
-              "name": "远程股份",
-              "changePercent": 10.03,
-              "badge": "电线电缆+收购中复碳芯+无锡国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603933",
-              "name": "睿能科技",
-              "changePercent": 9.98,
-              "badge": "其它",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -319,8 +258,130 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885710.TI",
+      "name": "锂电池概念",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "603400",
+              "name": "华之杰",
+              "changePercent": 10.0,
+              "badge": "机器人+芯片+液冷+并购重组",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000068",
+              "name": "华控赛格",
+              "changePercent": 10.19,
+              "badge": "锂电负极+海绵城市+子公司完成清算注销+山西国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000546",
+              "name": "金圆股份",
+              "changePercent": 10.08,
+              "badge": "盐湖提锂+锂矿布局+固废资源化",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.98,
+              "badge": "AI眼镜+声学模组+股权激励",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603399",
+              "name": "永杉锂业",
+              "changePercent": 10.04,
+              "badge": "锂盐+固态电池+定增过会",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885556.TI",
+      "name": "5G",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "003021",
+              "name": "兆威机电",
+              "changePercent": 10.0,
+              "badge": "灵巧手+人形机器人+微型传动",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "600877",
+              "name": "电科芯片",
+              "changePercent": 9.98,
+              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000818",
+              "name": "航锦科技",
+              "changePercent": 10.0,
+              "badge": "算力服务+英伟达合作+国企",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.94,
+              "badge": "AI安全+超融合中标+华为昇腾",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 19.98,
+              "badge": "算力调度+AI大模型+运营商AI",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -373,59 +434,6 @@
               "name": "思特奇",
               "changePercent": 19.98,
               "badge": "算力调度+AI大模型+运营商AI",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886069.TI",
-      "name": "人形机器人",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "003021",
-              "name": "兆威机电",
-              "changePercent": 10.0,
-              "badge": "灵巧手+人形机器人+微型传动",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "603337",
-              "name": "杰克科技",
-              "changePercent": 9.99,
-              "badge": "人形机器人+机器人产线+缝制机械",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "603728",
-              "name": "鸣志电器",
-              "changePercent": 10.01,
-              "badge": "人形机器人+空心杯电机+运动控制",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603933",
-              "name": "睿能科技",
-              "changePercent": 9.98,
-              "badge": "其它",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -531,60 +539,7 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885710.TI",
-      "name": "锂电池概念",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603400",
-              "name": "华之杰",
-              "changePercent": 10.0,
-              "badge": "机器人+芯片+液冷+并购重组",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000068",
-              "name": "华控赛格",
-              "changePercent": 10.19,
-              "badge": "黑龙江奥原注销+资产处置收益+海绵城市+山西国资",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000546",
-              "name": "金圆股份",
-              "changePercent": 10.08,
-              "badge": "铜价上涨+盐湖提锂+固废资源化",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.98,
-              "badge": "AI眼镜+声学模组+股权激励",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -637,7 +592,7 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -660,7 +615,7 @@
               "id": "000068",
               "name": "华控赛格",
               "changePercent": 10.19,
-              "badge": "黑龙江奥原注销+资产处置收益+海绵城市+山西国资",
+              "badge": "锂电负极+海绵城市+子公司完成清算注销+山西国资",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -778,7 +733,7 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -825,7 +780,7 @@
               "id": "603933",
               "name": "睿能科技",
               "changePercent": 9.98,
-              "badge": "其它",
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -871,6 +826,51 @@
               "name": "思特奇",
               "changePercent": 19.98,
               "badge": "算力调度+AI大模型+运营商AI",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886057.TI",
+      "name": "新型工业化",
+      "stockCount": 3,
+      "highestBoardCount": 2,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "003021",
+              "name": "兆威机电",
+              "changePercent": 10.0,
+              "badge": "灵巧手+人形机器人+微型传动",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.94,
+              "badge": "AI安全+超融合中标+华为昇腾",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603933",
+              "name": "睿能科技",
+              "changePercent": 9.98,
+              "badge": "人形机器人+并购重组+工业自动化",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -1062,5 +1062,5 @@
       "breakMarginPct": 3.9
     }
   ],
-  "updatedAt": "2026-12-16 10:02:06"
+  "updatedAt": "2026-12-16 10:12:34"
 }
