@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 21,
-    "limitUpSuccessRate": 66,
-    "limitDownCount": 14
+    "limitUpCount": 24,
+    "limitUpSuccessRate": 62,
+    "limitDownCount": 16
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,14 +25,10 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "首开股份",
-      "boardCount": 4
+      "stockName": "电科芯片",
+      "boardCount": 3
     },
     "poolLadderSummary": [
-      {
-        "boardCount": 4,
-        "stockCount": 1
-      },
       {
         "boardCount": 3,
         "stockCount": 1
@@ -43,24 +39,24 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 13
+        "stockCount": 17
       }
     ],
     "hotTheme": {
       "name": "消费电子概念",
-      "stockCount": 11
+      "stockCount": 10
     },
-    "poolFirstBoardCount": 13,
-    "poolContinuousBoardCount": 8,
-    "poolBrokenBoardCount": 11
+    "poolFirstBoardCount": 17,
+    "poolContinuousBoardCount": 7,
+    "poolBrokenBoardCount": 15
   },
   "themes": [
     {
       "id": "885800.TI",
       "name": "消费电子概念",
-      "stockCount": 11,
+      "stockCount": 10,
       "highestBoardCount": 3,
-      "limitUpCount": 11,
+      "limitUpCount": 10,
       "ladders": [
         {
           "boardCount": 3,
@@ -100,14 +96,22 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 8,
+          "totalCount": 7,
           "stocks": [
             {
               "id": "002369",
               "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
+              "badge": "消费电子+机器人概念+诉讼追偿",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -115,31 +119,15 @@
               "name": "美格智能",
               "changePercent": 9.99,
               "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 2,
+              "sortOrder": 3,
               "isDragon": false
             },
             {
               "id": "002888",
               "name": "惠威科技",
               "changePercent": 10.03,
-              "badge": "华为HiPlay+星闪+智能音箱",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "badge": "智能音箱+华为HiPlay+星闪",
               "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "301383",
-              "name": "天键股份",
-              "changePercent": 20.0,
-              "badge": "AI终端+智能穿戴+电子商务+外销",
-              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -147,15 +135,15 @@
               "name": "天龙股份",
               "changePercent": 10.03,
               "badge": "人形机器人+4D毫米波雷达+汽车零部件",
-              "sortOrder": 6,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
               "id": "603758",
               "name": "秦安股份",
               "changePercent": 10.01,
-              "badge": "汽车零部件+真空镀膜+汽车零部件ETF七连涨",
-              "sortOrder": 7,
+              "badge": "投资墨现科技+汽车零部件+真空镀膜",
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -163,7 +151,7 @@
               "name": "慧为智能",
               "changePercent": 30.0,
               "badge": "端侧AI+AI NAS+智能终端",
-              "sortOrder": 8,
+              "sortOrder": 7,
               "isDragon": false
             }
           ]
@@ -193,7 +181,7 @@
         },
         {
           "boardCount": 2,
-          "totalCount": 3,
+          "totalCount": 2,
           "stocks": [
             {
               "id": "000586",
@@ -210,27 +198,27 @@
               "badge": "AI及物联网+算力调度+AI大模型",
               "sortOrder": 2,
               "isDragon": false
-            },
-            {
-              "id": "603728",
-              "name": "鸣志电器",
-              "changePercent": 10.01,
-              "badge": "人形机器人+空心杯电机+运动控制",
-              "sortOrder": 3,
-              "isDragon": false
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 5,
           "stocks": [
             {
               "id": "002369",
               "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
+              "badge": "消费电子+机器人概念+诉讼追偿",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -238,15 +226,15 @@
               "name": "美格智能",
               "changePercent": 9.99,
               "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 2,
+              "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
-              "sortOrder": 3,
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -254,7 +242,7 @@
               "name": "慧为智能",
               "changePercent": 30.0,
               "badge": "端侧AI+AI NAS+智能终端",
-              "sortOrder": 4,
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -270,27 +258,35 @@
       "ladders": [
         {
           "boardCount": 2,
-          "totalCount": 1,
+          "totalCount": 2,
           "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            },
             {
               "id": "300608",
               "name": "思特奇",
               "changePercent": 20.0,
               "badge": "AI及物联网+算力调度+AI大模型",
-              "sortOrder": 1,
+              "sortOrder": 2,
               "isDragon": true
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 6,
+          "totalCount": 5,
           "stocks": [
             {
               "id": "002369",
               "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
+              "badge": "消费电子+机器人概念+诉讼追偿",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -306,24 +302,16 @@
               "id": "002888",
               "name": "惠威科技",
               "changePercent": 10.03,
-              "badge": "华为HiPlay+星闪+智能音箱",
+              "badge": "智能音箱+华为HiPlay+星闪",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "301383",
-              "name": "天键股份",
-              "changePercent": 20.0,
-              "badge": "AI终端+智能穿戴+电子商务+外销",
-              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -331,7 +319,7 @@
               "name": "慧为智能",
               "changePercent": 30.0,
               "badge": "端侧AI+AI NAS+智能终端",
-              "sortOrder": 6,
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -339,8 +327,146 @@
       ]
     },
     {
-      "id": "885545.TI",
-      "name": "汽车电子",
+      "id": "885757.TI",
+      "name": "区块链",
+      "stockCount": 6,
+      "highestBoardCount": 2,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002235",
+              "name": "安妮股份",
+              "changePercent": 9.97,
+              "badge": "彩票印制+数据确权+防伪溯源+控制权变更",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002369",
+              "name": "卓翼科技",
+              "changePercent": 9.96,
+              "badge": "消费电子+机器人概念+诉讼追偿",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885923.TI",
+      "name": "鸿蒙概念",
+      "stockCount": 6,
+      "highestBoardCount": 2,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002369",
+              "name": "卓翼科技",
+              "changePercent": 9.96,
+              "badge": "消费电子+机器人概念+诉讼追偿",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002881",
+              "name": "美格智能",
+              "changePercent": 9.99,
+              "badge": "端侧AI+人形机器人+高算力模组",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600654",
+              "name": "中安科",
+              "changePercent": 9.96,
+              "badge": "网络安全+安保安防+AI算力",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "920876",
+              "name": "慧为智能",
+              "changePercent": 30.0,
+              "badge": "端侧AI+AI NAS+智能终端",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885531.TI",
+      "name": "光伏概念",
       "stockCount": 5,
       "highestBoardCount": 3,
       "limitUpCount": 5,
@@ -364,34 +490,34 @@
           "totalCount": 4,
           "stocks": [
             {
-              "id": "002369",
-              "name": "卓翼科技",
-              "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 9.93,
+              "badge": null,
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002888",
-              "name": "惠威科技",
-              "changePercent": 10.03,
-              "badge": "华为HiPlay+星闪+智能音箱",
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.03,
-              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "id": "603578",
+              "name": "三星新材",
+              "changePercent": 10.0,
+              "badge": "光伏玻璃关停+低温储藏玻璃门体+超卖反弹",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -400,8 +526,8 @@
       ]
     },
     {
-      "id": "885574.TI",
-      "name": "卫星导航",
+      "id": "885921.TI",
+      "name": "储能",
       "stockCount": 5,
       "highestBoardCount": 3,
       "limitUpCount": 5,
@@ -425,10 +551,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "300608",
-              "name": "思特奇",
-              "changePercent": 20.0,
-              "badge": "AI及物联网+算力调度+AI大模型",
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.97,
+              "badge": "AI眼镜+端侧AI+股权激励",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -439,11 +565,80 @@
           "totalCount": 3,
           "stocks": [
             {
-              "id": "001208",
-              "name": "华菱线缆",
+              "id": "002369",
+              "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "拟收购鑫诠脑+特种柔性电路+人形机器人",
+              "badge": "消费电子+机器人概念+诉讼追偿",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 9.93,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885413.TI",
+      "name": "创投",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.97,
+              "badge": "AI眼镜+端侧AI+股权激励",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002369",
+              "name": "卓翼科技",
+              "changePercent": 9.96,
+              "badge": "消费电子+机器人概念+诉讼追偿",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002432",
+              "name": "九安医疗",
+              "changePercent": 10.0,
+              "badge": "DeepSeek拟IPO+大模型投资+AI医疗",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 9.95,
+              "badge": "机器人电源+消费电子+济南国资",
+              "sortOrder": 3,
               "isDragon": false
             },
             {
@@ -451,15 +646,7 @@
               "name": "美格智能",
               "changePercent": 9.99,
               "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
-              "sortOrder": 3,
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -495,7 +682,7 @@
               "id": "002369",
               "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
+              "badge": "消费电子+机器人概念+诉讼追偿",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -503,7 +690,7 @@
               "id": "002888",
               "name": "惠威科技",
               "changePercent": 10.03,
-              "badge": "华为HiPlay+星闪+智能音箱",
+              "badge": "智能音箱+华为HiPlay+星闪",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -553,19 +740,11 @@
           "totalCount": 4,
           "stocks": [
             {
-              "id": "001208",
-              "name": "华菱线缆",
-              "changePercent": 9.96,
-              "badge": "拟收购鑫诠脑+特种柔性电路+人形机器人",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
               "id": "002369",
               "name": "卓翼科技",
               "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
-              "sortOrder": 2,
+              "badge": "消费电子+机器人概念+诉讼追偿",
+              "sortOrder": 1,
               "isDragon": false
             },
             {
@@ -573,14 +752,22 @@
               "name": "美格智能",
               "changePercent": 9.99,
               "badge": "端侧AI+人形机器人+高算力模组",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -589,8 +776,8 @@
       ]
     },
     {
-      "id": "886069.TI",
-      "name": "人形机器人",
+      "id": "885957.TI",
+      "name": "东数西算(算力)",
       "stockCount": 5,
       "highestBoardCount": 2,
       "limitUpCount": 5,
@@ -600,10 +787,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603728",
-              "name": "鸣志电器",
-              "changePercent": 10.01,
-              "badge": "人形机器人+空心杯电机+运动控制",
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -614,34 +801,34 @@
           "totalCount": 4,
           "stocks": [
             {
-              "id": "001208",
-              "name": "华菱线缆",
-              "changePercent": 9.96,
-              "badge": "拟收购鑫诠脑+特种柔性电路+人形机器人",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
               "id": "002881",
               "name": "美格智能",
               "changePercent": 9.99,
               "badge": "端侧AI+人形机器人+高算力模组",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "id": "600654",
+              "name": "中安科",
+              "changePercent": 9.96,
+              "badge": "网络安全+安保安防+AI算力",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "603009",
-              "name": "北特科技",
-              "changePercent": 10.0,
-              "badge": "人形机器人丝杠+昆山基地投产+汽车零部件",
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -650,8 +837,8 @@
       ]
     },
     {
-      "id": "886085.TI",
-      "name": "AI眼镜",
+      "id": "885887.TI",
+      "name": "数据中心(AIDC)",
       "stockCount": 5,
       "highestBoardCount": 2,
       "limitUpCount": 5,
@@ -661,10 +848,10 @@
           "totalCount": 2,
           "stocks": [
             {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": "AI眼镜+端侧AI+股权激励",
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
               "sortOrder": 1,
               "isDragon": true
             },
@@ -683,26 +870,26 @@
           "totalCount": 3,
           "stocks": [
             {
-              "id": "002881",
-              "name": "美格智能",
-              "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
+              "id": "300472",
+              "name": "ST新元",
+              "changePercent": 19.92,
+              "badge": "预重整方案+转增股票+机器人",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
+              "id": "600654",
+              "name": "中安科",
+              "changePercent": 9.96,
+              "badge": "网络安全+安保安防+AI算力",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "301383",
-              "name": "天键股份",
-              "changePercent": 20.0,
-              "badge": "AI终端+智能穿戴+电子商务+外销",
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -711,22 +898,30 @@
       ]
     },
     {
-      "id": "885756.TI",
-      "name": "芯片概念",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
       "ladders": [
         {
-          "boardCount": 3,
-          "totalCount": 1,
+          "boardCount": 2,
+          "totalCount": 2,
           "stocks": [
             {
-              "id": "600877",
-              "name": "电科芯片",
+              "id": "002467",
+              "name": "二六三",
               "changePercent": 10.04,
-              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
+              "badge": null,
               "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
+              "sortOrder": 2,
               "isDragon": true
             }
           ]
@@ -736,18 +931,18 @@
           "totalCount": 3,
           "stocks": [
             {
-              "id": "002881",
-              "name": "美格智能",
-              "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
+              "id": "600706",
+              "name": "曲江文旅",
+              "changePercent": 10.06,
+              "badge": "其它",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.03,
-              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -764,135 +959,76 @@
       ]
     },
     {
-      "id": "886035.TI",
-      "name": "毫米波雷达",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
+      "id": "886013.TI",
+      "name": "信创",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
       "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600877",
-              "name": "电科芯片",
-              "changePercent": 10.04,
-              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002881",
-              "name": "美格智能",
-              "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.03,
-              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886078.TI",
-      "name": "商业航天",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600877",
-              "name": "电科芯片",
-              "changePercent": 10.04,
-              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "001208",
-              "name": "华菱线缆",
-              "changePercent": 9.96,
-              "badge": "拟收购鑫诠脑+特种柔性电路+人形机器人",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002881",
-              "name": "美格智能",
-              "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "300638",
-              "name": "广和通",
-              "changePercent": 19.99,
-              "badge": "人形机器人+端侧AI+具身智能",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885564.TI",
-      "name": "无人机",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "600877",
-              "name": "电科芯片",
-              "changePercent": 10.04,
-              "badge": "硅基模拟芯片+卫星通信+北斗导航+中电科",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
         {
           "boardCount": 2,
-          "totalCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "600654",
+              "name": "中安科",
+              "changePercent": 9.96,
+              "badge": "网络安全+安保安防+AI算力",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600850",
+              "name": "电科数字",
+              "changePercent": 9.99,
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "920876",
+              "name": "慧为智能",
+              "changePercent": 30.0,
+              "badge": "端侧AI+AI NAS+智能终端",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885956.TI",
+      "name": "智慧政务",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
           "stocks": [
             {
               "id": "002045",
@@ -900,7 +1036,23 @@
               "changePercent": 9.97,
               "badge": "AI眼镜+端侧AI+股权激励",
               "sortOrder": 1,
-              "isDragon": false
+              "isDragon": true
+            },
+            {
+              "id": "002467",
+              "name": "二六三",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "300608",
+              "name": "思特奇",
+              "changePercent": 20.0,
+              "badge": "AI及物联网+算力调度+AI大模型",
+              "sortOrder": 3,
+              "isDragon": true
             }
           ]
         },
@@ -909,125 +1061,19 @@
           "totalCount": 2,
           "stocks": [
             {
-              "id": "002881",
-              "name": "美格智能",
+              "id": "600850",
+              "name": "电科数字",
               "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
+              "badge": "华为昇腾+数字新基建+信创+国企改革",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.03,
-              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "id": "920876",
+              "name": "慧为智能",
+              "changePercent": 30.0,
+              "badge": "端侧AI+AI NAS+智能终端",
               "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885413.TI",
-      "name": "创投",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": "AI眼镜+端侧AI+股权激励",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002369",
-              "name": "卓翼科技",
-              "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002432",
-              "name": "九安医疗",
-              "changePercent": 10.0,
-              "badge": "DeepSeek入股具身智能+大模型投资+AI医疗",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002881",
-              "name": "美格智能",
-              "changePercent": 9.99,
-              "badge": "端侧AI+人形机器人+高算力模组",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885454.TI",
-      "name": "智能穿戴",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": "AI眼镜+端侧AI+股权激励",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002369",
-              "name": "卓翼科技",
-              "changePercent": 9.96,
-              "badge": "人形机器人+消费电子+诉讼追偿",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002432",
-              "name": "九安医疗",
-              "changePercent": 10.0,
-              "badge": "DeepSeek入股具身智能+大模型投资+AI医疗",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301383",
-              "name": "天键股份",
-              "changePercent": 20.0,
-              "badge": "AI终端+智能穿戴+电子商务+外销",
-              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -1188,5 +1234,5 @@
       "breakMarginPct": 1.4
     }
   ],
-  "updatedAt": "2026-12-17 09:51:23"
+  "updatedAt": "2026-12-17 10:01:51"
 }
