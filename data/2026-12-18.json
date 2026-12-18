@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 51,
-    "limitUpSuccessRate": 72,
+    "limitUpCount": 52,
+    "limitUpSuccessRate": 71,
     "limitDownCount": 18
   },
   "sentiment": {
@@ -39,16 +39,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 40
+        "stockCount": 41
       }
     ],
     "hotTheme": {
       "name": "芯片概念",
       "stockCount": 13
     },
-    "poolFirstBoardCount": 40,
+    "poolFirstBoardCount": 41,
     "poolContinuousBoardCount": 11,
-    "poolBrokenBoardCount": 20
+    "poolBrokenBoardCount": 21
   },
   "themes": [
     {
@@ -276,6 +276,93 @@
       ]
     },
     {
+      "id": "885894.TI",
+      "name": "海南自贸区",
+      "stockCount": 9,
+      "highestBoardCount": 1,
+      "limitUpCount": 9,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 9,
+          "stocks": [
+            {
+              "id": "000566",
+              "name": "海南海药",
+              "changePercent": 9.88,
+              "badge": "永续债+创新药+国企",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 10.06,
+              "badge": "海南自贸港+氢能汽车+出口基地",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "000796",
+              "name": "凯撒旅业",
+              "changePercent": 10.1,
+              "badge": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "000955",
+              "name": "欣龙控股",
+              "changePercent": 10.03,
+              "badge": "海南自贸港+非织造材料",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002163",
+              "name": "海南发展",
+              "changePercent": 9.93,
+              "badge": "海南自贸港+国企改革+BIPV幕墙",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002320",
+              "name": "海峡股份",
+              "changePercent": 10.06,
+              "badge": "海南自贸区+客滚运输+封关红利",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "002693",
+              "name": "双成药业",
+              "changePercent": 10.07,
+              "badge": "海南自贸区+药品出海+辅助生殖+受托生产",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "300086",
+              "name": "康芝药业",
+              "changePercent": 20.09,
+              "badge": "儿童药+海南自贸港+控股股东质押",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "603069",
+              "name": "海汽集团",
+              "changePercent": 9.99,
+              "badge": "海南国资+免税重组+道路客运",
+              "sortOrder": 9,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885705.TI",
       "name": "乡村振兴",
       "stockCount": 8,
@@ -397,7 +484,7 @@
               "id": "000635",
               "name": "英 力 特",
               "changePercent": 10.03,
-              "badge": "实控人拟变更+拟购宝丰光伏+氯碱化工",
+              "badge": "氯碱化工+拟购宝丰光伏+实控人拟变更",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -616,15 +703,51 @@
       ]
     },
     {
-      "id": "885894.TI",
-      "name": "海南自贸区",
-      "stockCount": 8,
-      "highestBoardCount": 1,
-      "limitUpCount": 8,
+      "id": "885413.TI",
+      "name": "创投",
+      "stockCount": 7,
+      "highestBoardCount": 3,
+      "limitUpCount": 7,
       "ladders": [
         {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.97,
+              "badge": "AI智能硬件+端侧AI+股权激励",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000573",
+              "name": "粤宏远Ａ",
+              "changePercent": 9.98,
+              "badge": "人形机器人+精密传动+股权收购完成+房地产",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源+消费电子",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
           "boardCount": 1,
-          "totalCount": 8,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "000566",
@@ -635,59 +758,27 @@
               "isDragon": false
             },
             {
-              "id": "000572",
-              "name": "海马汽车",
-              "changePercent": 10.06,
-              "badge": "海南自贸港+氢能汽车+出口基地",
+              "id": "000955",
+              "name": "欣龙控股",
+              "changePercent": 10.03,
+              "badge": "海南自贸港+非织造材料",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "000796",
-              "name": "凯撒旅业",
-              "changePercent": 10.1,
-              "badge": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+              "id": "600658",
+              "name": "电子城",
+              "changePercent": 9.95,
+              "badge": "量子科技+空间数智化+北京国资",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "002163",
-              "name": "海南发展",
-              "changePercent": 9.93,
-              "badge": "海南自贸港+国企改革+BIPV幕墙",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002320",
-              "name": "海峡股份",
-              "changePercent": 10.06,
-              "badge": "海南自贸区+客滚运输+封关红利",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "002693",
-              "name": "双成药业",
+              "id": "603825",
+              "name": "ST华扬",
               "changePercent": 10.07,
-              "badge": "海南自贸区+药品出海+辅助生殖+受托生产",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "300086",
-              "name": "康芝药业",
-              "changePercent": 20.09,
-              "badge": "儿童药+海南自贸港+控股股东质押",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "603069",
-              "name": "海汽集团",
-              "changePercent": 9.99,
-              "badge": "海南国资+免税重组+道路客运",
-              "sortOrder": 8,
+              "badge": "永续债权融资+AI营销+湖南国资",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -932,152 +1023,6 @@
       ]
     },
     {
-      "id": "885823.TI",
-      "name": "氢能源",
-      "stockCount": 7,
-      "highestBoardCount": 1,
-      "limitUpCount": 7,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 7,
-          "stocks": [
-            {
-              "id": "000572",
-              "name": "海马汽车",
-              "changePercent": 10.06,
-              "badge": "海南自贸港+氢能汽车+出口基地",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000635",
-              "name": "英 力 特",
-              "changePercent": 10.03,
-              "badge": "实控人拟变更+拟购宝丰光伏+氯碱化工",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002255",
-              "name": "海陆重工",
-              "changePercent": 9.94,
-              "badge": "可控核聚变+核电设备+余热锅炉",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002682",
-              "name": "龙洲股份",
-              "changePercent": 10.08,
-              "badge": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "300518",
-              "name": "新迅达",
-              "changePercent": 19.99,
-              "badge": "半导体激光器芯片+电商直销+回购",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600396",
-              "name": "华电辽能",
-              "changePercent": 9.98,
-              "badge": "电力+绿电+央企改革",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "600868",
-              "name": "梅雁吉祥",
-              "changePercent": 10.17,
-              "badge": "水电+锑银矿+BPO",
-              "sortOrder": 7,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885413.TI",
-      "name": "创投",
-      "stockCount": 6,
-      "highestBoardCount": 3,
-      "limitUpCount": 6,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": "AI智能硬件+端侧AI+股权激励",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000573",
-              "name": "粤宏远Ａ",
-              "changePercent": 9.98,
-              "badge": "人形机器人+精密传动+股权收购完成+房地产",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002660",
-              "name": "茂硕电源",
-              "changePercent": 10.01,
-              "badge": "国资无偿划转+机器人电源+LED驱动电源+消费电子",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000566",
-              "name": "海南海药",
-              "changePercent": 9.88,
-              "badge": "永续债+创新药+国企",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600658",
-              "name": "电子城",
-              "changePercent": 9.95,
-              "badge": "量子科技+空间数智化+北京国资",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": "永续债权融资+AI营销+湖南国资",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "886041.TI",
       "name": "数据要素",
       "stockCount": 6,
@@ -1216,8 +1161,8 @@
       ]
     },
     {
-      "id": "885497.TI",
-      "name": "旅游概念",
+      "id": "885764.TI",
+      "name": "自由贸易港",
       "stockCount": 6,
       "highestBoardCount": 1,
       "limitUpCount": 6,
@@ -1227,19 +1172,35 @@
           "totalCount": 6,
           "stocks": [
             {
-              "id": "000796",
-              "name": "凯撒旅业",
-              "changePercent": 10.1,
-              "badge": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 10.06,
+              "badge": "海南自贸港+氢能汽车+出口基地",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "000888",
-              "name": "峨眉山Ａ",
-              "changePercent": 10.0,
-              "badge": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+              "id": "000955",
+              "name": "欣龙控股",
+              "changePercent": 10.03,
+              "badge": "海南自贸港+非织造材料",
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002119",
+              "name": "康强电子",
+              "changePercent": 9.98,
+              "badge": "存储芯片+引线框架满产+半导体封装材料",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002163",
+              "name": "海南发展",
+              "changePercent": 9.93,
+              "badge": "海南自贸港+国企改革+BIPV幕墙",
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -1247,7 +1208,7 @@
               "name": "海峡股份",
               "changePercent": 10.06,
               "badge": "海南自贸区+客滚运输+封关红利",
-              "sortOrder": 3,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -1255,22 +1216,69 @@
               "name": "海汽集团",
               "changePercent": 9.99,
               "badge": "海南国资+免税重组+道路客运",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885823.TI",
+      "name": "氢能源",
+      "stockCount": 6,
+      "highestBoardCount": 1,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "000572",
+              "name": "海马汽车",
+              "changePercent": 10.06,
+              "badge": "海南自贸港+氢能汽车+出口基地",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000635",
+              "name": "英 力 特",
+              "changePercent": 10.03,
+              "badge": "氯碱化工+拟购宝丰光伏+实控人拟变更",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
+              "badge": "可控核聚变+核电设备+余热锅炉",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002682",
+              "name": "龙洲股份",
+              "changePercent": 10.08,
+              "badge": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
               "sortOrder": 4,
               "isDragon": false
             },
             {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": "永续债权融资+AI营销+湖南国资",
+              "id": "600396",
+              "name": "华电辽能",
+              "changePercent": 9.98,
+              "badge": "电力+绿电+央企改革",
               "sortOrder": 5,
               "isDragon": false
             },
             {
-              "id": "603843",
-              "name": "*ST正平",
-              "changePercent": 10.0,
-              "badge": "ST板块+绿色算力+基建工程",
+              "id": "600868",
+              "name": "梅雁吉祥",
+              "changePercent": 10.17,
+              "badge": "水电+锑银矿+BPO",
               "sortOrder": 6,
               "isDragon": false
             }
@@ -1279,7 +1287,143 @@
       ]
     }
   ],
-  "laggardCandidates": [],
+  "laggardCandidates": [
+    {
+      "id": "300426.SZ",
+      "name": "华智数媒",
+      "boardName": "NFT概念",
+      "changePercent": -1.36,
+      "pct5d": -6.82,
+      "position": 0.9,
+      "score": 10.9
+    },
+    {
+      "id": "000607.SZ",
+      "name": "华媒控股",
+      "boardName": "NFT概念",
+      "changePercent": -0.31,
+      "pct5d": -5.59,
+      "position": 5.8,
+      "score": 8.7
+    },
+    {
+      "id": "002602.SZ",
+      "name": "世纪华通",
+      "boardName": "NFT概念",
+      "changePercent": -1.5,
+      "pct5d": -7.9,
+      "position": 18.1,
+      "score": 8.6
+    },
+    {
+      "id": "600733.SH",
+      "name": "北汽蓝谷",
+      "boardName": "换电概念",
+      "changePercent": -1.09,
+      "pct5d": -5.45,
+      "position": 11.1,
+      "score": 6.4
+    },
+    {
+      "id": "600928.SH",
+      "name": "西安银行",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": -0.55,
+      "pct5d": -2.7,
+      "position": 5.6,
+      "score": 5.7
+    },
+    {
+      "id": "000001.SZ",
+      "name": "平安银行",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": -0.17,
+      "pct5d": -2.81,
+      "position": 7.4,
+      "score": 5.4
+    },
+    {
+      "id": "002425.SZ",
+      "name": "凯撒文化",
+      "boardName": "NFT概念",
+      "changePercent": 0.71,
+      "pct5d": -2.76,
+      "position": 8.1,
+      "score": 5.4
+    },
+    {
+      "id": "920799.BJ",
+      "name": "艾融软件",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": -2.58,
+      "pct5d": -7.16,
+      "position": 31.8,
+      "score": 4.9
+    },
+    {
+      "id": "002065.SZ",
+      "name": "东华软件",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": -1.77,
+      "pct5d": -5.73,
+      "position": 27.5,
+      "score": 4.3
+    },
+    {
+      "id": "600212.SH",
+      "name": "绿能慧充",
+      "boardName": "换电概念",
+      "changePercent": -2.12,
+      "pct5d": -4.65,
+      "position": 17.6,
+      "score": 4.3
+    },
+    {
+      "id": "603721.SH",
+      "name": "中广天择",
+      "boardName": "NFT概念",
+      "changePercent": -1.54,
+      "pct5d": -4.83,
+      "position": 24.0,
+      "score": 4.3
+    },
+    {
+      "id": "300364.SZ",
+      "name": "中文在线",
+      "boardName": "NFT概念",
+      "changePercent": -2.04,
+      "pct5d": -3.08,
+      "position": 15.3,
+      "score": 4.3
+    },
+    {
+      "id": "600104.SH",
+      "name": "上汽集团",
+      "boardName": "换电概念",
+      "changePercent": -1.3,
+      "pct5d": -1.72,
+      "position": 3.6,
+      "score": 4.2
+    },
+    {
+      "id": "601988.SH",
+      "name": "中国银行",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": 0.44,
+      "pct5d": -3.41,
+      "position": 17.1,
+      "score": 4.1
+    },
+    {
+      "id": "601398.SH",
+      "name": "工商银行",
+      "boardName": "跨境支付(CIPS)",
+      "changePercent": -0.23,
+      "pct5d": -2.8,
+      "position": 14.8,
+      "score": 3.9
+    }
+  ],
   "dragonYinPool": [
     {
       "id": "002133.SZ",
@@ -1352,5 +1496,5 @@
       "breakMarginPct": 14.8
     }
   ],
-  "updatedAt": "2026-12-18 14:23:56"
+  "updatedAt": "2026-12-18 14:34:31"
 }
