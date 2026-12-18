@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 5,
-    "limitUpSuccessRate": 100,
-    "limitDownCount": 12
+    "limitUpCount": 26,
+    "limitUpSuccessRate": 84,
+    "limitDownCount": 9
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,38 +25,119 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "国光电器",
-      "boardCount": 3
+      "stockName": "首开股份",
+      "boardCount": 5
     },
     "poolLadderSummary": [
+      {
+        "boardCount": 5,
+        "stockCount": 1
+      },
       {
         "boardCount": 3,
         "stockCount": 1
       },
       {
         "boardCount": 2,
-        "stockCount": 2
+        "stockCount": 9
       },
       {
         "boardCount": 1,
-        "stockCount": 2
+        "stockCount": 15
       }
     ],
     "hotTheme": {
-      "name": "无人机",
-      "stockCount": 3
+      "name": "光伏概念",
+      "stockCount": 7
     },
-    "poolFirstBoardCount": 2,
-    "poolContinuousBoardCount": 3,
-    "poolBrokenBoardCount": 0
+    "poolFirstBoardCount": 15,
+    "poolContinuousBoardCount": 11,
+    "poolBrokenBoardCount": 5
   },
   "themes": [
     {
-      "id": "885564.TI",
-      "name": "无人机",
-      "stockCount": 3,
+      "id": "885531.TI",
+      "name": "光伏概念",
+      "stockCount": 7,
+      "highestBoardCount": 2,
+      "limitUpCount": 7,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 3,
+              "isDragon": true
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.93,
+              "badge": "核能装备+机器人+甘肃国资",
+              "sortOrder": 4,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002547",
+              "name": "*ST春兴",
+              "changePercent": 9.62,
+              "badge": "债务豁免+重整投资人+精密结构件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "301030",
+              "name": "*ST仕净",
+              "changePercent": 19.84,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 6,
       "highestBoardCount": 3,
-      "limitUpCount": 3,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 3,
@@ -66,6 +147,272 @@
               "id": "002045",
               "name": "国光电器",
               "changePercent": 9.97,
+              "badge": "AI智能硬件+端侧AI+股权激励",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.93,
+              "badge": "核能装备+机器人+甘肃国资",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002547",
+              "name": "*ST春兴",
+              "changePercent": 9.62,
+              "badge": "债务豁免+重整投资人+精密结构件",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300050",
+              "name": "世纪鼎利",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+光电测试装备+通信测试",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885556.TI",
+      "name": "5G",
+      "stockCount": 6,
+      "highestBoardCount": 2,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.98,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002547",
+              "name": "*ST春兴",
+              "changePercent": 9.62,
+              "badge": "债务豁免+重整投资人+精密结构件",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002617",
+              "name": "露笑科技",
+              "changePercent": 10.04,
+              "badge": "碳化硅衬底+8英寸销售+人形机器人",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300050",
+              "name": "世纪鼎利",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+光电测试装备+通信测试",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885756.TI",
+      "name": "芯片概念",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.98,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "603266",
+              "name": "天龙股份",
+              "changePercent": 10.02,
+              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002617",
+              "name": "露笑科技",
+              "changePercent": 10.04,
+              "badge": "碳化硅衬底+8英寸销售+人形机器人",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886067.TI",
+      "name": "低空经济",
+      "stockCount": 5,
+      "highestBoardCount": 2,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.98,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "603266",
+              "name": "天龙股份",
+              "changePercent": 10.02,
+              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "sortOrder": 3,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 10.0,
+              "badge": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300050",
+              "name": "世纪鼎利",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+光电测试装备+通信测试",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885615.TI",
+      "name": "体育产业",
+      "stockCount": 4,
+      "highestBoardCount": 5,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 5,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600376",
+              "name": "首开股份",
+              "changePercent": 10.03,
               "badge": null,
               "sortOrder": 1,
               "isDragon": true
@@ -74,21 +421,35 @@
         },
         {
           "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
           "totalCount": 2,
           "stocks": [
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
-              "badge": null,
+              "id": "000796",
+              "name": "凯撒旅业",
+              "changePercent": 10.1,
+              "badge": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.02,
-              "badge": null,
+              "id": "000888",
+              "name": "峨眉山Ａ",
+              "changePercent": 10.0,
+              "badge": "综艺+冰雪旅游+乐山机场通航+文旅产业",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -99,9 +460,9 @@
     {
       "id": "885413.TI",
       "name": "创投",
-      "stockCount": 2,
+      "stockCount": 4,
       "highestBoardCount": 3,
-      "limitUpCount": 2,
+      "limitUpCount": 4,
       "ladders": [
         {
           "boardCount": 3,
@@ -111,192 +472,7 @@
               "id": "002045",
               "name": "国光电器",
               "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885797.TI",
-      "name": "百度概念",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885921.TI",
-      "name": "储能",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002547",
-              "name": "*ST春兴",
-              "changePercent": 9.62,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885933.TI",
-      "name": "NFT概念",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885934.TI",
-      "name": "元宇宙",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885478.TI",
-      "name": "智能家居",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
+              "badge": "AI智能硬件+端侧AI+股权激励",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -304,14 +480,89 @@
         },
         {
           "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000573",
+              "name": "粤宏远Ａ",
+              "changePercent": 9.98,
+              "badge": "人形机器人+精密传动+股权收购完成",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
           "totalCount": 1,
           "stocks": [
+            {
+              "id": "603825",
+              "name": "ST华扬",
+              "changePercent": 10.07,
+              "badge": "永续债权融资+AI营销+湖南国资",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885564.TI",
+      "name": "无人机",
+      "stockCount": 4,
+      "highestBoardCount": 3,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 9.97,
+              "badge": "AI智能硬件+端侧AI+股权激励",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.98,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002724",
+              "name": "海洋王",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
             {
               "id": "603266",
               "name": "天龙股份",
               "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 1,
+              "badge": "人形机器人+4D毫米波雷达+汽车零部件",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -319,95 +570,21 @@
       ]
     },
     {
-      "id": "885800.TI",
-      "name": "消费电子概念",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885956.TI",
-      "name": "智慧政务",
-      "stockCount": 2,
-      "highestBoardCount": 3,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 9.97,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885556.TI",
-      "name": "5G",
-      "stockCount": 2,
+      "id": "885699.TI",
+      "name": "ST板块",
+      "stockCount": 4,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 4,
       "ladders": [
         {
           "boardCount": 2,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
-              "badge": null,
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -415,88 +592,30 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 3,
           "stocks": [
             {
               "id": "002547",
               "name": "*ST春兴",
               "changePercent": 9.62,
-              "badge": null,
+              "badge": "债务豁免+重整投资人+精密结构件",
               "sortOrder": 1,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885467.TI",
-      "name": "特斯拉概念",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
+            },
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
+              "id": "301030",
+              "name": "*ST仕净",
+              "changePercent": 19.84,
               "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002547",
-              "name": "*ST春兴",
-              "changePercent": 9.62,
-              "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 2,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885757.TI",
-      "name": "区块链",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
+            },
             {
               "id": "603825",
               "name": "ST华扬",
               "changePercent": 10.07,
-              "badge": null,
-              "sortOrder": 1,
+              "badge": "永续债权融资+AI营销+湖南国资",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -506,9 +625,9 @@
     {
       "id": "886100.TI",
       "name": "DeepSeek概念",
-      "stockCount": 2,
+      "stockCount": 4,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 4,
       "ladders": [
         {
           "boardCount": 2,
@@ -518,8 +637,236 @@
               "id": "002583",
               "name": "海能达",
               "changePercent": 9.98,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000710",
+              "name": "贝瑞基因",
+              "changePercent": 10.06,
+              "badge": "基因检测+三代测序+AI医疗",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300050",
+              "name": "世纪鼎利",
+              "changePercent": 20.0,
+              "badge": "重大资产重组+光电测试装备+通信测试",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603825",
+              "name": "ST华扬",
+              "changePercent": 10.07,
+              "badge": "永续债权融资+AI营销+湖南国资",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885936.TI",
+      "name": "绿色电力",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
               "badge": null,
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002547",
+              "name": "*ST春兴",
+              "changePercent": 9.62,
+              "badge": "债务豁免+重整投资人+精密结构件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002617",
+              "name": "露笑科技",
+              "changePercent": 10.04,
+              "badge": "碳化硅衬底+8英寸销售+人形机器人",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885412.TI",
+      "name": "污水处理",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "301030",
+              "name": "*ST仕净",
+              "changePercent": 19.84,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885461.TI",
+      "name": "充电桩",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002660",
+              "name": "茂硕电源",
+              "changePercent": 10.01,
+              "badge": "国资无偿划转+机器人电源+LED驱动电源",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603069",
+              "name": "海汽集团",
+              "changePercent": 9.99,
+              "badge": "免税重组+海南国资+道路客运",
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885571.TI",
+      "name": "核电",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002724",
+              "name": "海洋王",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.93,
+              "badge": "核能装备+机器人+甘肃国资",
+              "sortOrder": 3,
               "isDragon": true
             }
           ]
@@ -529,9 +876,9 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603825",
-              "name": "ST华扬",
-              "changePercent": 10.07,
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
               "badge": null,
               "sortOrder": 1,
               "isDragon": false
@@ -541,62 +888,53 @@
       ]
     },
     {
-      "id": "885756.TI",
-      "name": "芯片概念",
-      "stockCount": 2,
+      "id": "885427.TI",
+      "name": "高端装备",
+      "stockCount": 4,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 4,
       "ladders": [
         {
           "boardCount": 2,
-          "totalCount": 2,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
-              "badge": null,
+              "id": "000881",
+              "name": "中广核技",
+              "changePercent": 10.08,
+              "badge": "核技术应用+质子治疗+央企",
               "sortOrder": 1,
               "isDragon": true
             },
             {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.02,
-              "badge": null,
+              "id": "002514",
+              "name": "*ST宝馨",
+              "changePercent": 10.24,
+              "badge": "人形机器人+司法拍卖流拍+退市风险警示",
               "sortOrder": 2,
+              "isDragon": true
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.93,
+              "badge": "核能装备+机器人+甘肃国资",
+              "sortOrder": 3,
               "isDragon": true
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885545.TI",
-      "name": "汽车电子",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
+        },
         {
-          "boardCount": 2,
-          "totalCount": 2,
+          "boardCount": 1,
+          "totalCount": 1,
           "stocks": [
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.98,
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 9.94,
               "badge": null,
               "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "603266",
-              "name": "天龙股份",
-              "changePercent": 10.02,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": true
+              "isDragon": false
             }
           ]
         }
@@ -676,5 +1014,5 @@
       "breakMarginPct": 14.8
     }
   ],
-  "updatedAt": "2026-12-18 09:30:31"
+  "updatedAt": "2026-12-18 09:41:31"
 }
