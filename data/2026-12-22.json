@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 36,
-    "limitUpSuccessRate": 56,
-    "limitDownCount": 24
+    "limitUpCount": 34,
+    "limitUpSuccessRate": 54,
+    "limitDownCount": 28
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,7 +39,7 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 10
+        "stockCount": 8
       },
       {
         "boardCount": 1,
@@ -51,8 +51,8 @@
       "stockCount": 8
     },
     "poolFirstBoardCount": 22,
-    "poolContinuousBoardCount": 14,
-    "poolBrokenBoardCount": 28
+    "poolContinuousBoardCount": 12,
+    "poolBrokenBoardCount": 29
   },
   "themes": [
     {
@@ -536,59 +536,6 @@
       ]
     },
     {
-      "id": "885564.TI",
-      "name": "无人机",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "603712",
-              "name": "七一二",
-              "changePercent": 10.03,
-              "badge": "军工通信+卫星互联网+商业航天",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "605118",
-              "name": "力鼎光电",
-              "changePercent": 9.99,
-              "badge": "机器人视觉+无人机光学+AR/VR镜头+股份回购",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 10.03,
-              "badge": "机器人关节模组壳体+低空经济+国企改革",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "603677",
-              "name": "奇精机械",
-              "changePercent": 10.0,
-              "badge": "机器人零部件+光模块+洗衣机离合器",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885413.TI",
       "name": "创投",
       "stockCount": 3,
@@ -820,8 +767,8 @@
       ]
     },
     {
-      "id": "885939.TI",
-      "name": "海峡两岸",
+      "id": "885705.TI",
+      "name": "乡村振兴",
       "stockCount": 3,
       "highestBoardCount": 3,
       "limitUpCount": 3,
@@ -845,10 +792,10 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "605118",
-              "name": "力鼎光电",
-              "changePercent": 9.99,
-              "badge": "机器人视觉+无人机光学+AR/VR镜头+股份回购",
+              "id": "000525",
+              "name": "红太阳",
+              "changePercent": 9.98,
+              "badge": "吡啶碱+百草枯+合成生物+“羊”字辈",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -859,10 +806,55 @@
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603696",
-              "name": "安记食品",
-              "changePercent": 9.99,
-              "badge": "复合调味品+沙县小吃+对台贸易",
+              "id": "002642",
+              "name": "荣联科技",
+              "changePercent": 10.04,
+              "badge": "华为昇腾+存储设备集采+算力服务+网络安全",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885531.TI",
+      "name": "光伏概念",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002501",
+              "name": "*ST利源",
+              "changePercent": 10.34,
+              "badge": "控股股东增持+汽车零部件+铝型材",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002547",
+              "name": "*ST春兴",
+              "changePercent": 10.4,
+              "badge": "债务豁免+重整投资+精密结构件",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "301268",
+              "name": "铭利达",
+              "changePercent": 20.0,
+              "badge": "人形机器人+液冷+精密结构件",
               "sortOrder": 1,
               "isDragon": false
             }
@@ -1100,5 +1092,5 @@
       "breakMarginPct": 2.2
     }
   ],
-  "updatedAt": "2026-12-22 14:42:53"
+  "updatedAt": "2026-12-22 14:53:23"
 }
