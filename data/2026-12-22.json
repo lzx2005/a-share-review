@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 32,
-    "limitUpSuccessRate": 53,
+    "limitUpCount": 35,
+    "limitUpSuccessRate": 56,
     "limitDownCount": 22
   },
   "sentiment": {
@@ -43,16 +43,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 20
+        "stockCount": 23
       }
     ],
     "hotTheme": {
       "name": "比亚迪概念",
       "stockCount": 8
     },
-    "poolFirstBoardCount": 20,
+    "poolFirstBoardCount": 23,
     "poolContinuousBoardCount": 12,
-    "poolBrokenBoardCount": 28
+    "poolBrokenBoardCount": 27
   },
   "themes": [
     {
@@ -143,9 +143,9 @@
     {
       "id": "885700.TI",
       "name": "军工",
-      "stockCount": 5,
+      "stockCount": 6,
       "highestBoardCount": 3,
-      "limitUpCount": 5,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 3,
@@ -155,7 +155,7 @@
               "id": "002501",
               "name": "*ST利源",
               "changePercent": 10.34,
-              "badge": null,
+              "badge": "控股股东增持+汽车零部件+铝型材",
               "sortOrder": 1,
               "isDragon": true
             },
@@ -185,14 +185,22 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 3,
           "stocks": [
+            {
+              "id": "002338",
+              "name": "奥普光电",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
             {
               "id": "002366",
               "name": "融发核电",
               "changePercent": 10.06,
               "badge": "核电主管道+核电装备+青岛国资",
-              "sortOrder": 1,
+              "sortOrder": 2,
               "isDragon": false
             },
             {
@@ -200,7 +208,115 @@
               "name": "远东传动",
               "changePercent": 10.06,
               "badge": "人形机器人+华为昇腾+传动轴",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886067.TI",
+      "name": "低空经济",
+      "stockCount": 5,
+      "highestBoardCount": 1,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 10.03,
+              "badge": "机器人关节模组壳体+低空经济+国企改革",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002338",
+              "name": "奥普光电",
+              "changePercent": 10.01,
+              "badge": null,
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300068",
+              "name": "ST南都",
+              "changePercent": 19.84,
+              "badge": "固态电池+储能+预重整",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "301268",
+              "name": "铭利达",
+              "changePercent": 20.0,
+              "badge": "人形机器人+液冷+精密结构件",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603178",
+              "name": "圣龙股份",
+              "changePercent": 9.99,
+              "badge": "机器人关节驱动+液冷油泵+人形机器人",
+              "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885710.TI",
+      "name": "锂电池概念",
+      "stockCount": 4,
+      "highestBoardCount": 4,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000573",
+              "name": "粤宏远Ａ",
+              "changePercent": 10.04,
+              "badge": "人形机器人+精密传动+股权收购完成",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002662",
+              "name": "峰璟股份",
+              "changePercent": 9.92,
+              "badge": "钛酸锂电池+汽车零部件",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "300068",
+              "name": "ST南都",
+              "changePercent": 19.84,
+              "badge": "固态电池+储能+预重整",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603196",
+              "name": "璞源材料",
+              "changePercent": 10.0,
+              "badge": "锂电池粘结剂+眉山三期项目+临时股东会",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -381,7 +497,7 @@
               "id": "002501",
               "name": "*ST利源",
               "changePercent": 10.34,
-              "badge": null,
+              "badge": "控股股东增持+汽车零部件+铝型材",
               "sortOrder": 1,
               "isDragon": true
             },
@@ -473,53 +589,6 @@
       ]
     },
     {
-      "id": "886067.TI",
-      "name": "低空经济",
-      "stockCount": 4,
-      "highestBoardCount": 1,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 10.03,
-              "badge": "机器人关节模组壳体+低空经济+国企改革",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "300068",
-              "name": "ST南都",
-              "changePercent": 19.84,
-              "badge": "固态电池+储能+预重整",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301268",
-              "name": "铭利达",
-              "changePercent": 20.0,
-              "badge": "人形机器人+液冷+精密结构件",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603178",
-              "name": "圣龙股份",
-              "changePercent": 9.99,
-              "badge": "机器人关节驱动+液冷油泵+人形机器人",
-              "sortOrder": 4,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885413.TI",
       "name": "创投",
       "stockCount": 3,
@@ -557,51 +626,6 @@
               "name": "蒙娜丽莎",
               "changePercent": 10.01,
               "badge": "建筑陶瓷+珠海晶瓷+海外基地",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885710.TI",
-      "name": "锂电池概念",
-      "stockCount": 3,
-      "highestBoardCount": 4,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "000573",
-              "name": "粤宏远Ａ",
-              "changePercent": 10.04,
-              "badge": "人形机器人+精密传动+股权收购完成",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002662",
-              "name": "峰璟股份",
-              "changePercent": 9.92,
-              "badge": "钛酸锂电池+汽车零部件",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "300068",
-              "name": "ST南都",
-              "changePercent": 19.84,
-              "badge": "固态电池+储能+预重整",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -940,5 +964,5 @@
       "breakMarginPct": 2.2
     }
   ],
-  "updatedAt": "2026-12-22 14:11:33"
+  "updatedAt": "2026-12-22 14:21:55"
 }
