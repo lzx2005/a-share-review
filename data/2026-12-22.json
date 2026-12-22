@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 26,
-    "limitUpSuccessRate": 51,
+    "limitUpCount": 27,
+    "limitUpSuccessRate": 53,
     "limitDownCount": 24
   },
   "sentiment": {
@@ -39,7 +39,7 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 7
+        "stockCount": 8
       },
       {
         "boardCount": 1,
@@ -51,8 +51,8 @@
       "stockCount": 7
     },
     "poolFirstBoardCount": 15,
-    "poolContinuousBoardCount": 11,
-    "poolBrokenBoardCount": 25
+    "poolContinuousBoardCount": 12,
+    "poolBrokenBoardCount": 24
   },
   "themes": [
     {
@@ -232,6 +232,59 @@
               "changePercent": 20.0,
               "badge": "人形机器人+液冷+精密结构件",
               "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885564.TI",
+      "name": "无人机",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "603712",
+              "name": "七一二",
+              "changePercent": 10.03,
+              "badge": "军工通信+卫星互联网+商业航天",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "605118",
+              "name": "力鼎光电",
+              "changePercent": 9.99,
+              "badge": "机器人视觉+无人机光学+股份回购",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 10.03,
+              "badge": "机器人关节模组壳体+低空经济+国企改革",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603677",
+              "name": "奇精机械",
+              "changePercent": 10.0,
+              "badge": "机器人零部件+光模块+洗衣机离合器",
+              "sortOrder": 2,
               "isDragon": false
             }
           ]
@@ -740,51 +793,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "886000.TI",
-      "name": "一体化压铸",
-      "stockCount": 3,
-      "highestBoardCount": 3,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002547",
-              "name": "*ST春兴",
-              "changePercent": 10.4,
-              "badge": "债务豁免+重整投资+精密结构件",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 10.03,
-              "badge": "机器人关节模组壳体+低空经济+国企改革",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "301268",
-              "name": "铭利达",
-              "changePercent": 20.0,
-              "badge": "人形机器人+液冷+精密结构件",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
     }
   ],
   "laggardCandidates": [],
@@ -880,5 +888,5 @@
       "breakMarginPct": 2.2
     }
   ],
-  "updatedAt": "2026-12-22 11:24:53"
+  "updatedAt": "2026-12-22 11:35:14"
 }
