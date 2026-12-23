@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 29,
+    "limitUpCount": 30,
     "limitUpSuccessRate": 64,
-    "limitDownCount": 19
+    "limitDownCount": 21
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,16 +39,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 24
+        "stockCount": 25
       }
     ],
     "hotTheme": {
       "name": "芯片概念",
       "stockCount": 7
     },
-    "poolFirstBoardCount": 24,
+    "poolFirstBoardCount": 25,
     "poolContinuousBoardCount": 5,
-    "poolBrokenBoardCount": 16
+    "poolBrokenBoardCount": 17
   },
   "themes": [
     {
@@ -66,7 +66,7 @@
               "id": "001278",
               "name": "一彬科技",
               "changePercent": 10.0,
-              "badge": "汽车零部件+智能激光除草机+半导体掩模基板",
+              "badge": "半导体掩模基板+汽车零部件+智能激光除草机",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -287,7 +287,7 @@
               "id": "001278",
               "name": "一彬科技",
               "changePercent": 10.0,
-              "badge": "汽车零部件+智能激光除草机+半导体掩模基板",
+              "badge": "半导体掩模基板+汽车零部件+智能激光除草机",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -357,6 +357,59 @@
               "name": "上工申贝",
               "changePercent": 10.08,
               "badge": "机器人缝制+低空经济+工业缝纫机",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885478.TI",
+      "name": "智能家居",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002918",
+              "name": "蒙娜丽莎",
+              "changePercent": 9.98,
+              "badge": "建筑陶瓷+珠海晶瓷+海外基地",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002242",
+              "name": "九阳股份",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002519",
+              "name": "银河电子",
+              "changePercent": 10.09,
+              "badge": "商业航天+军工装备+新能源结构件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003012",
+              "name": "东鹏控股",
+              "changePercent": 10.05,
+              "badge": "瓷砖卫浴+高股息+分红规划+财务总监变更",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -729,51 +782,6 @@
       ]
     },
     {
-      "id": "885478.TI",
-      "name": "智能家居",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002918",
-              "name": "蒙娜丽莎",
-              "changePercent": 9.98,
-              "badge": "建筑陶瓷+珠海晶瓷+海外基地",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002519",
-              "name": "银河电子",
-              "changePercent": 10.09,
-              "badge": "商业航天+军工装备+新能源结构件",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "003012",
-              "name": "东鹏控股",
-              "changePercent": 10.05,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885939.TI",
       "name": "海峡两岸",
       "stockCount": 3,
@@ -882,5 +890,5 @@
       "breakMarginPct": 7.5
     }
   ],
-  "updatedAt": "2026-12-23 13:20:46"
+  "updatedAt": "2026-12-23 13:31:11"
 }
