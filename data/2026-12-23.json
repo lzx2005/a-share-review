@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 29,
-    "limitUpSuccessRate": 60,
+    "limitUpCount": 32,
+    "limitUpSuccessRate": 64,
     "limitDownCount": 31
   },
   "sentiment": {
@@ -39,16 +39,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 24
+        "stockCount": 27
       }
     ],
     "hotTheme": {
       "name": "芯片概念",
       "stockCount": 6
     },
-    "poolFirstBoardCount": 24,
+    "poolFirstBoardCount": 27,
     "poolContinuousBoardCount": 5,
-    "poolBrokenBoardCount": 19
+    "poolBrokenBoardCount": 18
   },
   "themes": [
     {
@@ -288,6 +288,59 @@
       ]
     },
     {
+      "id": "885478.TI",
+      "name": "智能家居",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002918",
+              "name": "蒙娜丽莎",
+              "changePercent": 9.98,
+              "badge": "建筑陶瓷+珠海晶瓷+海外基地",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002242",
+              "name": "九阳股份",
+              "changePercent": 10.01,
+              "badge": "小家电+机器人投资+“羊”字辈",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002519",
+              "name": "银河电子",
+              "changePercent": 10.09,
+              "badge": "商业航天+军工装备+新能源结构件",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003012",
+              "name": "东鹏控股",
+              "changePercent": 10.05,
+              "badge": "瓷砖卫浴+高股息+分红规划+财务总监变更",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885997.TI",
       "name": "比亚迪概念",
       "stockCount": 4,
@@ -388,6 +441,53 @@
       ]
     },
     {
+      "id": "885951.TI",
+      "name": "预制菜",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002086",
+              "name": "东方海洋",
+              "changePercent": 10.02,
+              "badge": "海洋养殖+大健康+董事会换届+“羊”字辈",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002696",
+              "name": "百洋股份",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600467",
+              "name": "好当家",
+              "changePercent": 10.1,
+              "badge": "海参全产业链+预制菜+白酒",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "605108",
+              "name": "同庆楼",
+              "changePercent": 10.02,
+              "badge": "年夜饭预订+大消费+中华老字号",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885531.TI",
       "name": "光伏概念",
       "stockCount": 4,
@@ -427,6 +527,53 @@
               "name": "三星新材",
               "changePercent": 10.0,
               "badge": "光伏玻璃关停+低温储藏玻璃门体",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885921.TI",
+      "name": "储能",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002519",
+              "name": "银河电子",
+              "changePercent": 10.09,
+              "badge": "商业航天+军工装备+新能源结构件",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002584",
+              "name": "西陇科学",
+              "changePercent": 10.0,
+              "badge": "光刻胶+化学试剂+电子化学品+湿电子化学品",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003039",
+              "name": "顺控发展",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "003043",
+              "name": "华亚智能",
+              "changePercent": 9.99,
+              "badge": "半导体设备+精密金属结构件+增资扩产",
               "sortOrder": 4,
               "isDragon": false
             }
@@ -658,144 +805,145 @@
           ]
         }
       ]
-    },
-    {
-      "id": "886067.TI",
-      "name": "低空经济",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 9.99,
-              "badge": "机器人关节模组壳体+低空经济+创新基金",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002017",
-              "name": "东信和平",
-              "changePercent": 10.03,
-              "badge": "后量子密码+数字身份安全+央企",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600363",
-              "name": "ST联光",
-              "changePercent": 9.97,
-              "badge": "商业航天+高温超导+智能控制",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885827.TI",
-      "name": "横琴新区",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 9.99,
-              "badge": "机器人关节模组壳体+低空经济+创新基金",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002005",
-              "name": "德豪润达",
-              "changePercent": 10.1,
-              "badge": "跨界算力+拟收购+小家电+LED封装",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002017",
-              "name": "东信和平",
-              "changePercent": 10.03,
-              "badge": "后量子密码+数字身份安全+央企",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885478.TI",
-      "name": "智能家居",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002918",
-              "name": "蒙娜丽莎",
-              "changePercent": 9.98,
-              "badge": "建筑陶瓷+珠海晶瓷+海外基地",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002519",
-              "name": "银河电子",
-              "changePercent": 10.09,
-              "badge": "商业航天+军工装备+新能源结构件",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "003012",
-              "name": "东鹏控股",
-              "changePercent": 10.05,
-              "badge": "瓷砖卫浴+高股息+分红规划+财务总监变更",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
     }
   ],
-  "laggardCandidates": [],
+  "laggardCandidates": [
+    {
+      "id": "002141.SZ",
+      "name": "贤丰控股",
+      "boardName": "横琴新区",
+      "changePercent": -2.98,
+      "pct5d": -7.57,
+      "position": 1.7,
+      "score": 15.1
+    },
+    {
+      "id": "002492.SZ",
+      "name": "恒基达鑫",
+      "boardName": "横琴新区",
+      "changePercent": -2.82,
+      "pct5d": -4.62,
+      "position": 9.8,
+      "score": 10.6
+    },
+    {
+      "id": "000659.SZ",
+      "name": "珠海中富",
+      "boardName": "横琴新区",
+      "changePercent": -2.4,
+      "pct5d": -5.12,
+      "position": 13.8,
+      "score": 10.3
+    },
+    {
+      "id": "002012.SZ",
+      "name": "凯恩股份",
+      "boardName": "互联网金融",
+      "changePercent": -2.78,
+      "pct5d": -7.26,
+      "position": 3.0,
+      "score": 8.1
+    },
+    {
+      "id": "002148.SZ",
+      "name": "北纬科技",
+      "boardName": "创投",
+      "changePercent": -0.44,
+      "pct5d": -6.79,
+      "position": 1.3,
+      "score": 7.6
+    },
+    {
+      "id": "920706.BJ",
+      "name": "铁拓机械",
+      "boardName": "互联网金融",
+      "changePercent": -2.79,
+      "pct5d": -5.89,
+      "position": 0.8,
+      "score": 7.1
+    },
+    {
+      "id": "000889.SZ",
+      "name": "中嘉博创",
+      "boardName": "互联网金融",
+      "changePercent": -2.43,
+      "pct5d": -5.59,
+      "position": 0.5,
+      "score": 6.9
+    },
+    {
+      "id": "601515.SH",
+      "name": "衢州东峰",
+      "boardName": "创投",
+      "changePercent": -1.96,
+      "pct5d": -5.7,
+      "position": 0.0,
+      "score": 6.8
+    },
+    {
+      "id": "000882.SZ",
+      "name": "华联股份",
+      "boardName": "互联网金融",
+      "changePercent": -1.69,
+      "pct5d": -7.94,
+      "position": 13.0,
+      "score": 6.7
+    },
+    {
+      "id": "002042.SZ",
+      "name": "华孚时尚",
+      "boardName": "创投",
+      "changePercent": -1.71,
+      "pct5d": -5.77,
+      "position": 0.8,
+      "score": 6.7
+    },
+    {
+      "id": "600400.SH",
+      "name": "红豆股份",
+      "boardName": "互联网金融",
+      "changePercent": 0.0,
+      "pct5d": -6.18,
+      "position": 4.9,
+      "score": 6.6
+    },
+    {
+      "id": "920110.BJ",
+      "name": "雷特科技",
+      "boardName": "横琴新区",
+      "changePercent": -2.68,
+      "pct5d": -3.81,
+      "position": 26.6,
+      "score": 6.4
+    },
+    {
+      "id": "300381.SZ",
+      "name": "溢多利",
+      "boardName": "横琴新区",
+      "changePercent": -1.43,
+      "pct5d": -3.4,
+      "position": 24.7,
+      "score": 6.4
+    },
+    {
+      "id": "600825.SH",
+      "name": "新华传媒",
+      "boardName": "创投",
+      "changePercent": -1.46,
+      "pct5d": -5.18,
+      "position": 0.2,
+      "score": 6.2
+    },
+    {
+      "id": "600276.SH",
+      "name": "恒瑞医药",
+      "boardName": "创投",
+      "changePercent": -0.8,
+      "pct5d": -7.36,
+      "position": 11.1,
+      "score": 6.2
+    }
+  ],
   "dragonYinPool": [
     {
       "id": "002045.SZ",
@@ -858,5 +1006,5 @@
       "breakMarginPct": 7.5
     }
   ],
-  "updatedAt": "2026-12-23 14:23:40"
+  "updatedAt": "2026-12-23 14:34:12"
 }
