@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 62,
-    "limitUpSuccessRate": 73,
+    "limitUpCount": 65,
+    "limitUpSuccessRate": 75,
     "limitDownCount": 29
   },
   "sentiment": {
@@ -39,20 +39,20 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 6
+        "stockCount": 7
       },
       {
         "boardCount": 1,
-        "stockCount": 54
+        "stockCount": 56
       }
     ],
     "hotTheme": {
       "name": "人形机器人",
       "stockCount": 21
     },
-    "poolFirstBoardCount": 54,
-    "poolContinuousBoardCount": 8,
-    "poolBrokenBoardCount": 23
+    "poolFirstBoardCount": 56,
+    "poolContinuousBoardCount": 9,
+    "poolBrokenBoardCount": 22
   },
   "themes": [
     {
@@ -1323,6 +1323,99 @@
       ]
     },
     {
+      "id": "885312.TI",
+      "name": "物联网",
+      "stockCount": 9,
+      "highestBoardCount": 2,
+      "limitUpCount": 9,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002017",
+              "name": "东信和平",
+              "changePercent": 10.01,
+              "badge": "后量子密码+数字身份安全+央企",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 10.0,
+              "badge": "量子安全+eSIM+数字货币",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "000628",
+              "name": "高新发展",
+              "changePercent": 10.0,
+              "badge": "曾筹划收购华鲲振宇+功率半导体+成都国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "001326",
+              "name": "联域股份",
+              "changePercent": 10.01,
+              "badge": "机器人零部件+薄膜铌酸锂+硅光+植物照明",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "001339",
+              "name": "智微智能",
+              "changePercent": 10.0,
+              "badge": "定增过会+算力租赁+具身智能控制器",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002724",
+              "name": "海洋王",
+              "changePercent": 10.0,
+              "badge": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": "量子加密+数字人民币+eSIM",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "603662",
+              "name": "柯力传感",
+              "changePercent": 10.0,
+              "badge": "机器人传感器+人形机器人+拟投资普渡科技",
+              "sortOrder": 7,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "886013.TI",
       "name": "信创",
       "stockCount": 8,
@@ -1401,91 +1494,6 @@
               "changePercent": 9.97,
               "badge": "AI金融应用+金融信创+智能终端",
               "sortOrder": 7,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885312.TI",
-      "name": "物联网",
-      "stockCount": 8,
-      "highestBoardCount": 2,
-      "limitUpCount": 8,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002017",
-              "name": "东信和平",
-              "changePercent": 10.01,
-              "badge": "后量子密码+数字身份安全+央企",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
-              "badge": "量子安全+eSIM+数字货币",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000628",
-              "name": "高新发展",
-              "changePercent": 10.0,
-              "badge": "曾筹划收购华鲲振宇+功率半导体+成都国资",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "001326",
-              "name": "联域股份",
-              "changePercent": 10.01,
-              "badge": "机器人零部件+薄膜铌酸锂+硅光+植物照明",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "001339",
-              "name": "智微智能",
-              "changePercent": 10.0,
-              "badge": "定增过会+算力租赁+具身智能控制器",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": "AI安全+后量子密码+智算云",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "003040",
-              "name": "楚天龙",
-              "changePercent": 10.01,
-              "badge": "量子加密+数字人民币+eSIM",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "603662",
-              "name": "柯力传感",
-              "changePercent": 10.0,
-              "badge": "机器人传感器+人形机器人+拟投资普渡科技",
-              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -1896,5 +1904,5 @@
       "breakMarginPct": 13.4
     }
   ],
-  "updatedAt": "2026-12-24 14:43:16"
+  "updatedAt": "2026-12-24 14:54:13"
 }
