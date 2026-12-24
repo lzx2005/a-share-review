@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 10,
-    "limitUpSuccessRate": 83,
-    "limitDownCount": 14
+    "limitUpCount": 26,
+    "limitUpSuccessRate": 76,
+    "limitDownCount": 16
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,10 +25,14 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "蒙娜丽莎",
-      "boardCount": 3
+      "stockName": "粤宏远Ａ",
+      "boardCount": 6
     },
     "poolLadderSummary": [
+      {
+        "boardCount": 6,
+        "stockCount": 1
+      },
       {
         "boardCount": 3,
         "stockCount": 1
@@ -39,24 +43,24 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 4
+        "stockCount": 19
       }
     ],
     "hotTheme": {
       "name": "数字经济",
-      "stockCount": 3
+      "stockCount": 7
     },
-    "poolFirstBoardCount": 4,
-    "poolContinuousBoardCount": 6,
-    "poolBrokenBoardCount": 2
+    "poolFirstBoardCount": 19,
+    "poolContinuousBoardCount": 7,
+    "poolBrokenBoardCount": 8
   },
   "themes": [
     {
       "id": "885976.TI",
       "name": "数字经济",
-      "stockCount": 3,
+      "stockCount": 7,
       "highestBoardCount": 2,
-      "limitUpCount": 3,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 2,
@@ -66,7 +70,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -74,13 +78,13 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 6,
           "stocks": [
             {
               "id": "002193",
               "name": "ST如意",
               "changePercent": 9.83,
-              "badge": null,
+              "badge": "精纺呢绒+ST摘帽预期+外销",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -88,238 +92,40 @@
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "AI安全+后量子密码+智算云",
               "sortOrder": 2,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885756.TI",
-      "name": "芯片概念",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "001278",
-              "name": "一彬科技",
-              "changePercent": 8.62,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
             },
             {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
+              "id": "002347",
+              "name": "泰尔股份",
+              "changePercent": 9.98,
               "badge": null,
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 3,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885662.TI",
-      "name": "车联网(车路协同)",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
+            },
             {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
               "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 4,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885312.TI",
-      "name": "物联网",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
+            },
             {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
               "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 5,
               "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885459.TI",
-      "name": "网络安全",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
+            },
             {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
+              "id": "600446",
+              "name": "金证股份",
+              "changePercent": 9.98,
               "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885730.TI",
-      "name": "量子科技",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885556.TI",
-      "name": "5G",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -329,10 +135,24 @@
     {
       "id": "885456.TI",
       "name": "互联网金融",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "stockCount": 6,
+      "highestBoardCount": 6,
+      "limitUpCount": 6,
       "ladders": [
+        {
+          "boardCount": 6,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000573",
+              "name": "粤宏远Ａ",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
         {
           "boardCount": 2,
           "totalCount": 1,
@@ -341,22 +161,46 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
-              "isDragon": true
+              "isDragon": false
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "AI安全+后量子密码+智算云",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600446",
+              "name": "金证股份",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -364,73 +208,74 @@
       ]
     },
     {
-      "id": "885611.TI",
-      "name": "阿里巴巴概念",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "id": "885997.TI",
+      "name": "比亚迪概念",
+      "stockCount": 6,
+      "highestBoardCount": 3,
+      "limitUpCount": 6,
       "ladders": [
         {
-          "boardCount": 2,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
-              "badge": null,
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 9.99,
+              "badge": "机器人关节模组壳体+低空经济+创新基金",
               "sortOrder": 1,
               "isDragon": true
             }
           ]
         },
         {
-          "boardCount": 1,
+          "boardCount": 2,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": null,
+              "id": "001278",
+              "name": "一彬科技",
+              "changePercent": 10.03,
+              "badge": "半导体掩模基板+汽车零部件+智能激光除草机",
               "sortOrder": 1,
               "isDragon": false
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "885866.TI",
-      "name": "数字货币",
-      "stockCount": 2,
-      "highestBoardCount": 2,
-      "limitUpCount": 2,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 10.0,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
             {
-              "id": "002212",
-              "name": "天融信",
+              "id": "000837",
+              "name": "秦川机床",
               "changePercent": 10.0,
               "badge": null,
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002708",
+              "name": "光洋股份",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002903",
+              "name": "宇环数控",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603348",
+              "name": "文灿股份",
+              "changePercent": 10.02,
+              "badge": null,
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -440,9 +285,9 @@
     {
       "id": "885757.TI",
       "name": "区块链",
-      "stockCount": 2,
+      "stockCount": 6,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 6,
       "ladders": [
         {
           "boardCount": 2,
@@ -452,7 +297,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -460,14 +305,46 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 5,
           "stocks": [
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "AI安全+后量子密码+智算云",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600446",
+              "name": "金证股份",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -475,11 +352,74 @@
       ]
     },
     {
-      "id": "885844.TI",
-      "name": "国产操作系统",
-      "stockCount": 2,
+      "id": "886108.TI",
+      "name": "AI应用",
+      "stockCount": 6,
+      "highestBoardCount": 1,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600446",
+              "name": "金证股份",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603028",
+              "name": "赛福天",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885312.TI",
+      "name": "物联网",
+      "stockCount": 5,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 5,
       "ladders": [
         {
           "boardCount": 2,
@@ -489,7 +429,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -497,14 +437,38 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
+            {
+              "id": "001326",
+              "name": "联域股份",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
               "badge": null,
-              "sortOrder": 1,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -514,9 +478,9 @@
     {
       "id": "885956.TI",
       "name": "智慧政务",
-      "stockCount": 2,
+      "stockCount": 5,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 5,
       "ladders": [
         {
           "boardCount": 2,
@@ -526,7 +490,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -534,14 +498,38 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "AI安全+后量子密码+智算云",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -551,9 +539,9 @@
     {
       "id": "885942.TI",
       "name": "数据安全",
-      "stockCount": 2,
+      "stockCount": 5,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 5,
       "ladders": [
         {
           "boardCount": 2,
@@ -563,7 +551,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -571,14 +559,38 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 1,
+          "totalCount": 4,
           "stocks": [
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "AI安全+后量子密码+智算云",
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -586,11 +598,184 @@
       ]
     },
     {
-      "id": "885975.TI",
-      "name": "电子身份证",
-      "stockCount": 2,
+      "id": "886013.TI",
+      "name": "信创",
+      "stockCount": 5,
+      "highestBoardCount": 1,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 5,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "600446",
+              "name": "金证股份",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885413.TI",
+      "name": "创投",
+      "stockCount": 4,
+      "highestBoardCount": 6,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 6,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "000573",
+              "name": "粤宏远Ａ",
+              "changePercent": 10.07,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 9.99,
+              "badge": "机器人关节模组壳体+低空经济+创新基金",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002347",
+              "name": "泰尔股份",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603028",
+              "name": "赛福天",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885556.TI",
+      "name": "5G",
+      "stockCount": 4,
+      "highestBoardCount": 3,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 9.99,
+              "badge": "机器人关节模组壳体+低空经济+创新基金",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 10.0,
+              "badge": "量子安全+eSIM+数字货币",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885800.TI",
+      "name": "消费电子概念",
+      "stockCount": 4,
       "highestBoardCount": 2,
-      "limitUpCount": 2,
+      "limitUpCount": 4,
       "ladders": [
         {
           "boardCount": 2,
@@ -600,7 +785,7 @@
               "id": "002104",
               "name": "恒宝股份",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "量子安全+eSIM+数字货币",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -608,14 +793,183 @@
         },
         {
           "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002708",
+              "name": "光洋股份",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002903",
+              "name": "宇环数控",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885844.TI",
+      "name": "国产操作系统",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
           "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 10.0,
+              "badge": "量子安全+eSIM+数字货币",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
           "stocks": [
             {
               "id": "002212",
               "name": "天融信",
               "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "003040",
+              "name": "楚天龙",
+              "changePercent": 10.01,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603106",
+              "name": "恒银科技",
+              "changePercent": 9.97,
+              "badge": "AI金融应用+金融信创+智能终端",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885756.TI",
+      "name": "芯片概念",
+      "stockCount": 4,
+      "highestBoardCount": 2,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "001278",
+              "name": "一彬科技",
+              "changePercent": 10.03,
+              "badge": "半导体掩模基板+汽车零部件+智能激光除草机",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 10.0,
+              "badge": "量子安全+eSIM+数字货币",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+后量子密码+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002903",
+              "name": "宇环数控",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886008.TI",
+      "name": "减速器",
+      "stockCount": 4,
+      "highestBoardCount": 1,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "000026",
+              "name": "飞亚达",
+              "changePercent": 10.01,
               "badge": null,
               "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000837",
+              "name": "秦川机床",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002708",
+              "name": "光洋股份",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002903",
+              "name": "宇环数控",
+              "changePercent": 9.99,
+              "badge": null,
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -726,5 +1080,5 @@
       "breakMarginPct": 13.4
     }
   ],
-  "updatedAt": "2026-12-24 09:31:00"
+  "updatedAt": "2026-12-24 09:41:22"
 }
