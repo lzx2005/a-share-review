@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 24,
-    "limitUpSuccessRate": 67,
-    "limitDownCount": 38
+    "limitUpCount": 25,
+    "limitUpSuccessRate": 68,
+    "limitDownCount": 37
   },
   "sentiment": {
     "promotion1To2": {
@@ -43,14 +43,14 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 17
+        "stockCount": 18
       }
     ],
     "hotTheme": {
       "name": "数字经济",
       "stockCount": 9
     },
-    "poolFirstBoardCount": 17,
+    "poolFirstBoardCount": 18,
     "poolContinuousBoardCount": 7,
     "poolBrokenBoardCount": 12
   },
@@ -315,6 +315,67 @@
       ]
     },
     {
+      "id": "885997.TI",
+      "name": "比亚迪概念",
+      "stockCount": 5,
+      "highestBoardCount": 4,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002101",
+              "name": "广东鸿图",
+              "changePercent": 10.01,
+              "badge": "机器人关节模组壳体+低空经济+创新基金",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "002235",
+              "name": "安妮股份",
+              "changePercent": 10.0,
+              "badge": "彩票印制+数据确权+防伪溯源+控制权变更",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002882",
+              "name": "金龙羽",
+              "changePercent": 9.99,
+              "badge": "固态电池+电解质+机器人电池+电线电缆",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "300340",
+              "name": "科恒股份",
+              "changePercent": 20.03,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603906",
+              "name": "龙蟠科技",
+              "changePercent": 10.04,
+              "badge": "磷酸铁锂+宁德时代产业链+固态电池材料",
+              "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885564.TI",
       "name": "无人机",
       "stockCount": 5,
@@ -365,7 +426,7 @@
               "id": "002882",
               "name": "金龙羽",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "固态电池+电解质+机器人电池+电线电缆",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -766,59 +827,6 @@
       ]
     },
     {
-      "id": "885997.TI",
-      "name": "比亚迪概念",
-      "stockCount": 4,
-      "highestBoardCount": 4,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002101",
-              "name": "广东鸿图",
-              "changePercent": 10.01,
-              "badge": "机器人关节模组壳体+低空经济+创新基金",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002235",
-              "name": "安妮股份",
-              "changePercent": 10.0,
-              "badge": "彩票印制+数据确权+防伪溯源+控制权变更",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002882",
-              "name": "金龙羽",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 10.04,
-              "badge": "磷酸铁锂+宁德时代产业链+固态电池材料",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "886067.TI",
       "name": "低空经济",
       "stockCount": 4,
@@ -1154,5 +1162,5 @@
       "breakMarginPct": 11.0
     }
   ],
-  "updatedAt": "2026-12-25 10:53:08"
+  "updatedAt": "2026-12-25 11:04:05"
 }
