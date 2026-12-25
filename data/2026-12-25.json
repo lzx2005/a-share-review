@@ -8,8 +8,8 @@
   "marketSummary": {
     "indexChangePercent": null,
     "limitUpCount": 21,
-    "limitUpSuccessRate": 68,
-    "limitDownCount": 35
+    "limitUpSuccessRate": 64,
+    "limitDownCount": 34
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,20 +39,20 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 5
+        "stockCount": 4
       },
       {
         "boardCount": 1,
-        "stockCount": 13
+        "stockCount": 14
       }
     ],
     "hotTheme": {
       "name": "数字经济",
       "stockCount": 9
     },
-    "poolFirstBoardCount": 13,
-    "poolContinuousBoardCount": 8,
-    "poolBrokenBoardCount": 10
+    "poolFirstBoardCount": 14,
+    "poolContinuousBoardCount": 7,
+    "poolBrokenBoardCount": 12
   },
   "themes": [
     {
@@ -157,9 +157,9 @@
     {
       "id": "886041.TI",
       "name": "数据要素",
-      "stockCount": 7,
+      "stockCount": 8,
       "highestBoardCount": 2,
-      "limitUpCount": 7,
+      "limitUpCount": 8,
       "ladders": [
         {
           "boardCount": 2,
@@ -177,7 +177,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 6,
+          "totalCount": 7,
           "stocks": [
             {
               "id": "000032",
@@ -196,11 +196,19 @@
               "isDragon": false
             },
             {
+              "id": "002235",
+              "name": "安妮股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
               "id": "002439",
               "name": "启明星辰",
               "changePercent": 9.98,
               "badge": "AI安全+数据安全+前三季度扭亏",
-              "sortOrder": 3,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -208,7 +216,7 @@
               "name": "榕基软件",
               "changePercent": 9.93,
               "badge": "智能政务一体机+华为合作+信创政务",
-              "sortOrder": 4,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -216,7 +224,7 @@
               "name": "梅雁吉祥",
               "changePercent": 10.04,
               "badge": "锑银矿+水电+BPO",
-              "sortOrder": 5,
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -224,7 +232,7 @@
               "name": "海量数据",
               "changePercent": 9.98,
               "badge": "数据安全+定增募投+数据库",
-              "sortOrder": 6,
+              "sortOrder": 7,
               "isDragon": false
             }
           ]
@@ -300,6 +308,140 @@
               "changePercent": 9.98,
               "badge": "数据安全+定增募投+数据库",
               "sortOrder": 4,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885459.TI",
+      "name": "网络安全",
+      "stockCount": 5,
+      "highestBoardCount": 3,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 9.99,
+              "badge": "抗量子密码+量子安全+数字人民币+eSIM",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+网络安全+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002235",
+              "name": "安妮股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002439",
+              "name": "启明星辰",
+              "changePercent": 9.98,
+              "badge": "AI安全+数据安全+前三季度扭亏",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 9.93,
+              "badge": "智能政务一体机+华为合作+信创政务",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885757.TI",
+      "name": "区块链",
+      "stockCount": 5,
+      "highestBoardCount": 3,
+      "limitUpCount": 5,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002104",
+              "name": "恒宝股份",
+              "changePercent": 9.99,
+              "badge": "抗量子密码+量子安全+数字人民币+eSIM",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.0,
+              "badge": "AI安全+网络安全+智算云",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002235",
+              "name": "安妮股份",
+              "changePercent": 10.0,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002474",
+              "name": "榕基软件",
+              "changePercent": 9.93,
+              "badge": "智能政务一体机+华为合作+信创政务",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002889",
+              "name": "东方嘉盛",
+              "changePercent": 10.02,
+              "badge": "光刻机保税维修+半导体供应链+智慧仓",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -557,67 +699,6 @@
       ]
     },
     {
-      "id": "885783.TI",
-      "name": "工业互联网",
-      "stockCount": 5,
-      "highestBoardCount": 2,
-      "limitUpCount": 5,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 9.98,
-              "badge": "机器人概念+RV减速器+机床",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "002193",
-              "name": "ST如意",
-              "changePercent": 10.12,
-              "badge": "精纺呢绒+ST摘帽预期+外销",
-              "sortOrder": 2,
-              "isDragon": true
-            },
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": "AI安全+网络安全+智算云",
-              "sortOrder": 3,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000032",
-              "name": "深桑达Ａ",
-              "changePercent": 10.03,
-              "badge": "数据要素+中国电子云+洁净室+央企",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002439",
-              "name": "启明星辰",
-              "changePercent": 9.98,
-              "badge": "AI安全+数据安全+前三季度扭亏",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885564.TI",
       "name": "无人机",
       "stockCount": 4,
@@ -860,65 +941,6 @@
       ]
     },
     {
-      "id": "885459.TI",
-      "name": "网络安全",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 9.99,
-              "badge": "抗量子密码+量子安全+数字人民币+eSIM",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.0,
-              "badge": "AI安全+网络安全+智算云",
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002439",
-              "name": "启明星辰",
-              "changePercent": 9.98,
-              "badge": "AI安全+数据安全+前三季度扭亏",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002474",
-              "name": "榕基软件",
-              "changePercent": 9.93,
-              "badge": "智能政务一体机+华为合作+信创政务",
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885456.TI",
       "name": "互联网金融",
       "stockCount": 4,
@@ -978,26 +1000,12 @@
       ]
     },
     {
-      "id": "885757.TI",
-      "name": "区块链",
+      "id": "885921.TI",
+      "name": "储能",
       "stockCount": 4,
-      "highestBoardCount": 3,
+      "highestBoardCount": 2,
       "limitUpCount": 4,
       "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002104",
-              "name": "恒宝股份",
-              "changePercent": 9.99,
-              "badge": "抗量子密码+量子安全+数字人民币+eSIM",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
         {
           "boardCount": 2,
           "totalCount": 1,
@@ -1008,28 +1016,36 @@
               "changePercent": 10.0,
               "badge": "AI安全+网络安全+智算云",
               "sortOrder": 1,
-              "isDragon": false
+              "isDragon": true
             }
           ]
         },
         {
           "boardCount": 1,
-          "totalCount": 2,
+          "totalCount": 3,
           "stocks": [
             {
-              "id": "002474",
-              "name": "榕基软件",
-              "changePercent": 9.93,
-              "badge": "智能政务一体机+华为合作+信创政务",
+              "id": "002012",
+              "name": "凯恩股份",
+              "changePercent": 10.04,
+              "badge": "特种纸+烟用接装纸原纸+以纸代塑+海外拓展",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002889",
-              "name": "东方嘉盛",
-              "changePercent": 10.02,
-              "badge": "光刻机保税维修+半导体供应链+智慧仓",
+              "id": "600868",
+              "name": "梅雁吉祥",
+              "changePercent": 10.04,
+              "badge": "锑银矿+水电+BPO",
               "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603906",
+              "name": "龙蟠科技",
+              "changePercent": 10.04,
+              "badge": "磷酸铁锂+宁德时代产业链+固态电池材料",
+              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -1130,5 +1146,5 @@
       "breakMarginPct": 11.0
     }
   ],
-  "updatedAt": "2026-12-25 10:21:49"
+  "updatedAt": "2026-12-25 10:32:12"
 }
