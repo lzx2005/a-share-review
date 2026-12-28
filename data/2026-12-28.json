@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 51,
-    "limitUpSuccessRate": 77,
-    "limitDownCount": 54
+    "limitUpCount": 52,
+    "limitUpSuccessRate": 76,
+    "limitDownCount": 58
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,18 +39,119 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 44
+        "stockCount": 45
       }
     ],
     "hotTheme": {
-      "name": "储能",
+      "name": "ST板块",
       "stockCount": 10
     },
-    "poolFirstBoardCount": 44,
+    "poolFirstBoardCount": 45,
     "poolContinuousBoardCount": 7,
-    "poolBrokenBoardCount": 15
+    "poolBrokenBoardCount": 16
   },
   "themes": [
+    {
+      "id": "885699.TI",
+      "name": "ST板块",
+      "stockCount": 10,
+      "highestBoardCount": 3,
+      "limitUpCount": 10,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002193",
+              "name": "ST如意",
+              "changePercent": 9.89,
+              "badge": "控股股东破产申请+精纺呢绒+ST板块",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 9,
+          "stocks": [
+            {
+              "id": "000056",
+              "name": "*ST皇庭",
+              "changePercent": 9.8,
+              "badge": null,
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000488",
+              "name": "ST晨鸣",
+              "changePercent": 10.14,
+              "badge": "债务豁免+造纸主业+国企支持",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "000610",
+              "name": "*ST西旅",
+              "changePercent": 10.0,
+              "badge": "重整转增完成+股票复牌+文旅+科技",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002431",
+              "name": "ST棕榈",
+              "changePercent": 9.62,
+              "badge": "要约收购+庭外重组+河南国资",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002620",
+              "name": "*ST瑞和",
+              "changePercent": 10.0,
+              "badge": "重整投资款到账+重整计划执行+光伏建筑一体化",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "300044",
+              "name": "*ST赛为",
+              "changePercent": 21.05,
+              "badge": "退市风险+重整终止+智慧城市",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "600491",
+              "name": "ST龙元",
+              "changePercent": 10.47,
+              "badge": "要约收购+董高增持+复牌",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "603595",
+              "name": "东尼电子",
+              "changePercent": 10.01,
+              "badge": "碳化硅衬底+12英寸送样+消费电子",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "688066",
+              "name": "*ST航图",
+              "changePercent": 19.64,
+              "badge": "退市博弈+卫星遥感+宏图转债下修+华为昇腾",
+              "sortOrder": 9,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "885921.TI",
       "name": "储能",
@@ -151,99 +252,6 @@
               "name": "银龙股份",
               "changePercent": 10.06,
               "badge": "水利管网+高铁轨交+预应力材料",
-              "sortOrder": 8,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885699.TI",
-      "name": "ST板块",
-      "stockCount": 9,
-      "highestBoardCount": 3,
-      "limitUpCount": 9,
-      "ladders": [
-        {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002193",
-              "name": "ST如意",
-              "changePercent": 9.89,
-              "badge": "控股股东破产申请+精纺呢绒+ST板块",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 8,
-          "stocks": [
-            {
-              "id": "000488",
-              "name": "ST晨鸣",
-              "changePercent": 10.14,
-              "badge": "债务豁免+造纸主业+国企支持",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000610",
-              "name": "*ST西旅",
-              "changePercent": 10.0,
-              "badge": "重整转增完成+股票复牌+文旅+科技",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002431",
-              "name": "ST棕榈",
-              "changePercent": 9.62,
-              "badge": "要约收购+庭外重组+河南国资",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002620",
-              "name": "*ST瑞和",
-              "changePercent": 10.0,
-              "badge": "重整投资款到账+重整计划执行+光伏建筑一体化",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "300044",
-              "name": "*ST赛为",
-              "changePercent": 21.05,
-              "badge": null,
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "600491",
-              "name": "ST龙元",
-              "changePercent": 10.47,
-              "badge": "要约收购+董高增持+复牌",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "603595",
-              "name": "东尼电子",
-              "changePercent": 10.01,
-              "badge": "碳化硅衬底+12英寸送样+消费电子",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "688066",
-              "name": "*ST航图",
-              "changePercent": 19.64,
-              "badge": "退市博弈+卫星遥感+宏图转债下修+华为昇腾",
               "sortOrder": 8,
               "isDragon": false
             }
@@ -492,7 +500,7 @@
               "id": "300044",
               "name": "*ST赛为",
               "changePercent": 21.05,
-              "badge": null,
+              "badge": "退市风险+重整终止+智慧城市",
               "sortOrder": 5,
               "isDragon": false
             },
@@ -561,7 +569,7 @@
               "id": "300044",
               "name": "*ST赛为",
               "changePercent": 21.05,
-              "badge": null,
+              "badge": "退市风险+重整终止+智慧城市",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -767,7 +775,7 @@
               "id": "300044",
               "name": "*ST赛为",
               "changePercent": 21.05,
-              "badge": null,
+              "badge": "退市风险+重整终止+智慧城市",
               "sortOrder": 3,
               "isDragon": false
             },
@@ -1146,7 +1154,7 @@
               "id": "300044",
               "name": "*ST赛为",
               "changePercent": 21.05,
-              "badge": null,
+              "badge": "退市风险+重整终止+智慧城市",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1560,5 +1568,5 @@
       "breakMarginPct": 7.8
     }
   ],
-  "updatedAt": "2026-12-28 14:32:10"
+  "updatedAt": "2026-12-28 14:42:43"
 }
