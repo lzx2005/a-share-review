@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 24,
-    "limitUpSuccessRate": 83,
-    "limitDownCount": 38
+    "limitUpCount": 26,
+    "limitUpSuccessRate": 81,
+    "limitDownCount": 37
   },
   "sentiment": {
     "promotion1To2": {
@@ -35,28 +35,28 @@
       },
       {
         "boardCount": 2,
-        "stockCount": 2
+        "stockCount": 3
       },
       {
         "boardCount": 1,
-        "stockCount": 20
+        "stockCount": 21
       }
     ],
     "hotTheme": {
       "name": "储能",
-      "stockCount": 6
+      "stockCount": 7
     },
-    "poolFirstBoardCount": 20,
-    "poolContinuousBoardCount": 4,
-    "poolBrokenBoardCount": 5
+    "poolFirstBoardCount": 21,
+    "poolContinuousBoardCount": 5,
+    "poolBrokenBoardCount": 6
   },
   "themes": [
     {
       "id": "885921.TI",
       "name": "储能",
-      "stockCount": 6,
+      "stockCount": 7,
       "highestBoardCount": 3,
-      "limitUpCount": 6,
+      "limitUpCount": 7,
       "ladders": [
         {
           "boardCount": 3,
@@ -69,6 +69,20 @@
               "badge": "后量子密码+网络安全+AI安全",
               "sortOrder": 1,
               "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600868",
+              "name": "梅雁吉祥",
+              "changePercent": 9.89,
+              "badge": "锑银矿开采过审+水电+BPO",
+              "sortOrder": 1,
+              "isDragon": false
             }
           ]
         },
@@ -112,7 +126,7 @@
               "id": "603169",
               "name": "兰石重装",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 5,
               "isDragon": false
             }
@@ -175,7 +189,7 @@
               "id": "603169",
               "name": "兰石重装",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 6,
               "isDragon": false
             }
@@ -184,62 +198,66 @@
       ]
     },
     {
-      "id": "885531.TI",
-      "name": "光伏概念",
-      "stockCount": 6,
-      "highestBoardCount": 1,
-      "limitUpCount": 6,
+      "id": "885572.TI",
+      "name": "水利",
+      "stockCount": 5,
+      "highestBoardCount": 3,
+      "limitUpCount": 5,
       "ladders": [
         {
-          "boardCount": 1,
-          "totalCount": 6,
+          "boardCount": 3,
+          "totalCount": 1,
           "stocks": [
             {
-              "id": "000695",
-              "name": "滨海能源",
-              "changePercent": 10.02,
-              "badge": "负极材料+固态电池+源网荷储",
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600868",
+              "name": "梅雁吉祥",
+              "changePercent": 9.89,
+              "badge": "锑银矿开采过审+水电+BPO",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002431",
+              "name": "ST棕榈",
+              "changePercent": 9.62,
+              "badge": "要约收购+庭外重组+河南国资",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "002868",
-              "name": "绿康生化",
-              "changePercent": 10.01,
-              "badge": "兽药GMP换证+动保产品+资产盘活",
+              "id": "600491",
+              "name": "ST龙元",
+              "changePercent": 10.47,
+              "badge": "要约收购+董高增持+复牌",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600135",
-              "name": "乐凯胶片",
-              "changePercent": 10.02,
-              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
+              "id": "600665",
+              "name": "天地源",
+              "changePercent": 9.96,
+              "badge": "地产剥离+重大资产重组+物业",
               "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.98,
-              "badge": null,
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603595",
-              "name": "东尼电子",
-              "changePercent": 10.01,
-              "badge": "碳化硅衬底+12英寸送样+消费电子",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "605566",
-              "name": "福莱蒽特",
-              "changePercent": 10.0,
-              "badge": "柔性触觉传感器+机器人皮肤+分散染料",
-              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -302,52 +320,54 @@
       ]
     },
     {
-      "id": "885572.TI",
-      "name": "水利",
-      "stockCount": 4,
-      "highestBoardCount": 3,
-      "limitUpCount": 4,
+      "id": "885531.TI",
+      "name": "光伏概念",
+      "stockCount": 5,
+      "highestBoardCount": 1,
+      "limitUpCount": 5,
       "ladders": [
         {
-          "boardCount": 3,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 10.04,
-              "badge": "后量子密码+网络安全+AI安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
           "boardCount": 1,
-          "totalCount": 3,
+          "totalCount": 5,
           "stocks": [
             {
-              "id": "002431",
-              "name": "ST棕榈",
-              "changePercent": 9.62,
-              "badge": "要约收购+庭外重组+河南国资",
+              "id": "000695",
+              "name": "滨海能源",
+              "changePercent": 10.02,
+              "badge": "负极材料+固态电池+源网荷储",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "600491",
-              "name": "ST龙元",
-              "changePercent": 10.47,
-              "badge": "要约收购+董高增持+复牌",
+              "id": "600135",
+              "name": "乐凯胶片",
+              "changePercent": 10.02,
+              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600665",
-              "name": "天地源",
-              "changePercent": 9.96,
-              "badge": "地产剥离+重大资产重组+物业",
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603595",
+              "name": "东尼电子",
+              "changePercent": 10.01,
+              "badge": "碳化硅衬底+12英寸送样+消费电子",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "605566",
+              "name": "福莱蒽特",
+              "changePercent": 10.0,
+              "badge": "柔性触觉传感器+机器人皮肤+分散染料",
+              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -444,7 +464,7 @@
               "id": "603169",
               "name": "兰石重装",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -534,7 +554,7 @@
               "id": "603169",
               "name": "兰石重装",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -675,7 +695,7 @@
               "id": "603169",
               "name": "兰石重装",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "压缩空气储能+“十五五”规划+核氢储+甘肃国资",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -774,15 +794,29 @@
       ]
     },
     {
-      "id": "886032.TI",
-      "name": "固态电池",
+      "id": "885936.TI",
+      "name": "绿色电力",
       "stockCount": 3,
-      "highestBoardCount": 1,
+      "highestBoardCount": 2,
       "limitUpCount": 3,
       "ladders": [
         {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "600868",
+              "name": "梅雁吉祥",
+              "changePercent": 9.89,
+              "badge": "锑银矿开采过审+水电+BPO",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
           "boardCount": 1,
-          "totalCount": 3,
+          "totalCount": 2,
           "stocks": [
             {
               "id": "000695",
@@ -793,19 +827,11 @@
               "isDragon": false
             },
             {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 10.03,
-              "badge": null,
+              "id": "605011",
+              "name": "杭州热电",
+              "changePercent": 9.99,
+              "badge": "热电联产+集中供热+国企改革",
               "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600135",
-              "name": "乐凯胶片",
-              "changePercent": 10.02,
-              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
-              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -896,5 +922,5 @@
       "breakMarginPct": 7.8
     }
   ],
-  "updatedAt": "2026-12-28 09:51:17"
+  "updatedAt": "2026-12-28 10:01:47"
 }
