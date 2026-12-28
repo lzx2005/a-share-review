@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 44,
-    "limitUpSuccessRate": 81,
-    "limitDownCount": 38
+    "limitUpCount": 45,
+    "limitUpSuccessRate": 82,
+    "limitDownCount": 37
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,14 +39,14 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 40
+        "stockCount": 41
       }
     ],
     "hotTheme": {
       "name": "储能",
       "stockCount": 10
     },
-    "poolFirstBoardCount": 40,
+    "poolFirstBoardCount": 41,
     "poolContinuousBoardCount": 4,
     "poolBrokenBoardCount": 10
   },
@@ -422,6 +422,91 @@
       ]
     },
     {
+      "id": "886110.TI",
+      "name": "2026中报预增",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002645",
+              "name": "华宏科技",
+              "changePercent": 9.97,
+              "badge": "稀土永磁+稀土氧化物+机器人",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "600120",
+              "name": "浙江东方",
+              "changePercent": 10.06,
+              "badge": "量子科技+金融控股+浙江国资",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 6,
+          "stocks": [
+            {
+              "id": "600105",
+              "name": "永鼎股份",
+              "changePercent": 10.01,
+              "badge": "光芯片+光纤+股权转让",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603115",
+              "name": "海星股份",
+              "changePercent": 10.0,
+              "badge": "电极箔+AI算力+新疆基地达产",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "603256",
+              "name": "宏和科技",
+              "changePercent": 10.0,
+              "badge": "电子布+PCB概念+股份回购",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "603826",
+              "name": "坤彩科技",
+              "changePercent": 10.04,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "605006",
+              "name": "山东玻纤",
+              "changePercent": 10.05,
+              "badge": "玻纤纱+风电纱+国企改革",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "688257",
+              "name": "新锐股份",
+              "changePercent": 20.01,
+              "badge": "人形机器人+齿轮刀具+硬质合金",
+              "sortOrder": 6,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885756.TI",
       "name": "芯片概念",
       "stockCount": 7,
@@ -482,7 +567,7 @@
               "id": "603270",
               "name": "金帝股份",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "人形机器人+柔轮初坯+轴承保持架",
               "sortOrder": 5,
               "isDragon": false
             },
@@ -492,83 +577,6 @@
               "changePercent": 10.02,
               "badge": "半导体设备+湿法清洗+存储客户",
               "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886110.TI",
-      "name": "2026中报预增",
-      "stockCount": 7,
-      "highestBoardCount": 2,
-      "limitUpCount": 7,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002645",
-              "name": "华宏科技",
-              "changePercent": 9.97,
-              "badge": "稀土永磁+稀土氧化物+机器人",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "600120",
-              "name": "浙江东方",
-              "changePercent": 10.06,
-              "badge": "量子科技+金融控股+浙江国资",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 5,
-          "stocks": [
-            {
-              "id": "600105",
-              "name": "永鼎股份",
-              "changePercent": 10.01,
-              "badge": "光芯片+光纤+股权转让",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "603115",
-              "name": "海星股份",
-              "changePercent": 10.0,
-              "badge": "电极箔+AI算力+新疆基地达产",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603256",
-              "name": "宏和科技",
-              "changePercent": 10.0,
-              "badge": "电子布+PCB概念+股份回购",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "605006",
-              "name": "山东玻纤",
-              "changePercent": 10.05,
-              "badge": "玻纤纱+风电纱+国企改革",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "688257",
-              "name": "新锐股份",
-              "changePercent": 20.01,
-              "badge": "人形机器人+齿轮刀具+硬质合金",
-              "sortOrder": 5,
               "isDragon": false
             }
           ]
@@ -630,7 +638,7 @@
               "id": "603270",
               "name": "金帝股份",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "人形机器人+柔轮初坯+轴承保持架",
               "sortOrder": 6,
               "isDragon": false
             },
@@ -979,7 +987,7 @@
               "id": "603270",
               "name": "金帝股份",
               "changePercent": 10.01,
-              "badge": null,
+              "badge": "人形机器人+柔轮初坯+轴承保持架",
               "sortOrder": 4,
               "isDragon": false
             },
@@ -1272,5 +1280,5 @@
       "breakMarginPct": 7.8
     }
   ],
-  "updatedAt": "2026-12-28 11:25:06"
+  "updatedAt": "2026-12-28 11:35:28"
 }
