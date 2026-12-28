@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 23,
-    "limitUpSuccessRate": 85,
-    "limitDownCount": 33
+    "limitUpCount": 24,
+    "limitUpSuccessRate": 83,
+    "limitDownCount": 38
   },
   "sentiment": {
     "promotion1To2": {
@@ -25,48 +25,48 @@
     "previousLadderPerformance": null,
     "previousLimitUpPerformance": null,
     "highestBoard": {
-      "stockName": "三峡新材",
+      "stockName": "天融信",
       "boardCount": 3
     },
     "poolLadderSummary": [
       {
         "boardCount": 3,
-        "stockCount": 1
+        "stockCount": 2
       },
       {
         "boardCount": 2,
-        "stockCount": 3
+        "stockCount": 2
       },
       {
         "boardCount": 1,
-        "stockCount": 19
+        "stockCount": 20
       }
     ],
     "hotTheme": {
-      "name": "锂电池概念",
+      "name": "储能",
       "stockCount": 6
     },
-    "poolFirstBoardCount": 19,
+    "poolFirstBoardCount": 20,
     "poolContinuousBoardCount": 4,
-    "poolBrokenBoardCount": 4
+    "poolBrokenBoardCount": 5
   },
   "themes": [
     {
-      "id": "885710.TI",
-      "name": "锂电池概念",
+      "id": "885921.TI",
+      "name": "储能",
       "stockCount": 6,
-      "highestBoardCount": 2,
+      "highestBoardCount": 3,
       "limitUpCount": 6,
       "ladders": [
         {
-          "boardCount": 2,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 9.99,
-              "badge": "磷酸铁锂+固态电池+产能满负荷",
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -75,6 +75,61 @@
         {
           "boardCount": 1,
           "totalCount": 5,
+          "stocks": [
+            {
+              "id": "000695",
+              "name": "滨海能源",
+              "changePercent": 10.02,
+              "badge": "负极材料+固态电池+源网荷储",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000890",
+              "name": "法尔胜",
+              "changePercent": 9.88,
+              "badge": "超跌反弹+金属制品+环保业务",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 10.03,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "301560",
+              "name": "众捷股份",
+              "changePercent": 19.98,
+              "badge": "机器人+汽车热管理+特斯拉",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885710.TI",
+      "name": "锂电池概念",
+      "stockCount": 6,
+      "highestBoardCount": 1,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 1,
+          "totalCount": 6,
           "stocks": [
             {
               "id": "000695",
@@ -112,8 +167,16 @@
               "id": "603026",
               "name": "石大胜华",
               "changePercent": 10.0,
-              "badge": "其它",
+              "badge": "电解液+碳酸酯溶剂+锂电供需修复",
               "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -121,29 +184,15 @@
       ]
     },
     {
-      "id": "885921.TI",
-      "name": "储能",
-      "stockCount": 5,
-      "highestBoardCount": 2,
-      "limitUpCount": 5,
+      "id": "885531.TI",
+      "name": "光伏概念",
+      "stockCount": 6,
+      "highestBoardCount": 1,
+      "limitUpCount": 6,
       "ladders": [
         {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 9.99,
-              "badge": "磷酸铁锂+固态电池+产能满负荷",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
           "boardCount": 1,
-          "totalCount": 4,
+          "totalCount": 6,
           "stocks": [
             {
               "id": "000695",
@@ -154,27 +203,43 @@
               "isDragon": false
             },
             {
-              "id": "000890",
-              "name": "法尔胜",
-              "changePercent": 9.88,
-              "badge": null,
+              "id": "002868",
+              "name": "绿康生化",
+              "changePercent": 10.01,
+              "badge": "兽药GMP换证+动保产品+资产盘活",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 10.03,
-              "badge": null,
+              "id": "600135",
+              "name": "乐凯胶片",
+              "changePercent": 10.02,
+              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "301560",
-              "name": "众捷股份",
-              "changePercent": 19.98,
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
               "badge": null,
               "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "603595",
+              "name": "东尼电子",
+              "changePercent": 10.01,
+              "badge": "碳化硅衬底+12英寸送样+消费电子",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "605566",
+              "name": "福莱蒽特",
+              "changePercent": 10.0,
+              "badge": "柔性触觉传感器+机器人皮肤+分散染料",
+              "sortOrder": 6,
               "isDragon": false
             }
           ]
@@ -237,6 +302,59 @@
       ]
     },
     {
+      "id": "885572.TI",
+      "name": "水利",
+      "stockCount": 4,
+      "highestBoardCount": 3,
+      "limitUpCount": 4,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 3,
+          "stocks": [
+            {
+              "id": "002431",
+              "name": "ST棕榈",
+              "changePercent": 9.62,
+              "badge": "要约收购+庭外重组+河南国资",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "600491",
+              "name": "ST龙元",
+              "changePercent": 10.47,
+              "badge": "要约收购+董高增持+复牌",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "600665",
+              "name": "天地源",
+              "changePercent": 9.96,
+              "badge": "地产剥离+重大资产重组+物业",
+              "sortOrder": 3,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "885800.TI",
       "name": "消费电子概念",
       "stockCount": 4,
@@ -290,21 +408,21 @@
       ]
     },
     {
-      "id": "885789.TI",
-      "name": "宁德时代概念",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
+      "id": "885783.TI",
+      "name": "工业互联网",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
       "ladders": [
         {
-          "boardCount": 2,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 9.99,
-              "badge": "磷酸铁锂+固态电池+产能满负荷",
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -312,30 +430,22 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 3,
+          "totalCount": 2,
           "stocks": [
             {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 10.03,
-              "badge": null,
+              "id": "301560",
+              "name": "众捷股份",
+              "changePercent": 19.98,
+              "badge": "机器人+汽车热管理+特斯拉",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603026",
-              "name": "石大胜华",
-              "changePercent": 10.0,
-              "badge": "其它",
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": null,
               "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "603595",
-              "name": "东尼电子",
-              "changePercent": 10.01,
-              "badge": "碳化硅衬底+12英寸送样+消费电子",
-              "sortOrder": 3,
               "isDragon": false
             }
           ]
@@ -343,21 +453,21 @@
       ]
     },
     {
-      "id": "886032.TI",
-      "name": "固态电池",
-      "stockCount": 4,
-      "highestBoardCount": 2,
-      "limitUpCount": 4,
+      "id": "885744.TI",
+      "name": "雄安新区",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
       "ladders": [
         {
-          "boardCount": 2,
+          "boardCount": 3,
           "totalCount": 1,
           "stocks": [
             {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 9.99,
-              "badge": "磷酸铁锂+固态电池+产能满负荷",
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -365,52 +475,13 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 3,
+          "totalCount": 2,
           "stocks": [
             {
-              "id": "000695",
-              "name": "滨海能源",
-              "changePercent": 10.02,
-              "badge": "负极材料+固态电池+源网荷储",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002045",
-              "name": "国光电器",
-              "changePercent": 10.03,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "600135",
-              "name": "乐凯胶片",
-              "changePercent": 10.02,
-              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885531.TI",
-      "name": "光伏概念",
-      "stockCount": 4,
-      "highestBoardCount": 1,
-      "limitUpCount": 4,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 4,
-          "stocks": [
-            {
-              "id": "000695",
-              "name": "滨海能源",
-              "changePercent": 10.02,
-              "badge": "负极材料+固态电池+源网荷储",
+              "id": "002431",
+              "name": "ST棕榈",
+              "changePercent": 9.62,
+              "badge": "要约收购+庭外重组+河南国资",
               "sortOrder": 1,
               "isDragon": false
             },
@@ -421,21 +492,95 @@
               "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
               "sortOrder": 2,
               "isDragon": false
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885976.TI",
+      "name": "数字经济",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
             {
-              "id": "603595",
-              "name": "东尼电子",
-              "changePercent": 10.01,
-              "badge": "碳化硅衬底+12英寸送样+消费电子",
-              "sortOrder": 3,
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002520",
+              "name": "日发精机",
+              "changePercent": 9.99,
+              "badge": "人形机器人+数控螺纹磨床+轴承装备",
+              "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "605566",
-              "name": "福莱蒽特",
-              "changePercent": 10.0,
-              "badge": "柔性触觉传感器+机器人皮肤+分散染料",
-              "sortOrder": 4,
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886057.TI",
+      "name": "新型工业化",
+      "stockCount": 3,
+      "highestBoardCount": 3,
+      "limitUpCount": 3,
+      "ladders": [
+        {
+          "boardCount": 3,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 10.04,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002520",
+              "name": "日发精机",
+              "changePercent": 9.99,
+              "badge": "人形机器人+数控螺纹磨床+轴承装备",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "301053",
+              "name": "远信工业",
+              "changePercent": 20.01,
+              "badge": "机器人+拉幅定形机+三季报增长",
+              "sortOrder": 2,
               "isDragon": false
             }
           ]
@@ -457,7 +602,7 @@
               "id": "600293",
               "name": "三峡新材",
               "changePercent": 9.91,
-              "badge": "锂电电解液+重组募资调增+浮法玻璃",
+              "badge": "锂电电解液+浮法玻璃+重组方案调整+赛纬重组",
               "sortOrder": 1,
               "isDragon": true
             }
@@ -519,18 +664,18 @@
           "totalCount": 2,
           "stocks": [
             {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 10.01,
-              "badge": "机器人零部件加工设备+RV减速器+机床",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
               "id": "002520",
               "name": "日发精机",
               "changePercent": 9.99,
               "badge": "人形机器人+数控螺纹磨床+轴承装备",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": null,
               "sortOrder": 2,
               "isDragon": false
             }
@@ -620,7 +765,7 @@
               "id": "002522",
               "name": "浙江众成",
               "changePercent": 9.98,
-              "badge": null,
+              "badge": "POF热收缩膜+光纤油膏+成人用品材料+常德国资",
               "sortOrder": 2,
               "isDragon": false
             }
@@ -629,53 +774,8 @@
       ]
     },
     {
-      "id": "885997.TI",
-      "name": "比亚迪概念",
-      "stockCount": 3,
-      "highestBoardCount": 2,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "603906",
-              "name": "龙蟠科技",
-              "changePercent": 9.99,
-              "badge": "磷酸铁锂+固态电池+产能满负荷",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 10.01,
-              "badge": "机器人零部件加工设备+RV减速器+机床",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "301560",
-              "name": "众捷股份",
-              "changePercent": 19.98,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885641.TI",
-      "name": "风电",
+      "id": "886032.TI",
+      "name": "固态电池",
       "stockCount": 3,
       "highestBoardCount": 1,
       "limitUpCount": 3,
@@ -693,96 +793,18 @@
               "isDragon": false
             },
             {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 10.01,
-              "badge": "机器人零部件加工设备+RV减速器+机床",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002520",
-              "name": "日发精机",
-              "changePercent": 9.99,
-              "badge": "人形机器人+数控螺纹磨床+轴承装备",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886057.TI",
-      "name": "新型工业化",
-      "stockCount": 3,
-      "highestBoardCount": 1,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 10.01,
-              "badge": "机器人零部件加工设备+RV减速器+机床",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002520",
-              "name": "日发精机",
-              "changePercent": 9.99,
-              "badge": "人形机器人+数控螺纹磨床+轴承装备",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "301053",
-              "name": "远信工业",
-              "changePercent": 20.01,
+              "id": "002045",
+              "name": "国光电器",
+              "changePercent": 10.03,
               "badge": null,
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885572.TI",
-      "name": "水利",
-      "stockCount": 3,
-      "highestBoardCount": 1,
-      "limitUpCount": 3,
-      "ladders": [
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "002431",
-              "name": "ST棕榈",
-              "changePercent": 9.62,
-              "badge": "要约收购+庭外重组+河南国资",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "600491",
-              "name": "ST龙元",
-              "changePercent": 10.47,
-              "badge": "要约收购+董高增持+复牌",
               "sortOrder": 2,
               "isDragon": false
             },
             {
-              "id": "600665",
-              "name": "天地源",
-              "changePercent": 9.96,
-              "badge": "地产剥离+重大资产重组+物业",
+              "id": "600135",
+              "name": "乐凯胶片",
+              "changePercent": 10.02,
+              "badge": "TAC膜+锂电隔膜+实控人航天科技+国企改革",
               "sortOrder": 3,
               "isDragon": false
             }
@@ -874,5 +896,5 @@
       "breakMarginPct": 7.8
     }
   ],
-  "updatedAt": "2026-12-28 09:40:51"
+  "updatedAt": "2026-12-28 09:51:17"
 }
