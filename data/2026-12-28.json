@@ -7,9 +7,9 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 39,
-    "limitUpSuccessRate": 75,
-    "limitDownCount": 41
+    "limitUpCount": 41,
+    "limitUpSuccessRate": 77,
+    "limitDownCount": 40
   },
   "sentiment": {
     "promotion1To2": {
@@ -39,16 +39,16 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 35
+        "stockCount": 37
       }
     ],
     "hotTheme": {
       "name": "储能",
       "stockCount": 10
     },
-    "poolFirstBoardCount": 35,
+    "poolFirstBoardCount": 37,
     "poolContinuousBoardCount": 4,
-    "poolBrokenBoardCount": 13
+    "poolBrokenBoardCount": 12
   },
   "themes": [
     {
@@ -152,6 +152,91 @@
               "changePercent": 9.98,
               "badge": "核氢储+压缩空气储能+机器人+甘肃国资",
               "sortOrder": 8,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885427.TI",
+      "name": "高端装备",
+      "stockCount": 8,
+      "highestBoardCount": 2,
+      "limitUpCount": 8,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002645",
+              "name": "华宏科技",
+              "changePercent": 9.97,
+              "badge": "稀土永磁+稀土氧化物+机器人",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 7,
+          "stocks": [
+            {
+              "id": "000837",
+              "name": "秦川机床",
+              "changePercent": 10.01,
+              "badge": "机器人概念+RV减速器+机床",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002255",
+              "name": "海陆重工",
+              "changePercent": 10.0,
+              "badge": "可控核聚变+核电设备+余热锅炉",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002520",
+              "name": "日发精机",
+              "changePercent": 9.99,
+              "badge": "人形机器人+数控螺纹磨床+轴承装备",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002633",
+              "name": "申科股份",
+              "changePercent": 10.03,
+              "badge": null,
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "003036",
+              "name": "泰坦股份",
+              "changePercent": 9.99,
+              "badge": "电子布织机+纺织机械+机器人+固态电池",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "603169",
+              "name": "兰石重装",
+              "changePercent": 9.98,
+              "badge": "核氢储+压缩空气储能+机器人+甘肃国资",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "603261",
+              "name": "立航科技",
+              "changePercent": 10.0,
+              "badge": "航空装备+军工+可控核聚变+股权转让",
+              "sortOrder": 7,
               "isDragon": false
             }
           ]
@@ -305,83 +390,6 @@
               "name": "宏和科技",
               "changePercent": 10.0,
               "badge": "电子布+PCB概念+股份回购",
-              "sortOrder": 6,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885427.TI",
-      "name": "高端装备",
-      "stockCount": 7,
-      "highestBoardCount": 2,
-      "limitUpCount": 7,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002645",
-              "name": "华宏科技",
-              "changePercent": 9.97,
-              "badge": "稀土永磁+稀土氧化物+机器人",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 6,
-          "stocks": [
-            {
-              "id": "000837",
-              "name": "秦川机床",
-              "changePercent": 10.01,
-              "badge": "机器人概念+RV减速器+机床",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002255",
-              "name": "海陆重工",
-              "changePercent": 10.0,
-              "badge": "可控核聚变+核电设备+余热锅炉",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002520",
-              "name": "日发精机",
-              "changePercent": 9.99,
-              "badge": "人形机器人+数控螺纹磨床+轴承装备",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "003036",
-              "name": "泰坦股份",
-              "changePercent": 9.99,
-              "badge": "电子布织机+纺织机械+机器人+固态电池",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 9.98,
-              "badge": "核氢储+压缩空气储能+机器人+甘肃国资",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "603261",
-              "name": "立航科技",
-              "changePercent": 10.0,
-              "badge": "航空装备+军工+可控核聚变+股权转让",
               "sortOrder": 6,
               "isDragon": false
             }
@@ -663,6 +671,75 @@
               "changePercent": 10.0,
               "badge": "柔性触觉传感器+机器人皮肤+分散染料",
               "sortOrder": 5,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886110.TI",
+      "name": "2026中报预增",
+      "stockCount": 6,
+      "highestBoardCount": 2,
+      "limitUpCount": 6,
+      "ladders": [
+        {
+          "boardCount": 2,
+          "totalCount": 2,
+          "stocks": [
+            {
+              "id": "002645",
+              "name": "华宏科技",
+              "changePercent": 9.97,
+              "badge": "稀土永磁+稀土氧化物+机器人",
+              "sortOrder": 1,
+              "isDragon": true
+            },
+            {
+              "id": "600120",
+              "name": "浙江东方",
+              "changePercent": 10.06,
+              "badge": "量子科技+金融控股+浙江国资",
+              "sortOrder": 2,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 4,
+          "stocks": [
+            {
+              "id": "603115",
+              "name": "海星股份",
+              "changePercent": 10.0,
+              "badge": "电极箔+AI算力+新疆基地达产",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "603256",
+              "name": "宏和科技",
+              "changePercent": 10.0,
+              "badge": "电子布+PCB概念+股份回购",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "605006",
+              "name": "山东玻纤",
+              "changePercent": 10.05,
+              "badge": "玻纤纱+风电纱+国企改革",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "688257",
+              "name": "新锐股份",
+              "changePercent": 20.01,
+              "badge": "人形机器人+齿轮刀具+硬质合金",
+              "sortOrder": 4,
               "isDragon": false
             }
           ]
@@ -983,67 +1060,6 @@
       ]
     },
     {
-      "id": "886110.TI",
-      "name": "2026中报预增",
-      "stockCount": 5,
-      "highestBoardCount": 2,
-      "limitUpCount": 5,
-      "ladders": [
-        {
-          "boardCount": 2,
-          "totalCount": 2,
-          "stocks": [
-            {
-              "id": "002645",
-              "name": "华宏科技",
-              "changePercent": 9.97,
-              "badge": "稀土永磁+稀土氧化物+机器人",
-              "sortOrder": 1,
-              "isDragon": true
-            },
-            {
-              "id": "600120",
-              "name": "浙江东方",
-              "changePercent": 10.06,
-              "badge": "量子科技+金融控股+浙江国资",
-              "sortOrder": 2,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 3,
-          "stocks": [
-            {
-              "id": "603115",
-              "name": "海星股份",
-              "changePercent": 10.0,
-              "badge": "电极箔+AI算力+新疆基地达产",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "603256",
-              "name": "宏和科技",
-              "changePercent": 10.0,
-              "badge": "电子布+PCB概念+股份回购",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "605006",
-              "name": "山东玻纤",
-              "changePercent": 10.05,
-              "badge": "玻纤纱+风电纱+国企改革",
-              "sortOrder": 3,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "885699.TI",
       "name": "ST板块",
       "stockCount": 5,
@@ -1182,5 +1198,5 @@
       "breakMarginPct": 7.8
     }
   ],
-  "updatedAt": "2026-12-28 10:53:53"
+  "updatedAt": "2026-12-28 11:04:16"
 }
