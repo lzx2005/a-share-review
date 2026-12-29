@@ -7,8 +7,8 @@
   },
   "marketSummary": {
     "indexChangePercent": null,
-    "limitUpCount": 49,
-    "limitUpSuccessRate": 88,
+    "limitUpCount": 51,
+    "limitUpSuccessRate": 86,
     "limitDownCount": 21
   },
   "sentiment": {
@@ -39,24 +39,24 @@
       },
       {
         "boardCount": 1,
-        "stockCount": 40
+        "stockCount": 42
       }
     ],
     "hotTheme": {
       "name": "信创",
-      "stockCount": 20
+      "stockCount": 21
     },
-    "poolFirstBoardCount": 40,
+    "poolFirstBoardCount": 42,
     "poolContinuousBoardCount": 9,
-    "poolBrokenBoardCount": 7
+    "poolBrokenBoardCount": 8
   },
   "themes": [
     {
       "id": "886013.TI",
       "name": "信创",
-      "stockCount": 20,
+      "stockCount": 21,
       "highestBoardCount": 4,
-      "limitUpCount": 20,
+      "limitUpCount": 21,
       "ladders": [
         {
           "boardCount": 4,
@@ -74,7 +74,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 19,
+          "totalCount": 20,
           "stocks": [
             {
               "id": "000032",
@@ -88,7 +88,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -192,7 +192,7 @@
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
+              "badge": "网络安全+商用密码+数字财税",
               "sortOrder": 15,
               "isDragon": false
             },
@@ -216,7 +216,7 @@
               "id": "688244",
               "name": "永信至诚",
               "changePercent": 20.01,
-              "badge": null,
+              "badge": "AI安全+网络安全+数字风洞",
               "sortOrder": 18,
               "isDragon": false
             },
@@ -227,6 +227,366 @@
               "badge": "AI安全+网络安全+AI攻击风险雷达",
               "sortOrder": 19,
               "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 20,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "886100.TI",
+      "name": "DeepSeek概念",
+      "stockCount": 19,
+      "highestBoardCount": 4,
+      "limitUpCount": 19,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.98,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 18,
+          "stocks": [
+            {
+              "id": "000032",
+              "name": "深桑达Ａ",
+              "changePercent": 9.96,
+              "badge": "AI软件工厂+中国电子云+网络安全+数据要素",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 9.99,
+              "badge": "网络安全+自主智算+飞腾参股",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "000710",
+              "name": "贝瑞基因",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002197",
+              "name": "证通电子",
+              "changePercent": 10.0,
+              "badge": "鸿蒙生态+金融终端+IDC及云计算",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002396",
+              "name": "星网锐捷",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI算力+数据中心交换机",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002439",
+              "name": "启明星辰",
+              "changePercent": 10.0,
+              "badge": "AI安全+数据安全+中国移动协同",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.96,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "002657",
+              "name": "中科金财",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI应用+算力租赁",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "002819",
+              "name": "东方中科",
+              "changePercent": 10.0,
+              "badge": "股份注销+数字安全+量子测算+具身智能测试",
+              "sortOrder": 9,
+              "isDragon": false
+            },
+            {
+              "id": "002912",
+              "name": "中新赛克",
+              "changePercent": 10.0,
+              "badge": "AI安全+网络安全+深圳国资",
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "003029",
+              "name": "吉大正元",
+              "changePercent": 10.0,
+              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "sortOrder": 11,
+              "isDragon": false
+            },
+            {
+              "id": "600271",
+              "name": "航天信息",
+              "changePercent": 10.06,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 12,
+              "isDragon": false
+            },
+            {
+              "id": "601858",
+              "name": "中国科传",
+              "changePercent": 9.99,
+              "badge": "出版央企+AI应用+知识服务",
+              "sortOrder": 13,
+              "isDragon": false
+            },
+            {
+              "id": "603112",
+              "name": "华翔股份",
+              "changePercent": 10.02,
+              "badge": "人形机器人+减速器+液冷并购",
+              "sortOrder": 14,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.03,
+              "badge": "网络安全+超节点+AI应用",
+              "sortOrder": 15,
+              "isDragon": false
+            },
+            {
+              "id": "688244",
+              "name": "永信至诚",
+              "changePercent": 20.01,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 16,
+              "isDragon": false
+            },
+            {
+              "id": "688561",
+              "name": "奇安信-U",
+              "changePercent": 20.0,
+              "badge": "AI安全+网络安全+AI攻击风险雷达",
+              "sortOrder": 17,
+              "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 18,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885459.TI",
+      "name": "网络安全",
+      "stockCount": 19,
+      "highestBoardCount": 4,
+      "limitUpCount": 19,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.98,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 2,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002491",
+              "name": "通鼎互联",
+              "changePercent": 9.99,
+              "badge": "光纤光缆+网络安全+零碳工厂",
+              "sortOrder": 1,
+              "isDragon": false
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 17,
+          "stocks": [
+            {
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 9.99,
+              "badge": "网络安全+自主智算+飞腾参股",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002197",
+              "name": "证通电子",
+              "changePercent": 10.0,
+              "badge": "鸿蒙生态+金融终端+IDC及云计算",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002396",
+              "name": "星网锐捷",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI算力+数据中心交换机",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002439",
+              "name": "启明星辰",
+              "changePercent": 10.0,
+              "badge": "AI安全+数据安全+中国移动协同",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002819",
+              "name": "东方中科",
+              "changePercent": 10.0,
+              "badge": "股份注销+数字安全+量子测算+具身智能测试",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002912",
+              "name": "中新赛克",
+              "changePercent": 10.0,
+              "badge": "AI安全+网络安全+深圳国资",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 9.99,
+              "badge": "网络安全+AI视频监控+金融安防",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "003029",
+              "name": "吉大正元",
+              "changePercent": 10.0,
+              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "300386",
+              "name": "飞天诚信",
+              "changePercent": 19.99,
+              "badge": "抗量子密码+网络安全+身份认证",
+              "sortOrder": 9,
+              "isDragon": false
+            },
+            {
+              "id": "300996",
+              "name": "普联软件",
+              "changePercent": 20.0,
+              "badge": "网络安全+控制权变更+AI应用",
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 11,
+              "isDragon": false
+            },
+            {
+              "id": "600271",
+              "name": "航天信息",
+              "changePercent": 10.06,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 12,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.03,
+              "badge": "网络安全+超节点+AI应用",
+              "sortOrder": 13,
+              "isDragon": false
+            },
+            {
+              "id": "688060",
+              "name": "云涌科技",
+              "changePercent": 20.01,
+              "badge": "网络安全+信创+能碳管理",
+              "sortOrder": 14,
+              "isDragon": false
+            },
+            {
+              "id": "688244",
+              "name": "永信至诚",
+              "changePercent": 20.01,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 15,
+              "isDragon": false
+            },
+            {
+              "id": "688561",
+              "name": "奇安信-U",
+              "changePercent": 20.0,
+              "badge": "AI安全+网络安全+AI攻击风险雷达",
+              "sortOrder": 16,
+              "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 17,
+              "isDragon": false
             }
           ]
         }
@@ -235,9 +595,9 @@
     {
       "id": "885976.TI",
       "name": "数字经济",
-      "stockCount": 18,
+      "stockCount": 17,
       "highestBoardCount": 4,
-      "limitUpCount": 18,
+      "limitUpCount": 17,
       "ladders": [
         {
           "boardCount": 4,
@@ -285,7 +645,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 14,
+          "totalCount": 13,
           "stocks": [
             {
               "id": "000032",
@@ -299,7 +659,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -371,148 +731,7 @@
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 11,
-              "isDragon": false
-            },
-            {
-              "id": "600706",
-              "name": "曲江文旅",
-              "changePercent": 10.09,
-              "badge": "景区运营+非遗文旅+西安国资",
-              "sortOrder": 12,
-              "isDragon": false
-            },
-            {
-              "id": "601858",
-              "name": "中国科传",
-              "changePercent": 9.99,
-              "badge": "出版央企+AI应用+知识服务",
-              "sortOrder": 13,
-              "isDragon": false
-            },
-            {
-              "id": "688561",
-              "name": "奇安信-U",
-              "changePercent": 20.0,
-              "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 14,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "886100.TI",
-      "name": "DeepSeek概念",
-      "stockCount": 17,
-      "highestBoardCount": 4,
-      "limitUpCount": 17,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 9.98,
-              "badge": "后量子密码+网络安全+AI安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 16,
-          "stocks": [
-            {
-              "id": "000032",
-              "name": "深桑达Ａ",
-              "changePercent": 9.96,
-              "badge": "AI软件工厂+中国电子云+网络安全+数据要素",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002197",
-              "name": "证通电子",
-              "changePercent": 10.0,
-              "badge": "鸿蒙生态+金融终端+IDC及云计算",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002396",
-              "name": "星网锐捷",
-              "changePercent": 10.0,
-              "badge": "网络安全+AI算力+数据中心交换机",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002439",
-              "name": "启明星辰",
-              "changePercent": 10.0,
-              "badge": "AI安全+数据安全+中国移动协同",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.96,
-              "badge": "量子科技+应急通信+AI专网+机器人",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "002657",
-              "name": "中科金财",
-              "changePercent": 10.0,
-              "badge": "网络安全+AI应用+算力租赁",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "002819",
-              "name": "东方中科",
-              "changePercent": 10.0,
-              "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 8,
-              "isDragon": false
-            },
-            {
-              "id": "002912",
-              "name": "中新赛克",
-              "changePercent": 10.0,
-              "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 9,
-              "isDragon": false
-            },
-            {
-              "id": "003029",
-              "name": "吉大正元",
-              "changePercent": 10.0,
-              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
-              "sortOrder": 10,
-              "isDragon": false
-            },
-            {
-              "id": "600271",
-              "name": "航天信息",
-              "changePercent": 10.06,
-              "badge": null,
+              "badge": "网络安全+商用密码+数字财税",
               "sortOrder": 11,
               "isDragon": false
             },
@@ -525,198 +744,11 @@
               "isDragon": false
             },
             {
-              "id": "603112",
-              "name": "华翔股份",
-              "changePercent": 10.02,
-              "badge": "人形机器人+减速器+液冷并购",
-              "sortOrder": 13,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.03,
-              "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 14,
-              "isDragon": false
-            },
-            {
-              "id": "688244",
-              "name": "永信至诚",
-              "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 15,
-              "isDragon": false
-            },
-            {
               "id": "688561",
               "name": "奇安信-U",
               "changePercent": 20.0,
               "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 16,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885459.TI",
-      "name": "网络安全",
-      "stockCount": 17,
-      "highestBoardCount": 4,
-      "limitUpCount": 17,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 9.98,
-              "badge": "后量子密码+网络安全+AI安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 2,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002491",
-              "name": "通鼎互联",
-              "changePercent": 9.99,
-              "badge": "光纤光缆+网络安全+零碳工厂",
-              "sortOrder": 1,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 15,
-          "stocks": [
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002197",
-              "name": "证通电子",
-              "changePercent": 10.0,
-              "badge": "鸿蒙生态+金融终端+IDC及云计算",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002396",
-              "name": "星网锐捷",
-              "changePercent": 10.0,
-              "badge": "网络安全+AI算力+数据中心交换机",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002439",
-              "name": "启明星辰",
-              "changePercent": 10.0,
-              "badge": "AI安全+数据安全+中国移动协同",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002819",
-              "name": "东方中科",
-              "changePercent": 10.0,
-              "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "002912",
-              "name": "中新赛克",
-              "changePercent": 10.0,
-              "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "003004",
-              "name": "声迅股份",
-              "changePercent": 9.99,
-              "badge": "网络安全+AI视频监控+金融安防",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "003029",
-              "name": "吉大正元",
-              "changePercent": 10.0,
-              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
-              "sortOrder": 8,
-              "isDragon": false
-            },
-            {
-              "id": "300386",
-              "name": "飞天诚信",
-              "changePercent": 19.99,
-              "badge": "抗量子密码+网络安全+身份认证",
-              "sortOrder": 9,
-              "isDragon": false
-            },
-            {
-              "id": "300996",
-              "name": "普联软件",
-              "changePercent": 20.0,
-              "badge": "网络安全+控制权变更+AI应用",
-              "sortOrder": 10,
-              "isDragon": false
-            },
-            {
-              "id": "600271",
-              "name": "航天信息",
-              "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 11,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.03,
-              "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 12,
-              "isDragon": false
-            },
-            {
-              "id": "688060",
-              "name": "云涌科技",
-              "changePercent": 20.01,
-              "badge": "网络安全+信创+能碳管理",
               "sortOrder": 13,
-              "isDragon": false
-            },
-            {
-              "id": "688244",
-              "name": "永信至诚",
-              "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 14,
-              "isDragon": false
-            },
-            {
-              "id": "688561",
-              "name": "奇安信-U",
-              "changePercent": 20.0,
-              "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 15,
               "isDragon": false
             }
           ]
@@ -726,9 +758,9 @@
     {
       "id": "885756.TI",
       "name": "芯片概念",
-      "stockCount": 15,
+      "stockCount": 16,
       "highestBoardCount": 4,
-      "limitUpCount": 15,
+      "limitUpCount": 16,
       "ladders": [
         {
           "boardCount": 4,
@@ -746,7 +778,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 14,
+          "totalCount": 15,
           "stocks": [
             {
               "id": "000032",
@@ -760,7 +792,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -808,7 +840,7 @@
               "id": "002989",
               "name": "中天精装",
               "changePercent": 10.0,
-              "badge": null,
+              "badge": "FCBGA封装基板+半导体封测设备+算力服务+装修装饰",
               "sortOrder": 8,
               "isDragon": false
             },
@@ -829,11 +861,19 @@
               "isDragon": false
             },
             {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 11,
+              "isDragon": false
+            },
+            {
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 11,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 12,
               "isDragon": false
             },
             {
@@ -841,7 +881,7 @@
               "name": "中国科传",
               "changePercent": 9.99,
               "badge": "出版央企+AI应用+知识服务",
-              "sortOrder": 12,
+              "sortOrder": 13,
               "isDragon": false
             },
             {
@@ -849,7 +889,7 @@
               "name": "可川科技",
               "changePercent": 9.99,
               "badge": "硅光芯片+CPO+功能性器件",
-              "sortOrder": 13,
+              "sortOrder": 14,
               "isDragon": false
             },
             {
@@ -857,257 +897,7 @@
               "name": "云涌科技",
               "changePercent": 20.01,
               "badge": "网络安全+信创+能碳管理",
-              "sortOrder": 14,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885757.TI",
-      "name": "区块链",
-      "stockCount": 13,
-      "highestBoardCount": 4,
-      "limitUpCount": 13,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 9.98,
-              "badge": "后量子密码+网络安全+AI安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 12,
-          "stocks": [
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "002197",
-              "name": "证通电子",
-              "changePercent": 10.0,
-              "badge": "鸿蒙生态+金融终端+IDC及云计算",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002528",
-              "name": "*ST英飞",
-              "changePercent": 10.13,
-              "badge": "重整复牌+资本公积转增+集成电路转型",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.96,
-              "badge": "量子科技+应急通信+AI专网+机器人",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002657",
-              "name": "中科金财",
-              "changePercent": 10.0,
-              "badge": "网络安全+AI应用+算力租赁",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "002819",
-              "name": "东方中科",
-              "changePercent": 10.0,
-              "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "003029",
-              "name": "吉大正元",
-              "changePercent": 10.0,
-              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "300386",
-              "name": "飞天诚信",
-              "changePercent": 19.99,
-              "badge": "抗量子密码+网络安全+身份认证",
-              "sortOrder": 8,
-              "isDragon": false
-            },
-            {
-              "id": "300996",
-              "name": "普联软件",
-              "changePercent": 20.0,
-              "badge": "网络安全+控制权变更+AI应用",
-              "sortOrder": 9,
-              "isDragon": false
-            },
-            {
-              "id": "600271",
-              "name": "航天信息",
-              "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 10,
-              "isDragon": false
-            },
-            {
-              "id": "603398",
-              "name": "ST沐邦",
-              "changePercent": 10.03,
-              "badge": "预重整+光伏硅片+益智玩具",
-              "sortOrder": 11,
-              "isDragon": false
-            },
-            {
-              "id": "688561",
-              "name": "奇安信-U",
-              "changePercent": 20.0,
-              "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 12,
-              "isDragon": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "885980.TI",
-      "name": "华为鲲鹏",
-      "stockCount": 13,
-      "highestBoardCount": 4,
-      "limitUpCount": 13,
-      "ladders": [
-        {
-          "boardCount": 4,
-          "totalCount": 1,
-          "stocks": [
-            {
-              "id": "002212",
-              "name": "天融信",
-              "changePercent": 9.98,
-              "badge": "后量子密码+网络安全+AI安全",
-              "sortOrder": 1,
-              "isDragon": true
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 12,
-          "stocks": [
-            {
-              "id": "000032",
-              "name": "深桑达Ａ",
-              "changePercent": 9.96,
-              "badge": "AI软件工厂+中国电子云+网络安全+数据要素",
-              "sortOrder": 1,
-              "isDragon": false
-            },
-            {
-              "id": "000066",
-              "name": "中国长城",
-              "changePercent": 9.99,
-              "badge": null,
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002439",
-              "name": "启明星辰",
-              "changePercent": 10.0,
-              "badge": "AI安全+数据安全+中国移动协同",
-              "sortOrder": 3,
-              "isDragon": false
-            },
-            {
-              "id": "002528",
-              "name": "*ST英飞",
-              "changePercent": 10.13,
-              "badge": "重整复牌+资本公积转增+集成电路转型",
-              "sortOrder": 4,
-              "isDragon": false
-            },
-            {
-              "id": "002657",
-              "name": "中科金财",
-              "changePercent": 10.0,
-              "badge": "网络安全+AI应用+算力租赁",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
-              "id": "002912",
-              "name": "中新赛克",
-              "changePercent": 10.0,
-              "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "003029",
-              "name": "吉大正元",
-              "changePercent": 10.0,
-              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
-              "sortOrder": 7,
-              "isDragon": false
-            },
-            {
-              "id": "300386",
-              "name": "飞天诚信",
-              "changePercent": 19.99,
-              "badge": "抗量子密码+网络安全+身份认证",
-              "sortOrder": 8,
-              "isDragon": false
-            },
-            {
-              "id": "300996",
-              "name": "普联软件",
-              "changePercent": 20.0,
-              "badge": "网络安全+控制权变更+AI应用",
-              "sortOrder": 9,
-              "isDragon": false
-            },
-            {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.03,
-              "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 10,
-              "isDragon": false
-            },
-            {
-              "id": "688244",
-              "name": "永信至诚",
-              "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 11,
-              "isDragon": false
-            },
-            {
-              "id": "688561",
-              "name": "奇安信-U",
-              "changePercent": 20.0,
-              "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 12,
+              "sortOrder": 15,
               "isDragon": false
             }
           ]
@@ -1117,9 +907,9 @@
     {
       "id": "886108.TI",
       "name": "AI应用",
-      "stockCount": 13,
+      "stockCount": 15,
       "highestBoardCount": 4,
-      "limitUpCount": 13,
+      "limitUpCount": 15,
       "ladders": [
         {
           "boardCount": 4,
@@ -1137,7 +927,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 12,
+          "totalCount": 14,
           "stocks": [
             {
               "id": "000032",
@@ -1148,11 +938,19 @@
               "isDragon": false
             },
             {
+              "id": "000710",
+              "name": "贝瑞基因",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
               "id": "002197",
               "name": "证通电子",
               "changePercent": 10.0,
               "badge": "鸿蒙生态+金融终端+IDC及云计算",
-              "sortOrder": 2,
+              "sortOrder": 3,
               "isDragon": false
             },
             {
@@ -1160,7 +958,7 @@
               "name": "星网锐捷",
               "changePercent": 10.0,
               "badge": "网络安全+AI算力+数据中心交换机",
-              "sortOrder": 3,
+              "sortOrder": 4,
               "isDragon": false
             },
             {
@@ -1168,7 +966,7 @@
               "name": "启明星辰",
               "changePercent": 10.0,
               "badge": "AI安全+数据安全+中国移动协同",
-              "sortOrder": 4,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -1176,7 +974,7 @@
               "name": "中科金财",
               "changePercent": 10.0,
               "badge": "网络安全+AI应用+算力租赁",
-              "sortOrder": 5,
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -1184,7 +982,7 @@
               "name": "东方中科",
               "changePercent": 10.0,
               "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 6,
+              "sortOrder": 7,
               "isDragon": false
             },
             {
@@ -1192,7 +990,7 @@
               "name": "中新赛克",
               "changePercent": 10.0,
               "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 7,
+              "sortOrder": 8,
               "isDragon": false
             },
             {
@@ -1200,15 +998,15 @@
               "name": "普联软件",
               "changePercent": 20.0,
               "badge": "网络安全+控制权变更+AI应用",
-              "sortOrder": 8,
+              "sortOrder": 9,
               "isDragon": false
             },
             {
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 9,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 10,
               "isDragon": false
             },
             {
@@ -1216,15 +1014,15 @@
               "name": "恒为科技",
               "changePercent": 10.03,
               "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 10,
+              "sortOrder": 11,
               "isDragon": false
             },
             {
               "id": "688244",
               "name": "永信至诚",
               "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 11,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 12,
               "isDragon": false
             },
             {
@@ -1232,7 +1030,15 @@
               "name": "奇安信-U",
               "changePercent": 20.0,
               "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 12,
+              "sortOrder": 13,
+              "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 14,
               "isDragon": false
             }
           ]
@@ -1242,9 +1048,9 @@
     {
       "id": "886041.TI",
       "name": "数据要素",
-      "stockCount": 13,
+      "stockCount": 15,
       "highestBoardCount": 4,
-      "limitUpCount": 13,
+      "limitUpCount": 15,
       "ladders": [
         {
           "boardCount": 4,
@@ -1276,7 +1082,140 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 11,
+          "totalCount": 13,
+          "stocks": [
+            {
+              "id": "000032",
+              "name": "深桑达Ａ",
+              "changePercent": 9.96,
+              "badge": "AI软件工厂+中国电子云+网络安全+数据要素",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "000710",
+              "name": "贝瑞基因",
+              "changePercent": 9.96,
+              "badge": null,
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002197",
+              "name": "证通电子",
+              "changePercent": 10.0,
+              "badge": "鸿蒙生态+金融终端+IDC及云计算",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002439",
+              "name": "启明星辰",
+              "changePercent": 10.0,
+              "badge": "AI安全+数据安全+中国移动协同",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002528",
+              "name": "*ST英飞",
+              "changePercent": 10.13,
+              "badge": "重整复牌+资本公积转增+集成电路转型",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002819",
+              "name": "东方中科",
+              "changePercent": 10.0,
+              "badge": "股份注销+数字安全+量子测算+具身智能测试",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "002912",
+              "name": "中新赛克",
+              "changePercent": 10.0,
+              "badge": "AI安全+网络安全+深圳国资",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 9.99,
+              "badge": "网络安全+AI视频监控+金融安防",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "300996",
+              "name": "普联软件",
+              "changePercent": 20.0,
+              "badge": "网络安全+控制权变更+AI应用",
+              "sortOrder": 9,
+              "isDragon": false
+            },
+            {
+              "id": "600271",
+              "name": "航天信息",
+              "changePercent": 10.06,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "601858",
+              "name": "中国科传",
+              "changePercent": 9.99,
+              "badge": "出版央企+AI应用+知识服务",
+              "sortOrder": 11,
+              "isDragon": false
+            },
+            {
+              "id": "688244",
+              "name": "永信至诚",
+              "changePercent": 20.01,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 12,
+              "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 13,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885956.TI",
+      "name": "智慧政务",
+      "stockCount": 14,
+      "highestBoardCount": 4,
+      "limitUpCount": 14,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.98,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 13,
           "stocks": [
             {
               "id": "000032",
@@ -1311,11 +1250,27 @@
               "isDragon": false
             },
             {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.96,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002657",
+              "name": "中科金财",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI应用+算力租赁",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
               "id": "002819",
               "name": "东方中科",
               "changePercent": 10.0,
               "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 5,
+              "sortOrder": 7,
               "isDragon": false
             },
             {
@@ -1323,15 +1278,15 @@
               "name": "中新赛克",
               "changePercent": 10.0,
               "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 6,
+              "sortOrder": 8,
               "isDragon": false
             },
             {
-              "id": "003004",
-              "name": "声迅股份",
-              "changePercent": 9.99,
-              "badge": "网络安全+AI视频监控+金融安防",
-              "sortOrder": 7,
+              "id": "003029",
+              "name": "吉大正元",
+              "changePercent": 10.0,
+              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "sortOrder": 9,
               "isDragon": false
             },
             {
@@ -1339,31 +1294,31 @@
               "name": "普联软件",
               "changePercent": 20.0,
               "badge": "网络安全+控制权变更+AI应用",
-              "sortOrder": 8,
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 11,
               "isDragon": false
             },
             {
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 9,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 12,
               "isDragon": false
             },
             {
-              "id": "601858",
-              "name": "中国科传",
-              "changePercent": 9.99,
-              "badge": "出版央企+AI应用+知识服务",
-              "sortOrder": 10,
-              "isDragon": false
-            },
-            {
-              "id": "688244",
-              "name": "永信至诚",
-              "changePercent": 20.01,
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
               "badge": null,
-              "sortOrder": 11,
+              "sortOrder": 13,
               "isDragon": false
             }
           ]
@@ -1373,9 +1328,9 @@
     {
       "id": "886078.TI",
       "name": "商业航天",
-      "stockCount": 13,
+      "stockCount": 14,
       "highestBoardCount": 4,
-      "limitUpCount": 13,
+      "limitUpCount": 14,
       "ladders": [
         {
           "boardCount": 4,
@@ -1407,7 +1362,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 11,
+          "totalCount": 12,
           "stocks": [
             {
               "id": "000032",
@@ -1421,7 +1376,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1482,19 +1437,27 @@
               "isDragon": false
             },
             {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
               "id": "603809",
               "name": "豪能股份",
               "changePercent": 10.05,
               "badge": "机器人减速器+商业航天+小批量供货",
-              "sortOrder": 10,
+              "sortOrder": 11,
               "isDragon": false
             },
             {
               "id": "688244",
               "name": "永信至诚",
               "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 11,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 12,
               "isDragon": false
             }
           ]
@@ -1504,9 +1467,9 @@
     {
       "id": "885312.TI",
       "name": "物联网",
-      "stockCount": 12,
+      "stockCount": 13,
       "highestBoardCount": 4,
-      "limitUpCount": 12,
+      "limitUpCount": 13,
       "ladders": [
         {
           "boardCount": 4,
@@ -1524,7 +1487,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 11,
+          "totalCount": 12,
           "stocks": [
             {
               "id": "002396",
@@ -1583,11 +1546,19 @@
               "isDragon": false
             },
             {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
-              "sortOrder": 8,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 9,
               "isDragon": false
             },
             {
@@ -1595,7 +1566,7 @@
               "name": "恒为科技",
               "changePercent": 10.03,
               "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 9,
+              "sortOrder": 10,
               "isDragon": false
             },
             {
@@ -1603,7 +1574,7 @@
               "name": "云涌科技",
               "changePercent": 20.01,
               "badge": "网络安全+信创+能碳管理",
-              "sortOrder": 10,
+              "sortOrder": 11,
               "isDragon": false
             },
             {
@@ -1611,7 +1582,7 @@
               "name": "奇安信-U",
               "changePercent": 20.0,
               "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 11,
+              "sortOrder": 12,
               "isDragon": false
             }
           ]
@@ -1619,11 +1590,11 @@
       ]
     },
     {
-      "id": "885956.TI",
-      "name": "智慧政务",
-      "stockCount": 12,
+      "id": "885757.TI",
+      "name": "区块链",
+      "stockCount": 13,
       "highestBoardCount": 4,
-      "limitUpCount": 12,
+      "limitUpCount": 13,
       "ladders": [
         {
           "boardCount": 4,
@@ -1641,7 +1612,132 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 11,
+          "totalCount": 12,
+          "stocks": [
+            {
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 9.99,
+              "badge": "网络安全+自主智算+飞腾参股",
+              "sortOrder": 1,
+              "isDragon": false
+            },
+            {
+              "id": "002197",
+              "name": "证通电子",
+              "changePercent": 10.0,
+              "badge": "鸿蒙生态+金融终端+IDC及云计算",
+              "sortOrder": 2,
+              "isDragon": false
+            },
+            {
+              "id": "002528",
+              "name": "*ST英飞",
+              "changePercent": 10.13,
+              "badge": "重整复牌+资本公积转增+集成电路转型",
+              "sortOrder": 3,
+              "isDragon": false
+            },
+            {
+              "id": "002583",
+              "name": "海能达",
+              "changePercent": 9.96,
+              "badge": "量子科技+应急通信+AI专网+机器人",
+              "sortOrder": 4,
+              "isDragon": false
+            },
+            {
+              "id": "002657",
+              "name": "中科金财",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI应用+算力租赁",
+              "sortOrder": 5,
+              "isDragon": false
+            },
+            {
+              "id": "002819",
+              "name": "东方中科",
+              "changePercent": 10.0,
+              "badge": "股份注销+数字安全+量子测算+具身智能测试",
+              "sortOrder": 6,
+              "isDragon": false
+            },
+            {
+              "id": "003029",
+              "name": "吉大正元",
+              "changePercent": 10.0,
+              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "300386",
+              "name": "飞天诚信",
+              "changePercent": 19.99,
+              "badge": "抗量子密码+网络安全+身份认证",
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "300996",
+              "name": "普联软件",
+              "changePercent": 20.0,
+              "badge": "网络安全+控制权变更+AI应用",
+              "sortOrder": 9,
+              "isDragon": false
+            },
+            {
+              "id": "600271",
+              "name": "航天信息",
+              "changePercent": 10.06,
+              "badge": "网络安全+商用密码+数字财税",
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "603398",
+              "name": "ST沐邦",
+              "changePercent": 10.03,
+              "badge": "预重整+光伏硅片+益智玩具",
+              "sortOrder": 11,
+              "isDragon": false
+            },
+            {
+              "id": "688561",
+              "name": "奇安信-U",
+              "changePercent": 20.0,
+              "badge": "AI安全+网络安全+AI攻击风险雷达",
+              "sortOrder": 12,
+              "isDragon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885980.TI",
+      "name": "华为鲲鹏",
+      "stockCount": 13,
+      "highestBoardCount": 4,
+      "limitUpCount": 13,
+      "ladders": [
+        {
+          "boardCount": 4,
+          "totalCount": 1,
+          "stocks": [
+            {
+              "id": "002212",
+              "name": "天融信",
+              "changePercent": 9.98,
+              "badge": "后量子密码+网络安全+AI安全",
+              "sortOrder": 1,
+              "isDragon": true
+            }
+          ]
+        },
+        {
+          "boardCount": 1,
+          "totalCount": 12,
           "stocks": [
             {
               "id": "000032",
@@ -1652,10 +1748,10 @@
               "isDragon": false
             },
             {
-              "id": "002197",
-              "name": "证通电子",
-              "changePercent": 10.0,
-              "badge": "鸿蒙生态+金融终端+IDC及云计算",
+              "id": "000066",
+              "name": "中国长城",
+              "changePercent": 9.99,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1676,27 +1772,11 @@
               "isDragon": false
             },
             {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.96,
-              "badge": "量子科技+应急通信+AI专网+机器人",
-              "sortOrder": 5,
-              "isDragon": false
-            },
-            {
               "id": "002657",
               "name": "中科金财",
               "changePercent": 10.0,
               "badge": "网络安全+AI应用+算力租赁",
-              "sortOrder": 6,
-              "isDragon": false
-            },
-            {
-              "id": "002819",
-              "name": "东方中科",
-              "changePercent": 10.0,
-              "badge": "股份注销+数字安全+量子测算+具身智能测试",
-              "sortOrder": 7,
+              "sortOrder": 5,
               "isDragon": false
             },
             {
@@ -1704,7 +1784,7 @@
               "name": "中新赛克",
               "changePercent": 10.0,
               "badge": "AI安全+网络安全+深圳国资",
-              "sortOrder": 8,
+              "sortOrder": 6,
               "isDragon": false
             },
             {
@@ -1712,7 +1792,15 @@
               "name": "吉大正元",
               "changePercent": 10.0,
               "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
-              "sortOrder": 9,
+              "sortOrder": 7,
+              "isDragon": false
+            },
+            {
+              "id": "300386",
+              "name": "飞天诚信",
+              "changePercent": 19.99,
+              "badge": "抗量子密码+网络安全+身份认证",
+              "sortOrder": 8,
               "isDragon": false
             },
             {
@@ -1720,15 +1808,31 @@
               "name": "普联软件",
               "changePercent": 20.0,
               "badge": "网络安全+控制权变更+AI应用",
+              "sortOrder": 9,
+              "isDragon": false
+            },
+            {
+              "id": "603496",
+              "name": "恒为科技",
+              "changePercent": 10.03,
+              "badge": "网络安全+超节点+AI应用",
               "sortOrder": 10,
               "isDragon": false
             },
             {
-              "id": "600271",
-              "name": "航天信息",
-              "changePercent": 10.06,
-              "badge": null,
+              "id": "688244",
+              "name": "永信至诚",
+              "changePercent": 20.01,
+              "badge": "AI安全+网络安全+数字风洞",
               "sortOrder": 11,
+              "isDragon": false
+            },
+            {
+              "id": "688561",
+              "name": "奇安信-U",
+              "changePercent": 20.0,
+              "badge": "AI安全+网络安全+AI攻击风险雷达",
+              "sortOrder": 12,
               "isDragon": false
             }
           ]
@@ -1738,9 +1842,9 @@
     {
       "id": "885887.TI",
       "name": "数据中心(AIDC)",
-      "stockCount": 12,
+      "stockCount": 13,
       "highestBoardCount": 4,
-      "limitUpCount": 12,
+      "limitUpCount": 13,
       "ladders": [
         {
           "boardCount": 4,
@@ -1772,7 +1876,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 10,
+          "totalCount": 11,
           "stocks": [
             {
               "id": "000032",
@@ -1786,7 +1890,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1842,7 +1946,7 @@
               "id": "600271",
               "name": "航天信息",
               "changePercent": 10.06,
-              "badge": null,
+              "badge": "网络安全+商用密码+数字财税",
               "sortOrder": 9,
               "isDragon": false
             },
@@ -1853,6 +1957,14 @@
               "badge": "网络安全+超节点+AI应用",
               "sortOrder": 10,
               "isDragon": false
+            },
+            {
+              "id": "920171",
+              "name": "志晟信息",
+              "changePercent": 29.98,
+              "badge": null,
+              "sortOrder": 11,
+              "isDragon": false
             }
           ]
         }
@@ -1861,9 +1973,9 @@
     {
       "id": "885942.TI",
       "name": "数据安全",
-      "stockCount": 12,
+      "stockCount": 13,
       "highestBoardCount": 4,
-      "limitUpCount": 12,
+      "limitUpCount": 13,
       "ladders": [
         {
           "boardCount": 4,
@@ -1895,7 +2007,7 @@
         },
         {
           "boardCount": 1,
-          "totalCount": 10,
+          "totalCount": 11,
           "stocks": [
             {
               "id": "000032",
@@ -1909,7 +2021,7 @@
               "id": "000066",
               "name": "中国长城",
               "changePercent": 9.99,
-              "badge": null,
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 2,
               "isDragon": false
             },
@@ -1954,19 +2066,27 @@
               "isDragon": false
             },
             {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 8,
+              "isDragon": false
+            },
+            {
               "id": "603496",
               "name": "恒为科技",
               "changePercent": 10.03,
               "badge": "网络安全+超节点+AI应用",
-              "sortOrder": 8,
+              "sortOrder": 9,
               "isDragon": false
             },
             {
               "id": "688244",
               "name": "永信至诚",
               "changePercent": 20.01,
-              "badge": null,
-              "sortOrder": 9,
+              "badge": "AI安全+网络安全+数字风洞",
+              "sortOrder": 10,
               "isDragon": false
             },
             {
@@ -1974,7 +2094,7 @@
               "name": "奇安信-U",
               "changePercent": 20.0,
               "badge": "AI安全+网络安全+AI攻击风险雷达",
-              "sortOrder": 10,
+              "sortOrder": 11,
               "isDragon": false
             }
           ]
@@ -1982,8 +2102,8 @@
       ]
     },
     {
-      "id": "885783.TI",
-      "name": "工业互联网",
+      "id": "885662.TI",
+      "name": "车联网(车路协同)",
       "stockCount": 12,
       "highestBoardCount": 4,
       "limitUpCount": 12,
@@ -2003,37 +2123,23 @@
           ]
         },
         {
-          "boardCount": 2,
-          "totalCount": 2,
+          "boardCount": 1,
+          "totalCount": 11,
           "stocks": [
             {
-              "id": "000837",
-              "name": "秦川机床",
+              "id": "000066",
+              "name": "中国长城",
               "changePercent": 9.99,
-              "badge": "机器人零部件加工设备+RV减速器+机床",
+              "badge": "网络安全+自主智算+飞腾参股",
               "sortOrder": 1,
               "isDragon": false
             },
             {
-              "id": "603169",
-              "name": "兰石重装",
-              "changePercent": 10.03,
-              "badge": "核氢储+压缩空气储能+机器人+甘肃国资",
+              "id": "002396",
+              "name": "星网锐捷",
+              "changePercent": 10.0,
+              "badge": "网络安全+AI算力+数据中心交换机",
               "sortOrder": 2,
-              "isDragon": false
-            }
-          ]
-        },
-        {
-          "boardCount": 1,
-          "totalCount": 9,
-          "stocks": [
-            {
-              "id": "000032",
-              "name": "深桑达Ａ",
-              "changePercent": 9.96,
-              "badge": "AI软件工厂+中国电子云+网络安全+数据要素",
-              "sortOrder": 1,
               "isDragon": false
             },
             {
@@ -2041,22 +2147,14 @@
               "name": "启明星辰",
               "changePercent": 10.0,
               "badge": "AI安全+数据安全+中国移动协同",
-              "sortOrder": 2,
-              "isDragon": false
-            },
-            {
-              "id": "002583",
-              "name": "海能达",
-              "changePercent": 9.96,
-              "badge": "量子科技+应急通信+AI专网+机器人",
               "sortOrder": 3,
               "isDragon": false
             },
             {
-              "id": "002657",
-              "name": "中科金财",
+              "id": "002819",
+              "name": "东方中科",
               "changePercent": 10.0,
-              "badge": "网络安全+AI应用+算力租赁",
+              "badge": "股份注销+数字安全+量子测算+具身智能测试",
               "sortOrder": 4,
               "isDragon": false
             },
@@ -2069,27 +2167,35 @@
               "isDragon": false
             },
             {
-              "id": "003029",
-              "name": "吉大正元",
-              "changePercent": 10.0,
-              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "id": "003004",
+              "name": "声迅股份",
+              "changePercent": 9.99,
+              "badge": "网络安全+AI视频监控+金融安防",
               "sortOrder": 6,
               "isDragon": false
             },
             {
-              "id": "603112",
-              "name": "华翔股份",
-              "changePercent": 10.02,
-              "badge": "人形机器人+减速器+液冷并购",
+              "id": "003029",
+              "name": "吉大正元",
+              "changePercent": 10.0,
+              "badge": "抗量子密码+商用密码+数据安全+产业基金分配",
               "sortOrder": 7,
               "isDragon": false
             },
             {
-              "id": "603496",
-              "name": "恒为科技",
-              "changePercent": 10.03,
-              "badge": "网络安全+超节点+AI应用",
+              "id": "300386",
+              "name": "飞天诚信",
+              "changePercent": 19.99,
+              "badge": "抗量子密码+网络安全+身份认证",
               "sortOrder": 8,
+              "isDragon": false
+            },
+            {
+              "id": "600198",
+              "name": "大唐电信",
+              "changePercent": 9.94,
+              "badge": null,
+              "sortOrder": 9,
               "isDragon": false
             },
             {
@@ -2097,7 +2203,15 @@
               "name": "云涌科技",
               "changePercent": 20.01,
               "badge": "网络安全+信创+能碳管理",
-              "sortOrder": 9,
+              "sortOrder": 10,
+              "isDragon": false
+            },
+            {
+              "id": "688561",
+              "name": "奇安信-U",
+              "changePercent": 20.0,
+              "badge": "AI安全+网络安全+AI攻击风险雷达",
+              "sortOrder": 11,
               "isDragon": false
             }
           ]
@@ -2168,5 +2282,5 @@
       "breakMarginPct": 1.3
     }
   ],
-  "updatedAt": "2026-12-29 11:14:59"
+  "updatedAt": "2026-12-29 11:25:24"
 }
